@@ -1,7 +1,7 @@
 {
   "version": "26.3-26.63",
-  "commit": "80e5c0bdfa2f36ee96263a339459918af0d61f9e",
-  "updated": "2026-11-29",
+  "commit": "5bc73fbba8a9ea7784c0d9e5636308c1ec4a2b2b",
+  "updated": "2026-11-30",
   "categories": [
     {
       "id": "entities",
@@ -1228,66 +1228,27 @@
           "id": "armadillo",
           "name": "Armadillo",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/armadillo.rs",
-          "note": "Implements armadillo Brain AI, threat-proximity rolling/unrolling, periodic scute shedding, brushing, and breeding.",
-          "items": [
-            {
-              "text": "Scute shedding, brushing, and breeding",
-              "done": true
-            },
-            {
-              "text": "Trigger rolling from nearby threats",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "ArmadilloEntity Brain and threat-triggered rolling",
-              "source": "crates/pumpkin-core/src/entity/passive/armadillo.rs",
-              "line": 135
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "axolotl",
           "name": "Axolotl",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/axolotl.rs",
-          "note": "Implements axolotl Brain AI, amphibious navigation, play-dead on damage, bucket pickup, and regeneration support.",
-          "items": [
-            {
-              "text": "Variants, breeding, and bucket interaction",
-              "done": true
-            },
-            {
-              "text": "Water navigation and trigger playing dead on damage",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Amphibious navigation in AxolotlEntity::new",
-              "source": "crates/pumpkin-core/src/entity/passive/axolotl.rs",
-              "line": 213
-            },
-            {
-              "label": "PLAY_DEAD_TICKS triggered on damage",
-              "source": "crates/pumpkin-core/src/entity/passive/axolotl.rs",
-              "line": 529
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "bat",
@@ -1341,31 +1302,14 @@
           "id": "camel",
           "name": "Camel",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/camel.rs",
-          "note": "Implements two-rider mounting, sitting/standing pose transitions, dash cooldown/launch, and cactus breeding.",
-          "items": [
-            {
-              "text": "Breed/tempt goals and saddle/dash state",
-              "done": true
-            },
-            {
-              "text": "Sitting/standing transitions and pose timing",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "b45bc903dee3f78d4c5d54d7cee87886968409f6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/camel.rs",
-              "line": 42
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "camel_husk",
@@ -1700,7 +1644,6 @@
           "name": "Happy Ghast",
           "group": "Passive",
           "status": "partial",
-          "source": "crates/pumpkin-core/src/entity/passive/happy_ghast.rs",
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
@@ -1963,36 +1906,14 @@
           "id": "polar_bear",
           "name": "Polar Bear",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/polar_bear.rs",
-          "note": "Implements warning standing state, melee combat, and cub-protection player targeting.",
-          "items": [
-            {
-              "text": "Adult fox targets, melee and neutral anger",
-              "done": true
-            },
-            {
-              "text": "Protect nearby cubs from players",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/polar_bear.rs",
-              "line": 34
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/behavior/neutral.rs",
-              "line": 12
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "pufferfish",
@@ -2900,34 +2821,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "acacia_chest_boat",
@@ -2935,38 +2834,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "bamboo_chest_raft",
@@ -2974,38 +2847,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "bamboo_raft",
@@ -3013,34 +2860,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "birch_boat",
@@ -3048,34 +2873,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "birch_chest_boat",
@@ -3083,38 +2886,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "cherry_boat",
@@ -3122,34 +2899,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "cherry_chest_boat",
@@ -3157,38 +2912,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "chest_minecart",
@@ -3207,36 +2936,14 @@
           "id": "command_block_minecart",
           "name": "Command Block Minecart",
           "group": "Vehicle",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/minecart/command_block.rs",
-          "note": "Implements dedicated CommandBlockMinecart with command/output storage, NBT persistence, editor packet updates, and activator-rail execution with cooldown.",
-          "items": [
-            {
-              "text": "Shared rail movement and damage handling",
-              "done": true
-            },
-            {
-              "text": "Command storage, editing and activator-rail execution",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CommandBlockMinecart implementation",
-              "source": "crates/pumpkin-core/src/entity/vehicle/minecart/command_block.rs",
-              "line": 35
-            },
-            {
-              "label": "Activator-rail activation in MinecartEntity",
-              "source": "crates/pumpkin-core/src/entity/vehicle/minecart.rs",
-              "line": 272
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "dark_oak_boat",
@@ -3244,34 +2951,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "dark_oak_chest_boat",
@@ -3279,38 +2964,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "furnace_minecart",
@@ -3344,34 +3003,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "jungle_chest_boat",
@@ -3379,38 +3016,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "mangrove_boat",
@@ -3418,34 +3029,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "mangrove_chest_boat",
@@ -3453,38 +3042,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "minecart",
@@ -3505,34 +3068,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "oak_chest_boat",
@@ -3540,38 +3081,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "pale_oak_boat",
@@ -3579,34 +3094,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "pale_oak_chest_boat",
@@ -3614,38 +3107,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "poplar_boat",
@@ -3653,34 +3120,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "poplar_chest_boat",
@@ -3688,73 +3133,25 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "spawner_minecart",
           "name": "Spawner Minecart",
           "group": "Vehicle",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/minecart/spawner.rs",
-          "note": "Implements dedicated SpawnerMinecart with mob-spawner parameters, NBT persistence, delay countdown, and entity spawning ticks.",
-          "items": [
-            {
-              "text": "Shared rail movement and damage handling",
-              "done": true
-            },
-            {
-              "text": "Spawner state, delay and entity spawning",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "SpawnerMinecart::tick delegates to tick_spawner",
-              "source": "crates/pumpkin-core/src/entity/vehicle/minecart/spawner.rs",
-              "line": 57
-            },
-            {
-              "label": "SpawnerMinecart wired into MinecartEntity",
-              "source": "crates/pumpkin-core/src/entity/vehicle/minecart.rs",
-              "line": 541
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "spruce_boat",
@@ -3762,34 +3159,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 26
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "spruce_chest_boat",
@@ -3797,38 +3172,12 @@
           "group": "Vehicle",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
-          "items": [
-            {
-              "text": "Mounting, paddle metadata, damage and water-contact timer",
-              "done": true
-            },
-            {
-              "text": "Chest inventory and container interaction",
-              "done": true
-            },
-            {
-              "text": "Water-status/buoyancy physics",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Chest boat 27-slot inventory and interaction",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 75
-            },
-            {
-              "label": "Vehicle module",
-              "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "tnt_minecart",
@@ -6717,34 +6066,12 @@
               "state": "closed"
             }
           ],
-          "note": "Direct player stepping, warning levels, Darkness application, and Warden spawning are implemented, but world game events do not dispatch vibrations to shriekers.",
-          "items": [
-            {
-              "text": "Step activation, warning levels, Darkness effect, and Warden summoning",
-              "done": true
-            },
-            {
-              "text": "Vibration game-event listener activation",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "source": "crates/pumpkin-core/src/block/blocks/sculk/sculk_shrieker.rs",
-              "line": 77,
-              "label": "SculkShriekerBlock::try_shriek"
-            },
-            {
-              "source": "crates/pumpkin-core/src/world/game_event.rs",
-              "line": 57,
-              "label": "World::post_game_event only iterates mob listeners"
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "sculk-sculk_vein",
@@ -11193,39 +10520,12 @@
           "group": "Power & Sensors",
           "status": "partial",
           "source": "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
-          "note": "Sculk sensor redstone output, calibrated directional filtering, phase cooldown ticks, and shrieker warning levels are implemented, but World::post_game_event only notifies mob listeners and never dispatches vibrations to sculk sensors or shriekers.",
-          "items": [
-            {
-              "text": "Sensor signal output, calibrated filtering, and shrieker warning levels",
-              "done": true
-            },
-            {
-              "text": "World game-event vibration listener dispatch to sensors and shriekers",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "SculkSensorBlock implementation",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
-              "line": 27
-            },
-            {
-              "label": "SculkShriekerBlock implementation",
-              "source": "crates/pumpkin-core/src/block/blocks/sculk/sculk_shrieker.rs",
-              "line": 79
-            },
-            {
-              "label": "World::post_game_event only iterates mob listeners",
-              "source": "crates/pumpkin-core/src/world/game_event.rs",
-              "line": 57
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "daylight-detector",
