@@ -1,7 +1,7 @@
 {
   "version": "26.3-26.63",
-  "commit": "5bc73fbba8a9ea7784c0d9e5636308c1ec4a2b2b",
-  "updated": "2026-11-30",
+  "commit": "09083b2fc0ab58826327876a5b9a62224497d44b",
+  "updated": "2026-12-02",
   "categories": [
     {
       "id": "entities",
@@ -36,38 +36,12 @@
           "group": "Hostile",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/skeleton/bogged.rs",
-          "note": "Shearing for mushrooms via Shearable is implemented. The shared bow attack still constructs a plain ARROW payload instead of poison-tipped arrows.",
-          "items": [
-            {
-              "text": "Inherited skeleton bow attack and equipment",
-              "done": true
-            },
-            {
-              "text": "Shearing interaction (`minecraft:shearing/bogged`)",
-              "done": true
-            },
-            {
-              "text": "Poison-tipped arrow payload",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Shearable implementation for BoggedSkeletonEntity",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/bogged.rs",
-              "line": 52
-            },
-            {
-              "label": "Shared bow attack still fires plain ARROW",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 40
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "breeze",
@@ -75,29 +49,12 @@
           "group": "Hostile",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/breeze.rs",
-          "note": "The runtime has basic goals but no wind-charge attack, combat jump or slide behaviour.",
-          "items": [
-            {
-              "text": "Basic movement and player targeting",
-              "done": true
-            },
-            {
-              "text": "Wind-charge combat, jumping and sliding",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/breeze.rs",
-              "line": 19
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "cave_spider",
@@ -157,29 +114,12 @@
           "group": "Hostile",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/creeper.rs",
-          "note": "Explosion handling explicitly omits the area-effect cloud for active potion effects.",
-          "items": [
-            {
-              "text": "Fuse, ignition, charged state and explosion",
-              "done": true
-            },
-            {
-              "text": "Spawn a potion-effect cloud after exploding",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/creeper.rs",
-              "line": 42
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "drowned",
@@ -196,7 +136,7 @@
             {
               "number": 2162,
               "title": "Drowned Zombie burn in water when jumping",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
@@ -369,29 +309,12 @@
           "group": "Hostile",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/hoglin.rs",
-          "note": "Conversion and attack launch exist. The goal/runtime paths do not implement the repellent/retreat activities shown by the vanilla AI.",
-          "items": [
-            {
-              "text": "Melee launch and conversion to zoglin",
-              "done": true
-            },
-            {
-              "text": "Repellent avoidance and retreat behaviour",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/hoglin.rs",
-              "line": 33
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "husk",
@@ -469,34 +392,12 @@
           "group": "Hostile",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/skeleton/parched.rs",
-          "note": "The shared bow attack uses a plain ARROW rather than the variant-specific payload. This was previously only marked unverified.",
-          "items": [
-            {
-              "text": "Inherited skeleton ranged attacks",
-              "done": true
-            },
-            {
-              "text": "Variant-specific arrow payload",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/parched.rs",
-              "line": 13
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 40
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "phantom",
@@ -713,39 +614,12 @@
               "state": "closed"
             }
           ],
-          "note": "The shared bow interval is fixed at 20 ticks. Vanilla reassesses the bow goal using difficulty-dependent intervals.",
-          "items": [
-            {
-              "text": "Held-bow-gated ranged attacks and default equipment",
-              "done": true
-            },
-            {
-              "text": "Difficulty-scaled bow interval",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/skeleton.rs",
-              "line": 14
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/mod.rs",
-              "line": 33
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 40
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "slime",
@@ -829,34 +703,12 @@
           "group": "Hostile",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/skeleton/stray.rs",
-          "note": "The shared bow attack constructs a plain ARROW item, and the wrapper does not override it with slowness.",
-          "items": [
-            {
-              "text": "Inherited skeleton ranged attacks and equipment",
-              "done": true
-            },
-            {
-              "text": "Slowness arrow payload",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/stray.rs",
-              "line": 13
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 40
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "sulfur_cube",
@@ -1009,36 +861,14 @@
           "id": "wither_skeleton",
           "name": "Wither Skeleton",
           "group": "Hostile",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/skeleton/wither.rs",
-          "note": "Applies the Wither effect on melee hits, shoots flaming arrows, and is immune to Wither.",
-          "items": [
-            {
-              "text": "Inherited skeleton movement and shared equipment spawning",
-              "done": true
-            },
-            {
-              "text": "Apply Wither after a successful melee attack",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/wither.rs",
-              "line": 13
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/equipment.rs",
-              "line": 485
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "zoglin",
@@ -1541,31 +1371,14 @@
           "id": "frog",
           "name": "Frog",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/frog.rs",
-          "note": "Implements frog Brain AI, long-jump/swim/walk movement, tongue attacks with froglight drops, and frogspawn breeding.",
-          "items": [
-            {
-              "text": "Variants, feeding and generic movement",
-              "done": true
-            },
-            {
-              "text": "Tongue attack, breeding/egg laying and frog-specific jumping",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/frog.rs",
-              "line": 41
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "glow_squid",
@@ -1614,30 +1427,12 @@
           "name": "Goat",
           "group": "Passive",
           "status": "partial",
-          "source": "crates/pumpkin-core/src/entity/passive/goat.rs",
-          "note": "The source has no ram/long-jump behaviour. The bucket branch consumes the empty bucket and plays a sound but does not return a milk bucket.",
-          "items": [
-            {
-              "text": "Breeding, temptation and screaming/horn state",
-              "done": true
-            },
-            {
-              "text": "Ramming, long jumps and return a milk bucket when milked",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/goat.rs",
-              "line": 37
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "happy_ghast",
@@ -1798,7 +1593,6 @@
           "name": "Nautilus",
           "group": "Passive",
           "status": "partial",
-          "source": "crates/pumpkin-core/src/entity/passive/nautilus.rs",
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
@@ -2205,36 +1999,14 @@
           "id": "trader_llama",
           "name": "Trader Llama",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/trader_llama.rs",
-          "note": "Implements spit ranged combat, caravan following, and wandering-trader defense targeting.",
-          "items": [
-            {
-              "text": "Spit attacks, taming/chest state, feeding and breeding",
-              "done": true
-            },
-            {
-              "text": "Caravan following and functional chest inventory",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/trader_llama.rs",
-              "line": 52
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/ranged_attack.rs",
-              "line": 26
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "tropical_fish",
@@ -4477,29 +4249,12 @@
               "state": "closed"
             }
           ],
-          "note": "Water fluid hydration, rain hydration, crop check, fence-gate exception, and trampling are implemented. Entity upward displacement on dirt conversion remains a TODO.",
-          "items": [
-            {
-              "text": "Water/rain hydration, crop detection, fence-gate check, and trampling",
-              "done": true
-            },
-            {
-              "text": "Push entities up when converting to dirt",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/farmland.rs",
-              "line": 25
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "fence_gates",
@@ -7350,7 +7105,7 @@
           "id": "redstone-dispenser",
           "name": "Dispenser",
           "group": "Redstone",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
           "ids": [
             "minecraft:dispenser"
@@ -7382,39 +7137,12 @@
               "state": "closed"
             }
           ],
-          "note": "Implements projectiles, buckets, fire charges, flint and steel, shears, saddles, TNT, shulker boxes, armor, boats, bone meal, chest-on-equine, and armadillo brush dispensing.",
-          "items": [
-            {
-              "text": "Projectiles, buckets, ignition, shears, TNT, shulkers, and armor",
-              "done": true
-            },
-            {
-              "text": "Bone meal, boat, chest-on-equine, and brush dispensing",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "dispense_boat",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
-              "line": 525
-            },
-            {
-              "label": "dispense_bone_meal, dispense_brush, and dispense_chest",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
-              "line": 931
-            },
-            {
-              "label": "DispenserBlockEntity",
-              "source": "crates/pumpkin-core/src/block/entities/dispenser.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "redstone-dropper",
@@ -8636,14 +8364,6 @@
           "group": "Placeables",
           "status": "done",
           "source": "crates/pumpkin-core/src/item/items/minecart.rs",
-          "ids": [
-            "minecraft:minecart",
-            "minecraft:tnt_minecart",
-            "minecraft:chest_minecart",
-            "minecraft:hopper_minecart",
-            "minecraft:furnace_minecart",
-            "minecraft:command_block_minecart"
-          ],
           "issues": [
             {
               "number": 3880,
