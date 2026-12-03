@@ -1,6 +1,6 @@
 {
   "version": "26.3-26.63",
-  "commit": "09083b2fc0ab58826327876a5b9a62224497d44b",
+  "commit": "c8cc341a502a448a891e6aac6a8e42bd098f6802",
   "updated": "2026-12-02",
   "categories": [
     {
@@ -652,50 +652,14 @@
           "id": "spider",
           "name": "Spider",
           "group": "Hostile",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/spider.rs",
-          "note": "Implements daylight-gated targeting, armadillo avoidance, LeapAtTargetGoal, and wall-climber navigation with climbing metadata sync.",
-          "items": [
-            {
-              "text": "Daylight-neutral targeting (`SpiderTargetGoal`)",
-              "done": true
-            },
-            {
-              "text": "`AvoidEntityGoal` for armadillos",
-              "done": true
-            },
-            {
-              "text": "`LeapAtTargetGoal` and wall-climber navigation",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Navigator::wall_climber and LeapAtTargetGoal in spider setup",
-              "source": "crates/pumpkin-core/src/entity/mob/spider.rs",
-              "line": 102
-            },
-            {
-              "label": "Spider target goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/active_target.rs",
-              "line": 35
-            },
-            {
-              "label": "Spider attack goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/spider_attack.rs",
-              "line": 14
-            },
-            {
-              "label": "LeapAtTargetGoal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/leap_at_target.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "stray",
@@ -1338,34 +1302,12 @@
           "group": "Passive",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/fox/mod.rs",
-          "note": "Stalking, crouching, pouncing, breeding/trust, and defending trusted players are implemented. Powder-snow climbing, shelter/sleeping, and berry foraging goals remain unimplemented.",
-          "items": [
-            {
-              "text": "Breeding, trust, `DefendTrustedTargetGoal`, `StalkPreyGoal`, and `PounceGoal`",
-              "done": true
-            },
-            {
-              "text": "Powder-snow climbing, shelter/sleeping, and berry foraging goals",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "FoxEntity::new",
-              "source": "crates/pumpkin-core/src/entity/passive/fox/mod.rs",
-              "line": 129
-            },
-            {
-              "label": "StalkPreyGoal & PounceGoal",
-              "source": "crates/pumpkin-core/src/entity/passive/fox/goals.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "frog",
