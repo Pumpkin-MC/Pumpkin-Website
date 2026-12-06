@@ -1,7 +1,7 @@
 {
   "version": "26.3-26.63",
-  "commit": "07eb55c05eb492e216aeea765f2c6fd432992a6f",
-  "updated": "2026-12-05",
+  "commit": "62916a138e8d278d110d65410e736facd26f1016",
+  "updated": "2026-12-06",
   "categories": [
     {
       "id": "entities",
@@ -20,7 +20,7 @@
             {
               "number": 1960,
               "title": "Blazes can't fly",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
@@ -163,7 +163,7 @@
           "id": "enderman",
           "name": "Enderman",
           "group": "Hostile",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/enderman.rs",
           "issues": [
             {
@@ -172,34 +172,12 @@
               "state": "open"
             }
           ],
-          "note": "Implements stare provocation, teleportation, water/rain damage, sunlight avoidance, and block carrying with death drops.",
-          "items": [
-            {
-              "text": "Stare/player chase, anger reset and validated teleportation",
-              "done": true
-            },
-            {
-              "text": "Sunlight avoidance and dropping the carried block on death",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/enderman.rs",
-              "line": 53
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/active_target.rs",
-              "line": 35
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "endermite",
@@ -403,31 +381,14 @@
           "id": "phantom",
           "name": "Phantom",
           "group": "Hostile",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/phantom.rs",
-          "note": "Implements circling and swooping flight AI, cat avoidance, insomnia-based natural spawning, and size-scaled damage.",
-          "items": [
-            {
-              "text": "Look behaviour and zero gravity",
-              "done": true
-            },
-            {
-              "text": "Circling flight and sweeping attacks",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "b45bc903dee3f78d4c5d54d7cee87886968409f6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/phantom.rs",
-              "line": 16
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "piglin",
@@ -500,36 +461,14 @@
           "id": "pillager",
           "name": "Pillager",
           "group": "Hostile",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/pillager.rs",
-          "note": "Implements crossbow combat, raid movement, revenge targeting, and creaking avoidance.",
-          "items": [
-            {
-              "text": "Crossbow charging/shooting, patrol and raid movement",
-              "done": true
-            },
-            {
-              "text": "Avoid creaking entities and retaliate against attackers",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/pillager.rs",
-              "line": 42
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/ranged_crossbow_attack.rs",
-              "line": 44
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "ravager",
@@ -577,29 +516,12 @@
           "group": "Hostile",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/silverfish.rs",
-          "note": "The countdown decreases but does not scan/break infested blocks on expiry. No stone-merging behaviour is wired.",
-          "items": [
-            {
-              "text": "Melee, revenge and damage-triggered countdown",
-              "done": true
-            },
-            {
-              "text": "Wake infested-block silverfish and merge with stone",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/silverfish.rs",
-              "line": 23
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "skeleton",
@@ -678,7 +600,7 @@
           "id": "sulfur_cube",
           "name": "Sulfur Cube",
           "group": "Hostile",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/sulfur_cube.rs",
           "issues": [
             {
@@ -687,29 +609,12 @@
               "state": "closed"
             }
           ],
-          "note": "Implements sulfur cube jumping movement, body rotation/hydration, block-consumption conversion, shearing, and elastic entity bouncing.",
-          "items": [
-            {
-              "text": "Jumping movement, hydration, and elastic bouncing",
-              "done": true
-            },
-            {
-              "text": "Block consumption, body item storage, and shearing",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "SulfurCubeEntity implementation",
-              "source": "crates/pumpkin-core/src/entity/mob/sulfur_cube.rs",
-              "line": 1
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "vex",
@@ -717,29 +622,12 @@
           "group": "Hostile",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/vex.rs",
-          "note": "Only generic ground goals are present. Flying charge, owner-target copying and summoned lifetime management are not implemented.",
-          "items": [
-            {
-              "text": "Generic melee and targeting",
-              "done": true
-            },
-            {
-              "text": "Flying charge movement, owner target copying and limited lifetime",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/vex.rs",
-              "line": 20
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "vindicator",
@@ -906,36 +794,14 @@
           "id": "zombified_piglin",
           "name": "Zombified Piglin",
           "group": "Hostile",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/mob/zombified_piglin.rs",
-          "note": "Implements anger targeting, group alerts, spear-use combat, and baby/jockey spawning.",
-          "items": [
-            {
-              "text": "Anger targeting, universal reset, revenge and group alerts",
-              "done": true
-            },
-            {
-              "text": "Spear-specific attack behaviour",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombified_piglin.rs",
-              "line": 40
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/behavior/neutral.rs",
-              "line": 12
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "ender_dragon",
@@ -943,29 +809,12 @@
           "group": "Boss",
           "status": "partial",
           "source": "crates/pumpkin-core/src/entity/boss/ender_dragon.rs",
-          "note": "Dragon parts are constructed but not registered in the world. Main-box collision handling does not implement the full part-based damage/contact semantics.",
-          "items": [
-            {
-              "text": "Flight phases, crystals, multipart positions and block breaking",
-              "done": true
-            },
-            {
-              "text": "Register hit-testable parts and apply part-based contact/knockback checks",
-              "done": false
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/boss/ender_dragon.rs",
-              "line": 48
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "wither",
@@ -1061,36 +910,14 @@
           "id": "bee",
           "name": "Bee",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/bee.rs",
-          "note": "Implements anger/sting combat, flower pollination, crop growth, and beehive/bee-nest entry and occupancy lifecycle.",
-          "items": [
-            {
-              "text": "Anger, sting combat, and flight movement",
-              "done": true
-            },
-            {
-              "text": "Hive entry/exit, pollination and crop growth",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "BeeEntity goals and hive entry logic",
-              "source": "crates/pumpkin-core/src/entity/passive/bee.rs",
-              "line": 265
-            },
-            {
-              "label": "BeehiveBlockEntity occupancy and release tick",
-              "source": "crates/pumpkin-core/src/block/entities/beehive.rs",
-              "line": 137
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "camel",
@@ -1422,7 +1249,7 @@
           "id": "iron_golem",
           "name": "Iron Golem",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/iron_golem.rs",
           "issues": [
             {
@@ -1431,34 +1258,12 @@
               "state": "closed"
             }
           ],
-          "note": "Implements village patrol/return goals, village defense targeting, high-knockback melee, crackiness stages, and iron-ingot repair.",
-          "items": [
-            {
-              "text": "Melee, neutral anger, flower offering and attack animation",
-              "done": true
-            },
-            {
-              "text": "Village-defence targeting",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/iron_golem.rs",
-              "line": 41
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/behavior/neutral.rs",
-              "line": 12
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "llama",
@@ -1996,31 +1801,14 @@
           "id": "turtle",
           "name": "Turtle",
           "group": "Passive",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/entity/passive/turtle.rs",
-          "note": "Implements home-beach egg laying, amphibious navigation and move control, seagrass breeding, and lightning bowl drops.",
-          "items": [
-            {
-              "text": "Feeding, breeding and egg state fields",
-              "done": true
-            },
-            {
-              "text": "Egg laying, home return and long-distance swimming",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "b45bc903dee3f78d4c5d54d7cee87886968409f6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/turtle.rs",
-              "line": 36
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "wolf",
@@ -3345,41 +3133,14 @@
           "id": "beehive",
           "name": "Beehive & Bee Nest",
           "group": "Blocks",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/block/blocks/beehive.rs",
-          "note": "Implements honey level harvesting, shearing, bee occupancy storage, nectar timers, and ticking bee release.",
-          "items": [
-            {
-              "text": "Honey level updates, shearing, and bottle harvesting",
-              "done": true
-            },
-            {
-              "text": "Bee entry/release and ticking hive lifecycle",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "BeehiveBlock behaviour",
-              "source": "crates/pumpkin-core/src/block/blocks/beehive.rs",
-              "line": 172
-            },
-            {
-              "label": "BeehiveBlockEntity::tick and add_occupant",
-              "source": "crates/pumpkin-core/src/block/entities/beehive.rs",
-              "line": 137
-            },
-            {
-              "label": "BeeEntity hive entry",
-              "source": "crates/pumpkin-core/src/entity/passive/bee.rs",
-              "line": 265
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "blast_furnace",
@@ -3462,7 +3223,7 @@
           "id": "campfire",
           "name": "Campfire",
           "group": "Blocks",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/block/blocks/campfire.rs",
           "issues": [
             {
@@ -3476,34 +3237,12 @@
               "state": "open"
             }
           ],
-          "note": "Implements cooking, smoke/signal states, extinguishing, entity fire damage, and ignition by burning projectiles.",
-          "items": [
-            {
-              "text": "Placement, cooking inventory and collision damage",
-              "done": true
-            },
-            {
-              "text": "Ignition from burning projectile impact",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/campfire.rs",
-              "line": 27
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/entities/campfire.rs",
-              "line": 27
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "candle_cakes",
@@ -5046,7 +4785,7 @@
             {
               "number": 3514,
               "title": "Uncharged respawn anchors explode outside the Nether",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -6888,7 +6627,7 @@
           "id": "redstone-bell",
           "name": "Bell",
           "group": "Redstone",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/block/blocks/redstone/bell.rs",
           "ids": [
             "minecraft:bell"
@@ -6897,7 +6636,7 @@
             {
               "number": 3631,
               "title": "Bells never resonate or reveal nearby raiders",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3003,
@@ -6907,37 +6646,15 @@
             {
               "number": 3002,
               "title": "Bell animation missing",
-              "state": "open"
+              "state": "closed"
             }
           ],
-          "note": "Implements directional ringing, synced block events, and BlockChange game event emission.",
-          "items": [
-            {
-              "text": "Interaction/projectile/redstone ringing",
-              "done": true
-            },
-            {
-              "text": "Activation game events",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/bell.rs",
-              "line": 22
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/entities/bell.rs",
-              "line": 23
-            }
-          ]
+            "current": false
+          }
         },
         {
           "id": "redstone-buttons",
@@ -8315,7 +8032,7 @@
             {
               "number": 3071,
               "title": "Minecarts not going uphill",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
