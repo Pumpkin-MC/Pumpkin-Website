@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
+import { languageTag, useI18n } from "../../i18n";
+import { formatMessage, formatNumber, formatTime } from "../../i18n/format";
+import { rich } from "../../i18n/rich";
 import { readCache, writeCache } from "../../lib/cache";
 import { DISCORD_URL, DOCS_URL, GITHUB_URL } from "../../links";
-import { languageTag, useI18n } from "../../i18n";
-import { formatMessage } from "../../i18n/format";
-import { rich } from "../../i18n/rich";
 
 interface Contributor {
   login: string;
@@ -13,6 +13,8 @@ interface Contributor {
   type: string;
 }
 
+type LoadError = { kind: "rateLimit"; resetAt: number | null } | { kind: "other" };
+
 const GITHUB_REPO = "Pumpkin-MC/Pumpkin";
 const CACHE_KEY = "pumpkin_contributors";
 const CACHE_TTL_MS = 60 * 60 * 1000;
@@ -20,6 +22,13 @@ const COUNT_UP_MS = 1500;
 const TOP_COUNT = 5;
 
 const inlineLink = "font-semibold text-pumpkin underline underline-offset-3 hover:text-fg";
+
+/** Raised when the GitHub API rate limit blocks the contributor list. */
+class RateLimitError extends Error {
+  constructor(readonly resetAt: number | null) {
+    super("GitHub API rate limit reached");
+  }
+}
 
 function hasHost(url: string, hostname: string): boolean {
   try {
@@ -47,7 +56,7 @@ async function fetchAllContributors(): Promise<Contributor[]> {
     const response = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/contributors?per_page=100&page=${page}`);
     if (response.status === 403) {
       const reset = response.headers.get("X-RateLimit-Reset");
-      throw new Error(`RATE_LIMIT:${reset ?? ""}`);
+      throw new RateLimitError(reset ? Number(reset) * 1000 : null);
     }
     if (!response.ok) throw new Error("Failed to fetch contributors");
     const batch = (await response.json()) as Contributor[];
@@ -83,14 +92,15 @@ function useCountUp(target: number | null): number {
 function Tally({ target, label }: { target: number | null; label: string }) {
   const { lang } = useI18n();
   const value = useCountUp(target);
+  const locale = languageTag(lang);
 
   return (
     <span className="flex items-baseline gap-3">
       <span className="grid text-[clamp(3rem,8vw,5.5rem)] leading-none font-extrabold tracking-[-0.02em] text-fg tabular-nums">
         <span aria-hidden="true" className="invisible col-start-1 row-start-1">
-          {target === null ? "-" : target.toLocaleString(languageTag(lang))}
+          {target === null ? "-" : formatNumber(target, locale)}
         </span>
-        <span className="col-start-1 row-start-1">{target === null ? "-" : value.toLocaleString(languageTag(lang))}</span>
+        <span className="col-start-1 row-start-1">{target === null ? "-" : formatNumber(value, locale)}</span>
       </span>
       <span className="font-mono text-sm text-muted md:text-base">{label}</span>
     </span>
@@ -98,7 +108,8 @@ function Tally({ target, label }: { target: number | null; label: string }) {
 }
 
 function TopContributors({ contributors }: { contributors: Contributor[] }) {
-  const { t, lang } = useI18n();
+  const { lang, t } = useI18n();
+  const locale = languageTag(lang);
   const most = contributors[0]?.contributions ?? 1;
 
   return (
@@ -124,7 +135,7 @@ function TopContributors({ contributors }: { contributors: Contributor[] }) {
               </div>
             </div>
             <span className="font-mono text-sm text-muted tabular-nums">
-              <span className="text-fg">{contributor.contributions.toLocaleString(languageTag(lang))}</span>{" "}{t.contributorsPage.commits}
+              <span className="text-fg">{formatNumber(contributor.contributions, locale)}</span> {t.contributors.commits}
             </span>
           </li>
         );
@@ -134,13 +145,15 @@ function TopContributors({ contributors }: { contributors: Contributor[] }) {
 }
 
 function AvatarWall({ contributors }: { contributors: Contributor[] }) {
-  const { t, lang } = useI18n();
+  const { lang, t } = useI18n();
+  const locale = languageTag(lang);
+
   return (
     <ul className="grid grid-cols-[repeat(auto-fill,minmax(3.25rem,1fr))] gap-2 md:grid-cols-[repeat(auto-fill,minmax(4rem,1fr))]">
       {contributors.map((contributor) => {
-        const label = formatMessage(t.contributorsPage.contributorLabel, {
+        const label = formatMessage(t.contributors.contributorLabel, {
           name: contributor.login,
-          count: contributor.contributions.toLocaleString(languageTag(lang)),
+          count: formatNumber(contributor.contributions, locale),
         });
         return (
           <li key={contributor.login}>
@@ -179,12 +192,11 @@ function WallPlaceholder() {
   );
 }
 
-type ContributorError = { kind: "load" } | { kind: "rateLimit"; resetAt: number | null };
-
 export default function Contributors() {
-  const { t, lang } = useI18n();
+  const { lang, t } = useI18n();
+  const locale = languageTag(lang);
   const [contributors, setContributors] = useState<Contributor[] | null>(null);
-  const [error, setError] = useState<ContributorError | null>(null);
+  const [error, setError] = useState<LoadError | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -197,43 +209,39 @@ export default function Contributors() {
       })
       .catch((failure: unknown) => {
         if (cancelled) return;
-        const message = failure instanceof Error ? failure.message : "";
-        if (message.startsWith("RATE_LIMIT:")) {
-          const resetAt = Number(message.slice("RATE_LIMIT:".length)) * 1000;
-          setError({ kind: "rateLimit", resetAt: Number.isFinite(resetAt) && resetAt > 0 ? resetAt : null });
-        } else {
-          setError({ kind: "load" });
-        }
+        setError(
+          failure instanceof RateLimitError
+            ? { kind: "rateLimit", resetAt: failure.resetAt }
+            : { kind: "other" },
+        );
       });
     return () => {
       cancelled = true;
     };
   }, []);
 
-  const errorMessage = error?.kind === "rateLimit"
-    ? error.resetAt === null
-      ? t.contributorsPage.rateLimitSoon
-      : formatMessage(t.contributorsPage.rateLimitReset, {
-          time: new Date(error.resetAt).toLocaleTimeString(languageTag(lang)),
-        })
-    : t.contributorsPage.loadError;
-
   const totalCommits = contributors?.reduce((sum, contributor) => sum + contributor.contributions, 0) ?? null;
   const top = contributors?.slice(0, TOP_COUNT) ?? [];
   const everyoneElse = contributors?.slice(TOP_COUNT) ?? [];
+  const errorMessage = error
+    ? error.kind === "rateLimit"
+      ? formatMessage(error.resetAt ? t.contributors.rateLimitReset : t.contributors.rateLimitSoon, {
+          time: error.resetAt ? formatTime(new Date(error.resetAt), locale) : "",
+        })
+      : t.contributors.loadError
+    : "";
 
   return (
     <>
       <section className="mx-auto max-w-325 px-5 pt-14 md:px-8 md:pt-20">
         <h1 className="text-[clamp(2.6rem,6vw,5rem)] leading-[0.98] font-extrabold tracking-[-0.015em]">
-          {t.contributorsPage.title}<span className="text-pumpkin">.</span>
+          {t.contributors.title}
+          <span className="text-pumpkin">.</span>
         </h1>
-        <p className="mt-5 max-w-xl text-lg text-muted md:text-xl">
-          {t.contributorsPage.description}
-        </p>
+        <p className="mt-5 max-w-xl text-lg text-muted md:text-xl">{t.contributors.description}</p>
         <div className="mt-10 flex flex-wrap gap-x-14 gap-y-4 border-y-2 border-white/15 py-6">
-          <Tally target={contributors?.length ?? null} label={t.contributorsPage.contributors} />
-          <Tally target={totalCommits} label={t.contributorsPage.commits} />
+          <Tally target={contributors?.length ?? null} label={t.contributors.contributors} />
+          <Tally target={totalCommits} label={t.contributors.commits} />
         </div>
       </section>
 
@@ -242,9 +250,11 @@ export default function Contributors() {
           <div className="border-l-3 border-danger bg-danger/10 px-5 py-4">
             <p className="font-bold text-danger">{errorMessage}</p>
             <p className="mt-2 text-sm text-muted">
-              {rich(t.contributorsPage.fullList, {
-                github: (children) => (
-                  <a href={`${GITHUB_URL}/graphs/contributors`} className={inlineLink}>{children}</a>
+              {rich(t.contributors.fullList, {
+                github: (text) => (
+                  <a href={`${GITHUB_URL}/graphs/contributors`} className={inlineLink}>
+                    {text}
+                  </a>
                 ),
               })}
             </p>
@@ -252,18 +262,20 @@ export default function Contributors() {
         ) : (
           <div className="grid gap-14 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-16">
             <div className="lg:sticky lg:top-28 lg:self-start">
-              <h2 className="mb-6 text-2xl font-extrabold md:text-3xl">{t.contributorsPage.mostCommits}</h2>
+              <h2 className="mb-6 text-2xl font-extrabold md:text-3xl">{t.contributors.mostCommits}</h2>
               {contributors ? (
                 <TopContributors contributors={top} />
               ) : (
-                <p className="text-muted">{t.contributorsPage.loading}</p>
+                <p className="text-muted">{t.contributors.loading}</p>
               )}
             </div>
             <div>
               <div className="mb-6 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-                <h2 className="text-2xl font-extrabold md:text-3xl">{t.contributorsPage.everyoneElse}</h2>
+                <h2 className="text-2xl font-extrabold md:text-3xl">{t.contributors.everyoneElse}</h2>
                 {contributors && (
-                  <span className="font-mono text-sm text-muted">{formatMessage(t.contributorsPage.peopleCount, { count: everyoneElse.length.toLocaleString(languageTag(lang)) })}</span>
+                  <span className="font-mono text-sm text-muted">
+                    {formatMessage(t.contributors.people, { count: formatNumber(everyoneElse.length, locale) })}
+                  </span>
                 )}
               </div>
               {contributors ? <AvatarWall contributors={everyoneElse} /> : <WallPlaceholder />}
@@ -275,18 +287,18 @@ export default function Contributors() {
       <section className="border-t-3 border-pumpkin bg-surface">
         <div className="mx-auto flex max-w-325 flex-wrap items-center justify-between gap-x-10 gap-y-6 px-5 py-12 md:px-8">
           <div className="max-w-xl">
-            <h2 className="text-2xl font-extrabold md:text-3xl">{t.contributorsPage.contributeTitle}</h2>
-            <p className="mt-2 text-muted">{t.contributorsPage.contributeDescription}</p>
+            <h2 className="text-2xl font-extrabold md:text-3xl">{t.contributors.contributeTitle}</h2>
+            <p className="mt-2 text-muted">{t.contributors.contributeDescription}</p>
           </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <a href={`${DOCS_URL}/developer/contributing`} className={inlineLink}>
-              {t.contributorsPage.guide}
+              {t.contributors.guide}
             </a>
             <a href={GITHUB_URL} className={inlineLink}>
-              {t.contributorsPage.github}
+              {t.contributors.github}
             </a>
             <a href={DISCORD_URL} className={inlineLink}>
-              {t.contributorsPage.discord}
+              {t.contributors.discord}
             </a>
           </div>
         </div>

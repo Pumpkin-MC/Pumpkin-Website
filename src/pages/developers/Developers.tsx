@@ -1,13 +1,12 @@
-import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { ButtonLink } from "../../components/Button";
+import { useI18n } from "../../i18n";
+import { formatMessage } from "../../i18n/format";
+import { rich } from "../../i18n/rich";
 import { DISCORD_URL, DOCS_URL, GITHUB_URL } from "../../links";
 import { useCopy } from "../../lib/useCopy";
 import { CodeBlock, TokenLine, tokensFor } from "./CodeBlock";
-import { createGuides, guideIds, isCodeSample, type GuideId } from "./guides";
-import { useI18n, type Messages } from "../../i18n";
-import { rich } from "../../i18n/rich";
-import { formatMessage } from "../../i18n/format";
-import type { SnippetName } from "./snippet-languages";
+import { GUIDE_IDS, getFirstSteps, getGuides, isCodeSample, type GuideId } from "./guides";
 import { snippets } from "./snippets";
 
 const REFLECTION_CALL = /\.(getMethod|getField|getConstructor|invoke|newInstance)\(|Class\.forName\(/g;
@@ -19,62 +18,19 @@ function countReflectionCalls(code: string): number {
 const highlight = "inline-block border-2 border-pumpkin bg-pumpkin px-[0.2em] text-black";
 const sectionTitle = "text-[clamp(2rem,4vw,3rem)] leading-[1.05] font-extrabold tracking-[-0.01em] text-balance";
 
-function getComparison(t: Messages["developersPage"]) {
-  return [
-    {
-      id: "spigot",
-      tab: "Spigot",
-      badge: t.comparison.spigot.badge,
-      file: "WelcomeListener.java",
-      tone: "border-danger",
-      badgeTone: "bg-danger",
-      snippet: "javaReflection",
-      facts: [formatMessage(t.comparison.reflectionCalls, { count: countReflectionCalls(snippets.javaReflection) }), ...t.comparison.spigot.facts],
-    },
-    {
-      id: "pumpkin",
-      tab: "Pumpkin",
-      badge: t.comparison.pumpkin.badge,
-      file: "lib.rs",
-      tone: "border-success",
-      badgeTone: "bg-success",
-      snippet: "rustNative",
-      facts: [formatMessage(t.comparison.reflectionCalls, { count: countReflectionCalls(snippets.rustNative) }), ...t.comparison.pumpkin.facts],
-    },
-  ] as const;
-}
-
 type Side = "spigot" | "pumpkin";
 
 function guideFromHash(): GuideId | null {
   const id = window.location.hash.replace(/^#guide-/, "");
-  return guideIds.includes(id as GuideId) ? (id as GuideId) : null;
+  return (GUIDE_IDS as readonly string[]).includes(id) ? (id as GuideId) : null;
 }
 
 const inlineLink = "font-semibold text-pumpkin underline underline-offset-3 hover:text-fg";
 
-function getFirstSteps(t: Messages["developersPage"]): Record<GuideId, { snippet: SnippetName } | { note: ReactNode }> {
-  return {
-    rust: { snippet: "rustTarget" },
-    python: { snippet: "pythonInstall" },
-    csharp: { snippet: "csharpInstall" },
-    c: { note: rich(t.firstSteps.c, { sdk: (children) => <a href="https://github.com/WebAssembly/wasi-sdk/releases" className={inlineLink}>{children}</a> }) },
-    go: { snippet: "goInstall" },
-    kotlin: { snippet: "kotlinClone" },
-    d: { note: rich(t.firstSteps.d, {
-      ldc: (children) => <a href="https://github.com/ldc-developers/ldc" className={inlineLink}>{children}</a>,
-      dub: (children) => <a href="https://dub.pm/" className={inlineLink}>{children}</a>,
-    }) },
-    zig: { snippet: "zigFetch" },
-    typescript: { note: rich(t.firstSteps.typescript, { api: (children) => <a href="https://github.com/Pumpkin-MC/pumpkin-api-ts" className={inlineLink}>{children}</a> }) },
-  };
-}
-
 function StartPicker() {
-  const { t: messages } = useI18n();
-  const t = messages.developersPage;
-  const guides = createGuides(t);
-  const firstSteps = getFirstSteps(t);
+  const { t } = useI18n();
+  const guides = useMemo(() => getGuides(t), [t]);
+  const firstSteps = useMemo(() => getFirstSteps(t), [t]);
   const [active, setActive] = useState<GuideId>("rust");
   const [pinned, setPinned] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -124,11 +80,11 @@ function StartPicker() {
 
   return (
     <div ref={rootRef} className="group/start min-w-0">
-      <p className="mb-4 font-mono text-sm text-muted">{t.picker.title}</p>
+      <p className="mb-4 font-mono text-sm text-muted">{t.developers.picker.title}</p>
       <div
         ref={listRef}
         role="tablist"
-        aria-label={t.picker.languageLabel}
+        aria-label={t.developers.picker.language}
         className="relative flex flex-wrap gap-x-5 gap-y-1 lg:flex-col lg:gap-0"
       >
         {markerTop !== null && (
@@ -185,10 +141,10 @@ function StartPicker() {
             <button
               type="button"
               onClick={copy}
-              aria-label={copied ? t.code.commandCopied : t.code.copyCommand}
+              aria-label={copied ? t.developers.guides.copiedCommand : t.developers.guides.copyCommand}
               className="shrink-0 cursor-pointer text-xs font-bold tracking-wider text-pumpkin uppercase hover:text-fg"
             >
-              {copied ? t.code.copied : t.code.copy}
+              {copied ? t.developers.guides.copied : t.developers.guides.copy}
             </button>
           </>
         ) : (
@@ -209,10 +165,10 @@ function StartPicker() {
       </div>
       <p className="mt-3 text-sm text-muted">
         {guide.steps.length > 0
-          ? formatMessage(t.picker.firstStep, { count: guide.steps.length, language: guide.label })
-          : formatMessage(t.picker.noGuide, { language: guide.label })}{" "}
+          ? formatMessage(t.developers.picker.firstStep, { count: guide.steps.length, language: guide.label })
+          : formatMessage(t.developers.picker.noGuide, { language: guide.label })}{" "}
         <a href={`#guide-${guide.id}`} className={inlineLink}>
-          {t.picker.openGuide}
+          {t.developers.picker.open}
         </a>
       </p>
     </div>
@@ -220,27 +176,26 @@ function StartPicker() {
 }
 
 function Hero() {
-  const { t: messages } = useI18n();
-  const t = messages.developersPage;
+  const { t } = useI18n();
+
   return (
     <section className="border-b-3 border-pumpkin">
       <div className="mx-auto grid max-w-325 gap-10 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:items-center lg:gap-16">
         <div>
           <p className="mb-5 font-mono text-sm text-muted">
-            <s className="decoration-danger decoration-2">{t.hero.overline}</s>
+            <s className="decoration-danger decoration-2">{t.developers.hero.overline}</s>
           </p>
           <h1 className="text-[clamp(2.6rem,6vw,5rem)] leading-[0.98] font-extrabold tracking-[-0.015em] text-balance">
-            {t.hero.title}<span className="text-pumpkin">.</span>
+            {t.developers.hero.title}
+            <span className="text-pumpkin">.</span>
           </h1>
-          <p className="mt-6 max-w-xl text-lg text-muted md:text-xl">
-            {t.hero.description}
-          </p>
+          <p className="mt-6 max-w-xl text-lg text-muted md:text-xl">{t.developers.hero.description}</p>
           <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
             <a href={`${DOCS_URL}/plugin-dev/introduction`} className={inlineLink}>
-              {t.hero.docs}
+              {t.developers.hero.docs}
             </a>
             <a href={GITHUB_URL} className={inlineLink}>
-              {t.hero.source}
+              {t.developers.hero.source}
             </a>
           </div>
         </div>
@@ -251,25 +206,53 @@ function Hero() {
 }
 
 function Comparison() {
-  const { t: messages } = useI18n();
-  const t = messages.developersPage;
+  const { t } = useI18n();
   const [side, setSide] = useState<Side>("spigot");
-  const comparison = getComparison(t);
+  const { comparison } = t.developers;
+
+  const panels = [
+    {
+      id: "spigot",
+      tab: "Spigot",
+      file: "WelcomeListener.java",
+      tone: "border-danger",
+      badgeTone: "bg-danger",
+      snippet: "javaReflection",
+      badge: comparison.spigot.badge,
+      facts: [
+        formatMessage(comparison.reflectionCalls, { count: countReflectionCalls(snippets.javaReflection) }),
+        ...comparison.spigot.facts,
+      ],
+    },
+    {
+      id: "pumpkin",
+      tab: "Pumpkin",
+      file: "lib.rs",
+      tone: "border-success",
+      badgeTone: "bg-success",
+      snippet: "rustNative",
+      badge: comparison.pumpkin.badge,
+      facts: [
+        formatMessage(comparison.reflectionCalls, { count: countReflectionCalls(snippets.rustNative) }),
+        ...comparison.pumpkin.facts,
+      ],
+    },
+  ] as const;
 
   return (
     <section className="py-14 md:py-20">
       <div className="mx-auto mb-8 max-w-325 px-5 md:px-8">
         <h2 className={`${sectionTitle} max-w-3xl`}>
-          {rich(t.comparison.title, { hl: (children) => <span className={highlight}>{children}</span> })}
+          {rich(comparison.title, {
+            hl: (text) => <span className={highlight}>{text}</span>,
+          })}
         </h2>
-        <p className="mt-4 max-w-3xl text-lg text-muted">
-          {t.comparison.description}
-        </p>
+        <p className="mt-4 max-w-3xl text-lg text-muted">{comparison.description}</p>
       </div>
 
       <div className="mx-auto max-w-400 px-5 md:px-8">
-        <div role="tablist" aria-label={t.comparison.chooseApi} className="mb-4 grid grid-cols-2 border-3 border-fg lg:hidden">
-          {comparison.map((panel) => (
+        <div role="tablist" aria-label={comparison.api} className="mb-4 grid grid-cols-2 border-3 border-fg lg:hidden">
+          {panels.map((panel) => (
             <button
               key={panel.id}
               type="button"
@@ -286,7 +269,7 @@ function Comparison() {
         </div>
 
         <div className="grid gap-6 lg:grid-cols-2">
-          {comparison.map((panel) => (
+          {panels.map((panel) => (
             <article
               key={panel.id}
               id={`compare-${panel.id}`}
@@ -327,14 +310,14 @@ function Comparison() {
 }
 
 function Features() {
-  const { t: messages } = useI18n();
-  const t = messages.developersPage;
+  const { t } = useI18n();
+
   return (
     <section className="border-t-3 border-pumpkin bg-surface">
       <div className="mx-auto max-w-325 px-5 py-14 md:px-8 md:py-20">
-        <h2 className={`${sectionTitle} mb-10`}>{t.featuresTitle}</h2>
+        <h2 className={`${sectionTitle} mb-10`}>{t.developers.featuresTitle}</h2>
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          {t.features.map((feature) => (
+          {t.developers.features.map((feature) => (
             <div key={feature.title} className="border-3 border-pumpkin bg-ink p-6 brutal-4">
               <h3 className="mb-3 font-extrabold text-pumpkin text-xl/tight">{feature.title}</h3>
               <p>
@@ -349,9 +332,8 @@ function Features() {
 }
 
 function QuickStart() {
-  const { t: messages } = useI18n();
-  const t = messages.developersPage;
-  const guides = createGuides(t);
+  const { t } = useI18n();
+  const guides = useMemo(() => getGuides(t), [t]);
   const [active, setActive] = useState<GuideId>("rust");
 
   useEffect(() => {
@@ -376,17 +358,17 @@ function QuickStart() {
       <div className="mx-auto max-w-325 px-5 py-14 md:px-8 md:py-20">
         <div className="mb-10 max-w-3xl">
           <h2 className={sectionTitle}>
-            {rich(t.quickStart.title, { hl: (children) => <span className={highlight}>{children}</span> })}
+            {rich(t.developers.quickStart.title, {
+              hl: (text) => <span className={highlight}>{text}</span>,
+            })}
           </h2>
-          <p className="mt-4 text-lg text-muted">
-            {t.quickStart.description}
-          </p>
+          <p className="mt-4 text-lg text-muted">{t.developers.quickStart.description}</p>
         </div>
 
         <div className="grid gap-8 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-12">
           <div
             role="tablist"
-            aria-label={t.picker.languageLabel}
+            aria-label={t.developers.picker.language}
             className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 lg:sticky lg:top-28 lg:mx-0 lg:flex-col lg:self-start lg:overflow-visible lg:px-0"
           >
             {guides.map((guide) => (
@@ -435,9 +417,13 @@ function QuickStart() {
                 ))}
               </ol>
               <p className="mt-10 border-t border-white/15 pt-5 text-muted">
-                {rich(formatMessage(t.quickStart.walkthrough, { documentation: guide.docsLabel }), { docs: (children) => (
-                  <a href={guide.docsHref} className="font-semibold text-pumpkin underline underline-offset-3 hover:text-fg">{children}</a>
-                ) })}
+                {rich(formatMessage(t.developers.quickStart.walkthrough, { documentation: guide.docsLabel }), {
+                  docs: (text) => (
+                    <a href={guide.docsHref} className="font-semibold text-pumpkin underline underline-offset-3 hover:text-fg">
+                      {text}
+                    </a>
+                  ),
+                })}
               </p>
             </div>
           ))}
@@ -448,21 +434,21 @@ function QuickStart() {
 }
 
 function ReadyToBuild() {
-  const { t: messages } = useI18n();
-  const t = messages.developersPage;
+  const { t } = useI18n();
+
   return (
     <section className="mx-auto max-w-225 px-5 pb-16 md:px-8 md:pb-24">
       <div className="border-3 border-pumpkin bg-surface px-6 py-10 text-center brutal-4 md:px-12 md:py-14 md:brutal-6">
-        <h2 className="mb-3 text-[2rem] leading-[1.05] font-extrabold text-pumpkin md:text-[2.5rem]">{t.ready.title}</h2>
-        <p className="mx-auto mb-8 max-w-xl text-lg text-muted">
-          {t.ready.description}
-        </p>
+        <h2 className="mb-3 text-[2rem] leading-[1.05] font-extrabold text-pumpkin md:text-[2.5rem]">
+          {t.developers.ready.title}
+        </h2>
+        <p className="mx-auto mb-8 max-w-xl text-lg text-muted">{t.developers.ready.description}</p>
         <div className="flex flex-wrap justify-center gap-4">
           <ButtonLink href={`${DOCS_URL}/plugin-dev/introduction`} className="w-full md:w-auto">
-            {t.ready.getStarted}
+            {t.developers.ready.getStarted}
           </ButtonLink>
           <ButtonLink href={DISCORD_URL} variant="ghost" className="w-full md:w-auto">
-            {t.ready.discord}
+            {t.developers.ready.discord}
           </ButtonLink>
         </div>
       </div>

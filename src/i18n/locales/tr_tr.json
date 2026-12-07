@@ -946,46 +946,12 @@
       "pistonBreakingPlayer": "Bloğu kıran oyuncunun bilgisinin tabanı kaldıran koda aktarılması"
     }
   },
-  "footer": {
-    "description": "Rust ile yazılmış bir Minecraft sunucusu. Hızlı açılır, az kaynak tüketir ve özgürce değiştirilebilir.",
-    "useIt": {
-      "heading": "Kullanım",
-      "gettingStarted": "İlk adımlar",
-      "configuration": "Yapılandırma",
-      "troubleshooting": "Sorun giderme"
-    },
-    "buildOnIt": {
-      "heading": "Geliştirme",
-      "pluginDocs": "Eklenti dokümantasyonu",
-      "developers": "Geliştiriciler için",
-      "examples": "Örnekler",
-      "contributing": "Katkı rehberi"
-    },
-    "follow": {
-      "heading": "Gelişmeler",
-      "blog": "Blog",
-      "stats": "İstatistikler",
-      "parity": "Vanilla özellikleri",
-      "benchmarks": "Performans testleri",
-      "sponsorship": "Sponsorluk"
-    },
-    "project": {
-      "heading": "Proje",
-      "releases": "Sürümler",
-      "reportBug": "Hata bildir",
-      "contributors": "Katkıda bulunanlar",
-      "license": "Lisans",
-      "repositories": "Tüm depolar"
-    },
-    "credit": "<purdze>purdze</purdze>, <megalith>MegalithOfficial</megalith> ve katkıda bulunanlar tarafından ❤️ ile geliştirildi · GPL-3.0",
-    "disclaimer": "Resmî bir Minecraft ürünü değildir. Mojang veya Microsoft tarafından onaylanmamıştır ve bu şirketlerle bağlantısı yoktur."
-  },
-  "downloadPage": {
+  "download": {
     "title": "Pumpkin'i indir",
     "lede": "Tek dosyayla çalışır, Java kurulumu gerektirmez. İndir, çalıştır ve oynamaya başla.",
-    "ppmPrompt": "Eklenti yöneticisini mi arıyorsun?",
+    "pluginManager": "Eklenti yöneticisini mi arıyorsun?",
     "installPpm": "ppm'i (Pumpkin Package Manager) kur ↓",
-    "releaseChannel": "Sürüm kanalı",
+    "channel": "Sürüm kanalı",
     "channels": {
       "stable": "Kararlı",
       "nightly": "Nightly"
@@ -997,10 +963,10 @@
     "downloadFor": "{system} için indir",
     "downloadNightlyFor": "{system} için nightly indir",
     "allFiles": "Tüm dosyalar",
-    "nightlyRelease": "Nightly sürüm sayfası",
     "releaseNotes": "Sürüm notları",
-    "allReleases": "Tüm sürümler",
+    "nightlyRelease": "Nightly sürüm sayfası",
     "olderVersions": "Önceki sürümler",
+    "allReleases": "Tüm sürümler",
     "releaseFiles": "İndirilebilir dosyalar",
     "system": "İşletim sistemi",
     "architecture": "Mimari",
@@ -1010,19 +976,6 @@
     "downloadFile": "{file} dosyasını indir",
     "downloadNightlyFile": "{file} nightly dosyasını indir",
     "signing": "Sürümler SignPath ile dijital olarak imzalanır. Ücretsiz kod imzalama hizmeti <signpath>SignPath.io</signpath>, sertifika ise <foundation>SignPath Foundation</foundation> tarafından sağlanır.",
-    "ppmHeading": "Resmî paket yöneticisi",
-    "ppmTitle": "Pumpkin Package Manager (ppm)",
-    "githubRepository": "GitHub deposu",
-    "marketplace": "Eklenti pazarı",
-    "ppmDescription": "<strong>ppm</strong>, Pumpkin sunucu eklentileri için resmî komut satırı aracı ve paket yöneticisidir. Eklenti pazarında WebAssembly eklentileri arayabilir, kurabilir ve güncelleyebilirsin. Etkileşimli sihirbazla yeni eklenti projeleri de oluşturabilirsin.",
-    "ppmSearch": "Anahtar kelime veya kategoriye göre eklenti ara",
-    "ppmInstall": ".wasm eklentisini indirip sunucuya kur",
-    "ppmNew": "Rust, Python, Go gibi dillerde yeni bir eklenti projesi oluştur",
-    "standalone": "Doğrudan indir:",
-    "allPpmReleases": "Tüm ppm sürümleri →",
-    "afterDownloading": "İndirdikten sonra",
-    "quickStart": "Hızlı başlangıç rehberi",
-    "discordHelp": "Discord'dan yardım al",
     "copy": "Kopyala",
     "copied": "Kopyalandı",
     "copyInstall": "Kurulum komutunu kopyala",
@@ -1031,9 +984,19 @@
     "copiedPpmInstall": "ppm kurulum komutu kopyalandı",
     "installHint": "macOS, Linux ve diğer Unix benzeri sistemler içindir. Kurulum <code>./pumpkin-server</code> klasörüne yapılır.",
     "ppmInstallHint": "<code>ppm self-install</code> komutunu çalıştırarak programı otomatik olarak <code>~/.local/bin</code> (veya <code>/usr/local/bin</code>) klasörüne kurar.",
-    "terminalLabel": "Pumpkin sunucusunun başlatılmasını gösteren animasyon",
-    "running": "çalışıyor",
-    "idle": "bekliyor",
+    "ppm": {
+      "eyebrow": "Resmî paket yöneticisi",
+      "title": "Pumpkin Package Manager (ppm)",
+      "github": "GitHub deposu",
+      "marketplace": "Eklenti pazarı",
+      "description": "<ppm>ppm</ppm>, Pumpkin Minecraft sunucu eklentileri için resmî komut satırı aracı ve paket yöneticisidir. Eklenti pazarında WebAssembly eklentileri arayabilir, kurabilir ve güncelleyebilirsin. Etkileşimli sihirbazla yeni eklenti projeleri de oluşturabilirsin.",
+      "search": "Anahtar kelime veya kategoriye göre eklenti ara",
+      "install": ".wasm eklentisini indirip sunucuya kur",
+      "new": "Rust, Python, Go gibi dillerde yeni bir eklenti projesi oluştur",
+      "standalone": "Doğrudan indir:",
+      "allReleases": "Tüm ppm sürümleri →"
+    },
+    "afterDownloading": "İndirdikten sonra",
     "steps": [
       {
         "title": "Dosyayı indir",
@@ -1048,262 +1011,41 @@
         "body": "Java Edition oyuncuları <code>25565</code>, Bedrock Edition oyuncuları <code>19132</code> portundan bağlanır. Her iki sürümün oyuncuları da aynı dünyada oynayabilir."
       },
       {
-        "title": "Ayarları yapılandır",
+        "title": "Yapılandırma",
         "body": "Tüm seçenekler için <docs>yapılandırma dokümantasyonuna</docs> bakabilirsin. Sunucuyu başlatırken sorun yaşarsan <discord>Discord</discord> üzerinden yardım isteyebilirsin."
       },
       {
         "title": "Eklenti ekle",
         "body": "WebAssembly eklentilerini resmî paket yöneticisiyle yönetebilirsin. Kurulum için <ppm>ppm</ppm> kullanabilir veya topluluğun hazırladığı eklentileri <market>eklenti pazarında</market> inceleyebilirsin."
       }
-    ]
-  },
-  "statsPage": {
-    "liveTelemetry": "Canlı istatistikler",
-    "title": "Pumpkin ekosistemi",
-    "description": "Pumpkin ve Vine sunucularının anlık kullanım verileri, dünya genelindeki dağılımı, donanım bilgileri ve topluluk istatistikleri.",
-    "timeRange": "Zaman aralığı",
-    "lastPolled": "Son kontrol",
-    "connecting": "Bağlanıyor...",
-    "refresh": "Yenile",
-    "apiDocs": "API dokümantasyonu",
-    "unavailable": "İstatistiklere şu anda ulaşılamıyor. Sayfa her dakika yeniden deniyor.",
-    "loading": "Yükleniyor...",
-    "ranges": {
-      "24h": {
-        "label": "24 saat",
-        "long": "son 24 saat"
-      },
-      "7d": {
-        "label": "7 gün",
-        "long": "son 7 gün"
-      },
-      "30d": {
-        "label": "30 gün",
-        "long": "son 30 gün"
-      },
-      "90d": {
-        "label": "90 gün",
-        "long": "son 90 gün"
-      },
-      "all": {
-        "label": "Tümü",
-        "long": "tüm zamanlar"
-      }
-    },
-    "servers": "Sunucular",
-    "players": "Oyuncular",
-    "serverUnit": "sunucu",
-    "playerUnit": "oyuncu",
-    "market": "Market",
-    "activeServers": "Aktif sunucular · {range}",
-    "peakPlayers": "En yüksek oyuncu sayısı · {range}",
-    "liveNow": "Şu an <count>{count}</count> sunucu açık · Pumpkin {pumpkin} · Vine {vine}",
-    "onlineNow": "Şu an <count>{count}</count> oyuncu çevrimiçi",
-    "countries": "Ülkeler",
-    "mostServers": "En çok sunucu: {country}",
-    "trackedPlugins": "Takip edilen eklentiler",
-    "mostUsed": "En çok kullanılan: {plugin}",
-    "activityTitle": "Zamana göre kullanım",
-    "activityDescription": "Eşzamanlı oyuncu ve çevrimiçi sunucu sayıları — {range}.",
-    "metric": "Gösterge",
-    "series": {
-      "online_players": "Çevrimiçi oyuncular",
-      "peak_players": "En yüksek oyuncu sayısı",
-      "pumpkin_servers": "Pumpkin sunucuları",
-      "vine_servers": "Vine sunucuları"
-    },
-    "noTrends": "Bu dönem için istatistik verisi yok.",
-    "summary": {
-      "peak": "En yüksek",
-      "average": "Ortalama",
-      "low": "En düşük",
-      "latest": "Son değer"
-    },
-    "hideTable": "Veri tablosunu gizle",
-    "showTable": "Veri tablosunu göster",
-    "time": "Zaman",
-    "chartAria": "{series}, {range}. Değerleri okumak için ok tuşlarını kullanın.",
-    "seriesJoiner": " ve ",
-    "mapTitle": "Sunucuların konumları",
-    "mapDescription": "Aktif sunucuların ve oyuncuların coğrafi dağılımı. Bir ülkeye tıklayarak listedeki bilgilerine ulaşabilirsiniz.",
-    "mapMetric": "Harita göstergesi",
-    "fewer": "Daha az",
-    "moreServers": "Daha çok sunucu",
-    "morePlayers": "Daha çok oyuncu",
-    "topLocation": "En yoğun konum",
-    "regions": "Bölgeler",
-    "reportedPlayers": "Bildirilen oyuncu sayısı",
-    "playersPerServer": "Sunucu başına oyuncu",
-    "countriesDescription": "Sunucuların bulunduğu ülkelere göre sunucu ve oyuncu sayıları.",
-    "sortCountries": "Ülkeleri sıralama ölçütü",
-    "noGeo": "Konum verisi bildirilmedi.",
-    "popularPlugins": "Popüler eklentiler",
-    "pluginsDescription": "Veri paylaşan sunucularda en çok kullanılan eklentiler.",
-    "noPlugins": "Eklenti verisi bildirilmedi.",
-    "systemsTitle": "Sistem ve donanım",
-    "systemsDescription": "Sunucuların bildirdiği işletim sistemleri, işlemci mimarileri, yazılım sürümleri ve bellek bilgileri.",
-    "operatingSystems": "İşletim sistemleri",
-    "cpuArchitecture": "İşlemci mimarisi",
-    "softwareVersions": "Yazılım sürümleri",
-    "minecraftVersions": "Minecraft sürümleri",
-    "serverMemory": "Sunucuya ayrılan bellek",
-    "hostMemory": "Sunucu makinesinin belleği",
-    "noData": "Veri bildirilmedi.",
-    "serverCpus": "Sunucu işlemcileri",
-    "cpusDescription": "En sık bildirilen işlemci modelleri.",
-    "privacyTitle": "Gizliliği koruyan açık telemetri",
-    "privacyBody": "Pumpkin ve Vine telemetrisi şeffaftır, kimliğinizi belirleyecek bilgiler içermez ve gizliliği ön planda tutar. Performansı karşılaştırmak, çok iş parçacıklı çalışmayı iyileştirmek ve Minecraft sürümleriyle uyumluluk çalışmalarına öncelik vermek için toplu sistem verileri toplarız. Bu veriler işletim sistemi, işlemci mimarisi, bellek aralığı, yazılım sürümleri ve oyuncu sayılarını kapsar. Daha fazla bilgi edinmek veya kendi araçlarınızla entegrasyon sağlamak için <apiDocs>Telemetri API dokümantasyonuna</apiDocs> bakabilir ya da <github>GitHub depomuzdaki</github> telemetri modüllerini inceleyebilirsiniz.",
-    "showLess": "Daha az göster",
-    "showMore": "{count} kayıt daha göster",
-    "mapLoading": "Harita yükleniyor...",
-    "mapError": "Harita yüklenemedi.",
-    "mapTooltip": "{servers} sunucu · {players} oyuncu",
-    "noReportingServers": "Veri paylaşan sunucu yok",
-    "zoomIn": "Yakınlaştır",
-    "zoomOut": "Uzaklaştır"
-  },
-  "sponsorPage": {
-    "title": "Sponsorluk",
-    "description": "Pumpkin'e destek olun. Destekçi listesinde yer almak, topluluk ayrıcalıklarından yararlanmak veya markanızı tanıtmak için bir sponsorluk paketi seçin.",
-    "manage": "Sponsorluğu yönet →",
-    "communityTitle": "Topluluk destek paketleri",
-    "communityDescription": "Dijital ayrıcalıklar sunan ve destekçi listesinde yer almanızı sağlayan aylık üyelik.",
-    "perMonth": "aylık",
-    "month": "ay",
-    "selectTier": "Paketi seç",
-    "selectTierLabel": "Aylık {amount} karşılığında {tier} paketini seç",
-    "monthlyPerks": {
-      "bronze": "Destekçi listesinde adınız ve Discord rolü",
-      "silver": "Destekçi listesinde adınız, bağlantınız ve Discord rolü",
-      "gold": "Destekçi listesinde Gold olarak yer alma, bağlantı ve Discord rolü",
-      "platinum": "Destekçi listesinde öncelikli konum, avatar ve bağlantı",
-      "titanium": "Destekçi listesinde öne çıkarılma, avatar ve bağlantı",
-      "diamond": "Destekçi listesinin en üst kademesinde yer alma, avatar ve bağlantı"
-    },
-    "corporateTitle": "Kurumsal sponsorluk",
-    "corporateDescription": "Destekçi listemizde logonuz ve sitenize yönlendiren bağlantılarla şirketinizi, barındırma hizmetinizi veya geliştirici araçlarınızı tanıtın.",
-    "selectPackage": "Paketi seç",
-    "selectPackageLabel": "Aylık {amount} karşılığında {tier} paketini seç",
-    "corporatePerks": {
-      "bronze": "Destekçi listesinde logo ve bağlantı",
-      "silver": "Destekçi listesinde öncelikli konumda logo ve bağlantı",
-      "gold": "Destekçi listesinde öne çıkarılan logo ve bağlantı",
-      "platinum": "Destekçi listesinin en üst kademesinde logo ve bağlantı"
-    },
-    "sponsorsTitle": "İş ortakları ve sponsorlar",
-    "sponsorsDescription": "Bu şirketler ve topluluk üyeleri, Pumpkin'in geliştirilmesine aktif olarak destek veriyor.",
-    "sponsorList": "Sponsor listesi",
-    "activeTab": "Aktif",
-    "pastTab": "Geçmiş",
-    "privateSponsor": "Adını gizleyen sponsor",
-    "loadError": "Sponsor listesi şu anda sunucudan alınamıyor. Lütfen daha sonra tekrar deneyin.",
-    "loading": "Sponsorlar yükleniyor...",
-    "noCurrent": "Henüz aktif bir sponsor yok. İlk sponsor siz olabilirsiniz.",
-    "noPast": "Geçmiş sponsor bulunmuyor.",
-    "termsTitle": "Satış koşulları, faturalandırma ve hizmet sunumu",
-    "terms": {
-      "digital": "<b>Dijital hizmetlerin sunumu:</b> Discord topluluk destekçisi rolleri, web sitesindeki destekçi listesi kayıtları ve kurumsal logo/bağlantı gösterimleri gibi dijital ayrıcalıklar, ödeme başarıyla tamamlandıktan sonra dijital olarak sağlanır. Ayrıcalıklarınız manuel kurulum veya Discord eşitlemesi gerektiriyorsa erişim onayı 24 saat içinde verilir.",
-      "corporate": "<b>Kurumsal sponsorluk kuralları:</b> Kurumsal sponsorluk paketleri, pumpkinmc.org üzerinde logo gösterimini ve sitenize yönlendiren bağlantılarla destekçi listesinde yer almayı içerir. Tüm marka görselleri ve bağlantılar, topluluk kurallarına uygunluk açısından incelenir. Pumpkin, bu kurallara aykırı materyalleri reddetme veya değiştirilmesini isteme hakkını saklı tutar.",
-      "billing": "<b>Faturalandırma ve iptal:</b> Aylık sponsorluk ödemeleri düzenli olarak tahsil edilir. Sponsorluğunuzu istediğiniz zaman <portal>Stripe Müşteri Portalı</portal> üzerinden değiştirebilir veya iptal edebilirsiniz. İptal, mevcut fatura döneminin sonunda geçerli olur.",
-      "refund": "<b>İade politikası:</b> Dijital ayrıcalıklar, topluluk rolleri ve destekçi listesindeki yeriniz hemen sağlandığından, bunlar etkinleştirildikten sonra ödemeler iade edilmez. Yürürlükteki mevzuatın iade gerektirdiği durumlar istisnadır.",
-      "signing": "<b>Kod imzalama:</b> Ücretsiz kod imzalama hizmeti <signpath>SignPath.io</signpath>, sertifika ise <foundation>SignPath Foundation</foundation> tarafından sağlanır. Pumpkin sürümleri SignPath kullanılarak dijital olarak imzalanır."
+    ],
+    "quickStart": "Hızlı başlangıç rehberi",
+    "discordHelp": "Discord'dan yardım al",
+    "terminal": {
+      "label": "Pumpkin sunucusunun başlatılmasını gösteren animasyon",
+      "running": "çalışıyor",
+      "idle": "bekliyor"
     }
   },
-  "contributorsPage": {
-    "title": "Katkıda bulunanların eseri",
-    "description": "Pumpkin, harika bir açık kaynak topluluğunun emeğiyle geliştiriliyor. Aşağıdaki her commit, birinin boş zamanını bu projeye ayırdığı anlamına geliyor.",
-    "contributors": "katkıda bulunan",
-    "commits": "commit",
-    "contributorLabel": "{name}, {count} commit",
-    "mostCommits": "En çok commit yapanlar",
-    "everyoneElse": "Diğer katkıda bulunanlar",
-    "peopleCount": "{count} kişi",
-    "loading": "Katkıda bulunanlar yükleniyor...",
-    "loadError": "Katkıda bulunanlar yüklenemedi. Lütfen daha sonra tekrar deneyin.",
-    "rateLimitReset": "GitHub API istek sınırına ulaşıldı. Sınır saat {time} itibarıyla yenilenecek. Lütfen daha sonra tekrar deneyin.",
-    "rateLimitSoon": "GitHub API istek sınırına ulaşıldı. Sınır kısa süre içinde yenilenecek. Lütfen daha sonra tekrar deneyin.",
-    "fullList": "Tam listeye her zaman <github>GitHub</github> üzerinden ulaşabilirsiniz.",
-    "contributeTitle": "Katkıda bulunmak ister misiniz?",
-    "contributeDescription": "Topluluğumuza katılın ve şimdiye kadarki en hızlı Minecraft sunucusunu geliştirmemize yardımcı olun.",
-    "guide": "Katkıda bulunma rehberi",
-    "github": "GitHub'da görüntüle",
-    "discord": "Discord'a katıl"
-  },
-  "notFoundPage": {
-    "title": "Bu sayfa bulunamadı.",
-    "description": "Bağlantı güncelliğini yitirmiş veya site yenilenirken sayfa taşınmış olabilir. Aradığınız içeriğe aşağıdaki bağlantılardan ulaşabilirsiniz.",
-    "home": "Ana sayfaya dön",
-    "download": "Pumpkin'i indir",
-    "docs": "Dokümantasyonu oku"
-  },
-  "pageMetadata": {
-    "home": {
-      "title": "Pumpkin - Yüksek performanslı Minecraft sunucusu",
-      "description": "Pumpkin: Rust ile yazılmış, hızlı ve verimli Minecraft sunucu yazılımı."
-    },
-    "download": {
-      "title": "Pumpkin'i indir",
-      "description": "Yüksek performanslı Minecraft sunucusu Pumpkin'in en yeni sürümünü indir."
-    },
-    "developers": {
-      "title": "Geliştiriciler için - Pumpkin",
-      "description": "Pumpkin ile eklenti geliştirme: tip güvenli komutlar, değiştirilebilir olaylar, Java ve Bedrock desteği."
-    },
-    "sponsor": {
-      "title": "Sponsorluk - Pumpkin",
-      "description": "Pumpkin geliştirmesine sponsor ol; topluluk ayrıcalıklarından ve marka tanıtımından yararlan."
-    },
-    "contributors": {
-      "title": "Katkıda bulunanlar - Pumpkin",
-      "description": "Minecraft sunucusu Pumpkin'in geliştirilmesine katkıda bulunanlarla tanış."
-    },
-    "stats": {
-      "title": "Telemetri ve istatistikler - Pumpkin",
-      "description": "Pumpkin ve Vine için canlı kullanım verileri, sunucu durumu, donanım dağılımı, dünya haritası ve topluluk istatistikleri."
-    },
-    "tracker": {
-      "title": "Vanilla uyumluluğu - Pumpkin",
-      "description": "Pumpkin hangi Vanilla özelliklerini destekliyor? Varlıkların, blokların, eşyaların ve komutların geliştirme durumu."
-    },
-    "notFound": {
-      "title": "Sayfa bulunamadı - Pumpkin",
-      "description": "pumpkinmc.org üzerinde böyle bir sayfa yok."
-    }
-  },
-  "developersPage": {
-    "code": {
-      "copy": "Kopyala",
-      "copied": "Kopyalandı",
-      "copyCommand": "Komutu kopyala",
-      "commandCopied": "Komut kopyalandı",
-      "copyLabel": "{label} içeriğini kopyala",
-      "copiedLabel": "{label} kopyalandı",
-      "terminal": "Terminal",
-      "projectLayout": "Proje yapısı"
-    },
-    "firstSteps": {
-      "c": "Önce <sdk>wasi-sdk</sdk> paketini indir, ardından içindeki clang ile derle.",
-      "d": "addon-wasi paketiyle birlikte <ldc>LDC</ldc> 1.43 veya üzerini ve <dub>DUB</dub> aracını kur.",
-      "typescript": "Henüz yazılı bir rehber yok. API, <api>pumpkin-api-ts</api> deposunda."
-    },
-    "picker": {
-      "title": "Programlama dilini seç",
-      "languageLabel": "Eklenti dili",
-      "firstStep": "{language} rehberindeki {count} adımın ilki.",
-      "noGuide": "{language} için henüz yazılı bir rehber yok.",
-      "openGuide": "Rehberi aç"
-    },
+  "developers": {
     "hero": {
       "overline": "NMS yok. Reflection yok. Sürüme özel çözümler yok.",
       "title": "Kolayca eklenti geliştir",
       "description": "Sade, tip güvenli API’ler. Bildiğin programlama diliyle yaz; Pumpkin, ortaya çıkan dosyayı WebAssembly eklentisi olarak yükler.",
       "docs": "Eklenti dokümantasyonu",
-      "source": "GitHub’daki kaynak kod"
+      "source": "GitHub'daki kaynak kod"
+    },
+    "picker": {
+      "title": "Programlama dilini seç",
+      "language": "Eklenti dili",
+      "firstStep": "{language} rehberindeki {count} adımın ilki.",
+      "noGuide": "{language} için henüz yazılı bir rehber yok.",
+      "open": "Rehberi aç"
     },
     "comparison": {
       "title": "Aynı özellik, <hl>iki API</hl>",
       "description": "Bir karşılama mesajı gönder, ardından Java’da bir iletişim kutusu veya Bedrock’ta bir formla onay iste. Spigot’ta bunun için reflection ile NMS’e erişmek ve ikinci bir eklenti kullanmak gerekir. Pumpkin’de tek bir koşulla yapılır.",
-      "chooseApi": "API seç",
+      "api": "API seç",
       "reflectionCalls": "{count} reflection çağrısı",
       "spigot": {
         "badge": "Spigot + Reflection NMS + Geyser API (Java)",
@@ -1355,20 +1097,33 @@
       "discord": "Discord’da sor"
     },
     "guides": {
+      "terminal": "Terminal",
+      "projectLayout": "Proje yapısı",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı",
+      "copyCommand": "Komutu kopyala",
+      "copiedCommand": "Komut kopyalandı",
+      "copyLabel": "{label} içeriğini kopyala",
+      "copiedLabel": "{label} kopyalandı",
+      "firstSteps": {
+        "c": "Önce <sdk>wasi-sdk</sdk> paketini indir, ardından içindeki clang ile derle.",
+        "d": "addon-wasi paketiyle birlikte <ldc>LDC</ldc> 1.43 veya üzerini ve <dub>DUB</dub> aracını kur.",
+        "typescript": "Henüz yazılı bir rehber yok. API, <api>pumpkin-api-ts</api> deposunda."
+      },
       "rust": {
         "docsLabel": "Rust dokümantasyonu",
-        "titles": [
-          "Yeni proje oluşturma",
-          "Derleme araçlarının kurulumu",
-          "Yeni crate oluşturma",
-          "Crate yapılandırması"
-        ],
+        "steps": {
+          "create": "Yeni proje oluşturma",
+          "toolchain": "Derleme araçlarının kurulumu",
+          "crate": "Yeni crate oluşturma",
+          "configure": "Crate yapılandırması"
+        },
         "text": {
           "build": "Pumpkin eklentileri Cargo derleme sistemini kullanır.",
-          "template": "Bu eklentinin tüm kodunu <link0>GitHub’daki şablonda</link0> bulabilirsin.",
-          "target": "Eklentiyi derlemek için önce <code0>wasm32-wasip2</code0> hedefini kurmalısın. Şu komutu çalıştırarak kurabilirsin:",
+          "template": "Bu eklentinin tüm kodunu <template>GitHub’daki şablonda</template> bulabilirsin.",
+          "target": "Eklentiyi derlemek için önce <code>wasm32-wasip2</code> hedefini kurmalısın. Şu komutu çalıştırarak kurabilirsin:",
           "folder": "Önce yeni bir proje klasörü oluştur. Oluşturduğun klasörde şu komutu çalıştır:",
-          "cargo": "Ardından <code0>.cargo</code0> adında bir klasör oluştur ve içine aşağıdaki içeriğe sahip bir <code1>config.toml</code1> dosyası ekle:",
+          "cargo": "Ardından <code>.cargo</code> adında bir klasör oluştur ve içine aşağıdaki içeriğe sahip bir <code>config.toml</code> dosyası ekle:",
           "tree": "Projenin klasör yapısı şöyle olmalı:",
           "cdylib": "Pumpkin eklentileri çalışma sırasında dinamik kütüphane olarak yüklendiği için Cargo’yu bu crate’i dinamik kütüphane olarak derleyecek şekilde yapılandırmalısın.",
           "deps": "Şimdi temel bağımlılıkları ekle. Pumpkin henüz erken geliştirme aşamasında olduğu için dahili crate’ler crates.io’da yayımlanmıyor. Cargo’nun bağımlılıkları doğrudan GitHub’dan indirmesini sağlamalısın."
@@ -1376,118 +1131,419 @@
       },
       "python": {
         "docsLabel": "Python dokümantasyonu",
-        "titles": [
-          "Kurulum",
-          "İlk eklentini oluşturma",
-          "Eklentiyi derleme"
-        ],
+        "steps": {
+          "install": "Kurulum",
+          "create": "İlk eklentini oluşturma",
+          "build": "Eklentiyi derleme"
+        },
         "text": {
-          "install": "Önce <code0>pumpkin-api-py</code0> kütüphanesini kur:",
-          "file": "<code0>main.py</code0> adında bir dosya oluştur ve aşağıdaki kodu ekle:",
+          "install": "Önce <code>pumpkin-api-py</code> kütüphanesini kur:",
+          "file": "<code>main.py</code> adında bir dosya oluştur ve aşağıdaki kodu ekle:",
           "build": "Sağlanan derleme aracıyla eklentiyi bir WebAssembly bileşenine dönüştür:",
-          "output": "Bu işlem bir <code0>my_plugin.wasm</code0> dosyası oluşturur. Dosyayı Pumpkin sunucunun plugins klasörüne koyabilirsin."
+          "output": "Bu işlem bir <code>my_plugin.wasm</code> dosyası oluşturur. Dosyayı Pumpkin sunucunun plugins klasörüne koyabilirsin."
         }
       },
       "csharp": {
         "docsLabel": "C# dokümantasyonu",
-        "titles": [
-          "Kurulum",
-          "İlk eklentini oluşturma",
-          "Eklentiyi derleme"
-        ],
+        "steps": {
+          "install": "Kurulum",
+          "create": "İlk eklentini oluşturma",
+          "build": "Eklentiyi derleme"
+        },
         "text": {
-          "sdk": "Pumpkin için C# eklentileri derlemek üzere <code0>.NET SDK</code0> ve WASI iş yükü gerekir.",
+          "sdk": "Pumpkin için C# eklentileri derlemek üzere <code>.NET SDK</code> ve WASI iş yükü gerekir.",
           "library": "Yeni bir sınıf kütüphanesi oluştur ve aşağıdaki kodu ekle:",
           "build": "WASI runtime tanımlayıcısıyla eklentiyi WebAssembly’ye derle:",
-          "output": "Çıktı klasöründe Pumpkin’in yükleyebileceği bir <code0>.wasm</code0> dosyası oluşur."
+          "output": "Çıktı klasöründe Pumpkin’in yükleyebileceği bir <code>.wasm</code> dosyası oluşur."
         }
       },
       "c": {
         "docsLabel": "GitHub deposu",
-        "titles": [
-          "Kurulum",
-          "İlk eklentini oluşturma",
-          "Eklentiyi derleme"
-        ],
+        "steps": {
+          "install": "Kurulum",
+          "create": "İlk eklentini oluşturma",
+          "build": "Eklentiyi derleme"
+        },
         "text": {
-          "sdk": "Pumpkin için C/C++ eklentileri derlemek üzere <code0>wasi-sdk</code0> gerekir. En güncel sürümü <link1>wasi-sdk deposundan</link1> indir.",
-          "repo": "Bu eklentinin tüm kodunu <link0>pumpkin-api-c deposunda</link0> bulabilirsin.",
-          "file": "<code0>main.c</code0> adında bir dosya oluştur ve aşağıdaki kodu ekle:",
-          "clang": "Eklentiyi bir WebAssembly bileşenine derlemek için <code1>wasi-sdk</code1> içindeki <code0>clang</code0> derleyicisini kullan:",
-          "output": "Bu işlem, Pumpkin’in yükleyebileceği bir <code0>my_plugin.wasm</code0> dosyası oluşturur."
+          "sdk": "Pumpkin için C/C++ eklentileri derlemek üzere <code>wasi-sdk</code> gerekir. En güncel sürümü <sdk>wasi-sdk deposundan</sdk> indir.",
+          "repo": "Bu eklentinin tüm kodunu <repo>pumpkin-api-c deposunda</repo> bulabilirsin.",
+          "file": "<code>main.c</code> adında bir dosya oluştur ve aşağıdaki kodu ekle:",
+          "clang": "Eklentiyi bir WebAssembly bileşenine derlemek için <code>wasi-sdk</code> içindeki <code>clang</code> derleyicisini kullan:",
+          "output": "Bu işlem, Pumpkin’in yükleyebileceği bir <code>my_plugin.wasm</code> dosyası oluşturur."
         }
       },
       "go": {
         "docsLabel": "Go dokümantasyonu",
-        "titles": [
-          "Kurulum",
-          "İlk eklentini oluşturma",
-          "Eklentiyi derleme"
-        ],
+        "steps": {
+          "install": "Kurulum",
+          "create": "İlk eklentini oluşturma",
+          "build": "Eklentiyi derleme"
+        },
         "text": {
-          "tools": "Pumpkin için Go eklentileri derlemek üzere <link0>Go 1.23 veya üzeri</link0> ve <code1>tinygo</code1> gerekir.",
-          "file": "<code0>main.go</code0> adında bir dosya oluştur ve aşağıdaki kodu ekle:",
-          "build": "<code0>tinygo</code0> ile eklentiyi WebAssembly’ye derle:",
-          "output": "Bu işlem, Pumpkin’in yükleyebileceği bir <code0>my_plugin.wasm</code0> dosyası oluşturur."
+          "tools": "Pumpkin için Go eklentileri derlemek üzere <go>Go 1.23 veya üzeri</go> ve <code>tinygo</code> gerekir.",
+          "file": "<code>main.go</code> adında bir dosya oluştur ve aşağıdaki kodu ekle:",
+          "build": "<code>tinygo</code> ile eklentiyi WebAssembly’ye derle:",
+          "output": "Bu işlem, Pumpkin’in yükleyebileceği bir <code>my_plugin.wasm</code> dosyası oluşturur."
         }
       },
       "kotlin": {
         "docsLabel": "Kotlin dokümantasyonu",
-        "titles": [
-          "Kurulum",
-          "İlk eklentini oluşturma",
-          "Eklentiyi derleme"
-        ],
+        "steps": {
+          "install": "Kurulum",
+          "create": "İlk eklentini oluşturma",
+          "build": "Eklentiyi derleme"
+        },
         "text": {
           "needs": "Şu araçların kurulu olması gerekir:",
-          "item0": "<link0>Rust</link0> (yalnızca varsayılan/host toolchain)",
-          "item1": "<code0>make</code0> (örneğin <link1>GNU Make</link1>)",
+          "rust": "Rust (yalnızca varsayılan/host toolchain)",
+          "wasmTools": "wasm-tools",
+          "make": "<code>make</code> (örneğin <make>GNU Make</make>)",
           "template": "Diğer API’lerin çoğundan farklı olarak bu proje bir şablon sunar. Depoyu klonlayıp adını değiştir.",
-          "rename": "<code1>settings.gradle.kts</code1> dosyasındaki <code0>rootProject.name</code0> ile <code3>Makefile</code3> dosyasındaki <code2>PROJECT_NAME</code2> değerini değiştir. İkisi aynı olmalı. Projeye verdiğin ad, oluşturulan Wasm dosyasının adı olur.",
-          "prepared": "Şablonda başlangıç kodu hazırdır. <code0>src/wasmWasiMain/kotlin/plugin/Plugin.kt</code0> dosyasının içeriği şöyledir:",
-          "make": "<code0>Makefile</code0> dosyasını çalıştırarak eklentiyi WebAssembly’ye derle:",
+          "rename": "<code>settings.gradle.kts</code> dosyasındaki <code>rootProject.name</code> ile <code>Makefile</code> dosyasındaki <code>PROJECT_NAME</code> değerini değiştir. İkisi aynı olmalı. Projeye verdiğin ad, oluşturulan Wasm dosyasının adı olur.",
+          "prepared": "Şablonda başlangıç kodu hazırdır. <code>src/wasmWasiMain/kotlin/plugin/Plugin.kt</code> dosyasının içeriği şöyledir:",
+          "makeCommand": "<code>Makefile</code> dosyasını çalıştırarak eklentiyi WebAssembly’ye derle:",
           "slow": "İlk derleme, bazı Rust bağımlılıklarını kaynak koddan derlediği için biraz zaman alır.",
-          "output": "İşlem tamamlandığında <code1>build</code1> klasöründe, Pumpkin’e yüklenmeye hazır <code0>my_kotlin_plugin.wasm</code0> dosyası (veya Gradle proje adını verdiğin dosya) oluşur."
+          "output": "İşlem tamamlandığında <code>build</code> klasöründe, Pumpkin’e yüklenmeye hazır <code>my_kotlin_plugin.wasm</code> dosyası (veya Gradle proje adını verdiğin dosya) oluşur."
         }
       },
       "d": {
         "docsLabel": "D dokümantasyonu",
-        "titles": [
-          "Kurulum",
-          "İlk eklentini oluşturma",
-          "Eklentiyi derleme"
-        ],
+        "steps": {
+          "install": "Kurulum",
+          "create": "İlk eklentini oluşturma",
+          "build": "Eklentiyi derleme"
+        },
         "text": {
-          "needs": "<code1>addon-wasi</code1> paketi kurulu <link0>LDC</link0> 1.43 veya üzeri ve <link2>DUB</link2> gerekir.",
-          "package": "API erişimini <link0>pumpkin-api-d</link0> paketi sağlar. Eklentinin yanındaki <code1>dub.json</code1> dosyasında bu bağımlılığı tanımla:",
-          "source": "Eklenti kodunu <code0>source/app.d</code0> dosyasına yaz:",
-          "dub": "DUB ile <code0>wasm32-wasip2</code0> hedefi için eklentiyi bir WebAssembly bileşenine derle:",
-          "output": "Projenin kök klasöründe, Pumpkin’e yüklenmeye hazır <code0>my-d-plugin.wasm</code0> dosyası oluşur."
+          "needs": "<code>addon-wasi</code> paketi kurulu <ldc>LDC</ldc> 1.43 veya üzeri ve <dub>DUB</dub> gerekir.",
+          "package": "API erişimini <api>pumpkin-api-d</api> paketi sağlar. Eklentinin yanındaki <code>dub.json</code> dosyasında bu bağımlılığı tanımla:",
+          "source": "Eklenti kodunu <code>source/app.d</code> dosyasına yaz:",
+          "dub": "DUB ile <code>wasm32-wasip2</code> hedefi için eklentiyi bir WebAssembly bileşenine derle:",
+          "output": "Projenin kök klasöründe, Pumpkin’e yüklenmeye hazır <code>my-d-plugin.wasm</code> dosyası oluşur."
         }
       },
       "zig": {
         "docsLabel": "Zig dokümantasyonu",
-        "titles": [
-          "Proje kurulumu",
-          "İlk eklentini oluşturma",
-          "Eklentiyi derleme"
-        ],
+        "steps": {
+          "install": "Proje kurulumu",
+          "create": "İlk eklentini oluşturma",
+          "build": "Eklentiyi derleme"
+        },
         "text": {
-          "needs": "<link0>Zig</link0> 0.16.0 veya üzeri ile <link1>wasm-tools</link1>, <code2>PATH</code2> üzerinde erişilebilir olmalı.",
-          "fetch": "<link0>pumpkin-api-zig</link0> paketini indirip bağımlılık olarak ekle:",
-          "build-zig": "Projenin kök klasöründe bir <code0>build.zig</code0> dosyası oluştur:",
-          "source": "Eklentinin kaynak kodunu <code0>src/main.zig</code0> dosyasına yaz:",
+          "needs": "<zig>Zig</zig> 0.16.0 veya üzeri ile <tools>wasm-tools</tools>, <code>PATH</code> üzerinde erişilebilir olmalı.",
+          "fetch": "<api>pumpkin-api-zig</api> paketini indirip bağımlılık olarak ekle:",
+          "buildFile": "Projenin kök klasöründe bir <code>build.zig</code> dosyası oluştur:",
+          "source": "Eklentinin kaynak kodunu <code>src/main.zig</code> dosyasına yaz:",
           "build": "Eklentiyi bir WebAssembly bileşenine derle:",
-          "output": "Pumpkin’e yüklenmeye hazır <code0>zig-out/my-zig-plugin.wasm</code0> dosyası oluşur."
+          "output": "Pumpkin’e yüklenmeye hazır <code>zig-out/my-zig-plugin.wasm</code> dosyası oluşur."
         }
       },
       "typescript": {
         "docsLabel": "pumpkin-api-ts deposu",
-        "titles": [],
-        "text": {
-          "intro": "TypeScript için henüz yazılı bir hızlı başlangıç rehberi yok. API’yi ve kurulum talimatlarını <link0>pumpkin-api-ts deposunda</link0> bulabilirsin."
-        }
+        "intro": "TypeScript için henüz yazılı bir hızlı başlangıç rehberi yok. API’yi ve kurulum talimatlarını <repo>pumpkin-api-ts deposunda</repo> bulabilirsin."
       }
     }
+  },
+  "sponsor": {
+    "title": "Sponsorluk",
+    "description": "Pumpkin'e destek olun. Destekçi listesinde yer almak, topluluk ayrıcalıklarından yararlanmak veya markanızı tanıtmak için bir sponsorluk paketi seçin.",
+    "manage": "Sponsorluğu yönet →",
+    "community": {
+      "title": "Topluluk destek paketleri",
+      "description": "Dijital ayrıcalıklar sunan ve destekçi listesinde yer almanızı sağlayan aylık üyelik."
+    },
+    "perMonth": "aylık",
+    "monthlyPrice": "{amount} / ay",
+    "selectTier": "Paketi seç",
+    "selectTierLabel": "Aylık {amount} karşılığında {tier} paketini seç",
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Silver",
+      "gold": "Gold",
+      "platinum": "Platinum",
+      "titanium": "Titanium",
+      "diamond": "Diamond",
+      "corporateBronze": "Kurumsal Bronze",
+      "corporateSilver": "Kurumsal Silver",
+      "corporateGold": "Kurumsal Gold",
+      "corporatePlatinum": "Kurumsal Platinum"
+    },
+    "monthlyPerks": {
+      "bronze": "Destekçi listesinde adınız ve Discord rolü",
+      "silver": "Destekçi listesinde adınız, bağlantınız ve Discord rolü",
+      "gold": "Destekçi listesinde Gold olarak yer alma, bağlantı ve Discord rolü",
+      "platinum": "Destekçi listesinde öncelikli konum, avatar ve bağlantı",
+      "titanium": "Destekçi listesinde öne çıkarılma, avatar ve bağlantı",
+      "diamond": "Destekçi listesinin en üst kademesinde yer alma, avatar ve bağlantı"
+    },
+    "corporate": {
+      "title": "Kurumsal sponsorluk",
+      "description": "Destekçi listemizde logonuz ve sitenize yönlendiren bağlantılarla şirketinizi, barındırma hizmetinizi veya geliştirici araçlarınızı tanıtın.",
+      "select": "Paketi seç",
+      "selectLabel": "Aylık {amount} karşılığında {tier} paketini seç"
+    },
+    "corporatePerks": {
+      "corporateBronze": "Destekçi listesinde logo ve bağlantı",
+      "corporateSilver": "Destekçi listesinde öncelikli konumda logo ve bağlantı",
+      "corporateGold": "Destekçi listesinde öne çıkarılan logo ve bağlantı",
+      "corporatePlatinum": "Destekçi listesinin en üst kademesinde logo ve bağlantı"
+    },
+    "partners": {
+      "title": "İş ortakları ve sponsorlar",
+      "description": "Bu şirketler ve topluluk üyeleri, Pumpkin'in geliştirilmesine aktif olarak destek veriyor.",
+      "list": "Sponsor listesi",
+      "active": "Aktif",
+      "past": "Geçmiş",
+      "private": "Adını gizleyen sponsor",
+      "loadError": "Sponsor listesi şu anda sunucudan alınamıyor. Lütfen daha sonra tekrar deneyin.",
+      "loading": "Sponsorlar yükleniyor...",
+      "noCurrent": "Henüz aktif bir sponsor yok. İlk sponsor siz olabilirsiniz.",
+      "noPast": "Geçmiş sponsor bulunmuyor."
+    },
+    "terms": {
+      "title": "Satış koşulları, faturalandırma ve hizmet sunumu",
+      "digital": "<b>Dijital hizmetlerin sunumu:</b> Discord topluluk destekçisi rolleri, web sitesindeki destekçi listesi kayıtları ve kurumsal logo/bağlantı gösterimleri gibi dijital ayrıcalıklar, ödeme başarıyla tamamlandıktan sonra dijital olarak sağlanır. Ayrıcalıklarınız manuel kurulum veya Discord eşitlemesi gerektiriyorsa erişim onayı 24 saat içinde verilir.",
+      "corporate": "<b>Kurumsal sponsorluk kuralları:</b> Kurumsal sponsorluk paketleri, pumpkinmc.org üzerinde logo gösterimini ve sitenize yönlendiren bağlantılarla destekçi listesinde yer almayı içerir. Tüm marka görselleri ve bağlantılar, topluluk kurallarına uygunluk açısından incelenir. Pumpkin, bu kurallara aykırı materyalleri reddetme veya değiştirilmesini isteme hakkını saklı tutar.",
+      "billing": "<b>Faturalandırma ve iptal:</b> Aylık sponsorluk ödemeleri düzenli olarak tahsil edilir. Sponsorluğunuzu istediğiniz zaman <portal>Stripe Müşteri Portalı</portal> üzerinden değiştirebilir veya iptal edebilirsiniz. İptal, mevcut fatura döneminin sonunda geçerli olur.",
+      "refund": "<b>İade politikası:</b> Dijital ayrıcalıklar, topluluk rolleri ve destekçi listesindeki yeriniz hemen sağlandığından, bunlar etkinleştirildikten sonra ödemeler iade edilmez. Yürürlükteki mevzuatın iade gerektirdiği durumlar istisnadır.",
+      "signing": "<b>Kod imzalama:</b> Ücretsiz kod imzalama hizmeti <signpath>SignPath.io</signpath>, sertifika ise <foundation>SignPath Foundation</foundation> tarafından sağlanır. Pumpkin sürümleri SignPath kullanılarak dijital olarak imzalanır."
+    }
+  },
+  "contributors": {
+    "title": "Katkıda bulunanların eseri",
+    "description": "Pumpkin, harika bir açık kaynak topluluğunun emeğiyle geliştiriliyor. Aşağıdaki her commit, birinin boş zamanını bu projeye ayırdığı anlamına geliyor.",
+    "contributors": "katkıda bulunan",
+    "commits": "commit",
+    "contributorLabel": "{name}, {count} commit",
+    "mostCommits": "En çok commit yapanlar",
+    "everyoneElse": "Diğer katkıda bulunanlar",
+    "people": "{count} kişi",
+    "loading": "Katkıda bulunanlar yükleniyor...",
+    "loadError": "Katkıda bulunanlar yüklenemedi. Lütfen daha sonra tekrar deneyin.",
+    "rateLimitReset": "GitHub API istek sınırına ulaşıldı. Sınır saat {time} itibarıyla yenilenecek. Lütfen daha sonra tekrar deneyin.",
+    "rateLimitSoon": "GitHub API istek sınırına ulaşıldı. Sınır kısa süre içinde yenilenecek. Lütfen daha sonra tekrar deneyin.",
+    "fullList": "Tam listeye her zaman <github>GitHub</github> üzerinden ulaşabilirsiniz.",
+    "contributeTitle": "Katkıda bulunmak ister misiniz?",
+    "contributeDescription": "Topluluğumuza katılın ve şimdiye kadarki en hızlı Minecraft sunucusunu geliştirmemize yardımcı olun.",
+    "guide": "Katkıda bulunma rehberi",
+    "github": "GitHub'da görüntüle",
+    "discord": "Discord'a katıl"
+  },
+  "stats": {
+    "live": "Canlı istatistikler",
+    "title": "Pumpkin ekosistemi",
+    "description": "Pumpkin ve Vine sunucularının anlık kullanım verileri, dünya genelindeki dağılımı, donanım bilgileri ve topluluk istatistikleri.",
+    "timeRange": "Zaman aralığı",
+    "lastPolled": "Son kontrol",
+    "connecting": "Bağlanıyor...",
+    "refresh": "Yenile",
+    "apiDocs": "API dokümantasyonu",
+    "unavailable": "İstatistiklere şu anda ulaşılamıyor. Sayfa her dakika yeniden deniyor.",
+    "loading": "Yükleniyor...",
+    "ranges": {
+      "24h": {
+        "label": "24 saat",
+        "long": "son 24 saat"
+      },
+      "7d": {
+        "label": "7 gün",
+        "long": "son 7 gün"
+      },
+      "30d": {
+        "label": "30 gün",
+        "long": "son 30 gün"
+      },
+      "90d": {
+        "label": "90 gün",
+        "long": "son 90 gün"
+      },
+      "all": {
+        "label": "Tümü",
+        "long": "tüm zamanlar"
+      }
+    },
+    "kpi": {
+      "activeServers": "Aktif sunucular · {range}",
+      "peakPlayers": "En yüksek oyuncu sayısı · {range}",
+      "liveNow": "Şu an {count} sunucu açık · Pumpkin {pumpkin} · Vine {vine}",
+      "onlineNow": "Şu an {count} oyuncu çevrimiçi",
+      "countries": "Ülkeler",
+      "mostServers": "En çok sunucu: {country}",
+      "plugins": "Takip edilen eklentiler",
+      "mostUsed": "En çok kullanılan: {plugin}"
+    },
+    "activity": {
+      "title": "Zamana göre kullanım",
+      "description": "Eşzamanlı oyuncu ve çevrimiçi sunucu sayıları — {range}.",
+      "metric": "Gösterge",
+      "noData": "Bu dönem için istatistik verisi yok.",
+      "showTable": "Veri tablosunu göster",
+      "hideTable": "Veri tablosunu gizle",
+      "time": "Zaman",
+      "chartLabel": "{series}, {range}. Değerleri okumak için ok tuşlarını kullanın.",
+      "seriesJoiner": " ve "
+    },
+    "series": {
+      "onlinePlayers": "Çevrimiçi oyuncular",
+      "peakPlayers": "En yüksek oyuncu sayısı",
+      "pumpkinServers": "Pumpkin sunucuları",
+      "vineServers": "Vine sunucuları"
+    },
+    "summary": {
+      "peak": "En yüksek",
+      "average": "Ortalama",
+      "low": "En düşük",
+      "latest": "Son değer"
+    },
+    "metrics": {
+      "players": "Oyuncular",
+      "servers": "Sunucular"
+    },
+    "map": {
+      "title": "Sunucuların konumları",
+      "description": "Aktif sunucuların ve oyuncuların coğrafi dağılımı. Bir ülkeye tıklayarak listedeki bilgilerine ulaşabilirsiniz.",
+      "metric": "Harita göstergesi",
+      "fewer": "Daha az",
+      "moreServers": "Daha çok sunucu",
+      "morePlayers": "Daha çok oyuncu",
+      "topLocation": "En yoğun konum",
+      "regions": "Bölgeler",
+      "reportedPlayers": "Bildirilen oyuncu sayısı",
+      "playersPerServer": "Sunucu başına oyuncu",
+      "loading": "Harita yükleniyor...",
+      "error": "Harita yüklenemedi.",
+      "tooltip": "{servers} sunucu · {players} oyuncu",
+      "noReporting": "Veri paylaşan sunucu yok"
+    },
+    "geoDetail": "{servers} sunucu · {players} oyuncu",
+    "countries": {
+      "title": "Ülkeler",
+      "description": "Sunucuların bulunduğu ülkelere göre sunucu ve oyuncu sayıları.",
+      "sort": "Ülkeleri sıralama ölçütü",
+      "empty": "Konum verisi bildirilmedi."
+    },
+    "plugins": {
+      "title": "Popüler eklentiler",
+      "description": "Veri paylaşan sunucularda en çok kullanılan eklentiler.",
+      "empty": "Eklenti verisi bildirilmedi.",
+      "detail": "{count} sunucu · {percent}"
+    },
+    "players": {
+      "title": "Oyuncular",
+      "description": "Veri paylaşan sunucularda çevrimiçi mod oranı ve anonim oyuncu istemci dağılımı.",
+      "breakdown": "Oyuncu dağılımı",
+      "edition": "Java / Bedrock",
+      "editionDescription": "Aktif sunuculardaki Java Edition ve Bedrock Edition istemci dağılımı.",
+      "online": "Çevrimiçi mod",
+      "onlineDescription": "Aktif sunucularda Mojang ve Xbox Live kimlik doğrulaması ile çevrimdışı veya proxy modu oranı.",
+      "view": "Görüş mesafesi",
+      "viewDescription": "Bağlı oyuncular tarafından ayarlanan istemci chunk görüş mesafeleri.",
+      "empty": "Henüz veri bildirilmedi.",
+      "clientBrands": "İstemci markaları",
+      "clientBrandsDescription": "Bağlı istemcilerin bildirdiği Minecraft başlatıcıları ve mod yükleyicileri.",
+      "clientBrandsEmpty": "Henüz istemci markası verisi bildirilmedi.",
+      "locales": "Oyuncu dilleri",
+      "localesDescription": "Bağlı oyuncuların tercih ettiği dil ayarları.",
+      "localesEmpty": "Henüz oyuncu dili verisi bildirilmedi."
+    },
+    "systems": {
+      "title": "Sistem ve donanım",
+      "description": "Sunucuların bildirdiği işletim sistemleri, işlemci mimarileri, yazılım sürümleri ve bellek bilgileri.",
+      "os": "İşletim sistemleri",
+      "arch": "İşlemci mimarisi",
+      "software": "Yazılım sürümleri",
+      "minecraft": "Minecraft sürümleri",
+      "serverMemory": "Sunucuya ayrılan bellek",
+      "hostMemory": "Sunucu makinesinin belleği",
+      "pluginLanguages": "Eklenti dilleri",
+      "pluginLanguagesDescription": "Veri paylaşan sunuculardaki aktif eklentilerin kullandığı bağlama dilleri.",
+      "pluginLanguagesEmpty": "Eklenti dili verisi bildirilmedi.",
+      "cpus": "Sunucu işlemcileri",
+      "cpusDescription": "En sık bildirilen işlemci modelleri.",
+      "empty": "Veri bildirilmedi.",
+      "rustNative": "Rust (Yerel)"
+    },
+    "distribution": {
+      "showLess": "Daha az göster",
+      "showMore": "{count} kayıt daha göster"
+    },
+    "privacy": {
+      "title": "Gizliliği koruyan açık telemetri",
+      "body": "Pumpkin ve Vine telemetrisi tamamen şeffaftır, kimliğinizi belirleyecek bilgiler içermez ve gizliliği ön planda tutar. Performansı karşılaştırmak, çok iş parçacıklı çalışmayı iyileştirmek ve Minecraft sürümleriyle uyumluluk çalışmalarına öncelik vermek için toplu sistem verileri (işletim sistemi, işlemci mimarisi, bellek aralığı, yazılım sürümleri, kimlik doğrulama modu ve kullanıcı adları, IP’ler veya ham UUID’ler olmadan anonim oyuncu istemci ayarları) toplarız. Daha fazla bilgi edinmek veya kendi araçlarınızla entegrasyon sağlamak için <docs>Telemetri API dokümantasyonuna</docs> bakabilir ya da <github>GitHub depomuzdaki</github> telemetri modüllerini inceleyebilirsiniz."
+    }
+  },
+  "notFound": {
+    "title": "Bu sayfa bulunamadı.",
+    "description": "Bağlantı güncelliğini yitirmiş veya site yenilenirken sayfa taşınmış olabilir. Aradığınız içeriğe aşağıdaki bağlantılardan ulaşabilirsiniz.",
+    "home": "Ana sayfaya dön",
+    "download": "Pumpkin'i indir",
+    "docs": "Dokümantasyonu oku"
+  },
+  "metadata": {
+    "home": {
+      "title": "Pumpkin - Yüksek performanslı Minecraft sunucusu",
+      "description": "Pumpkin: Rust ile yazılmış, hızlı ve verimli Minecraft sunucu yazılımı."
+    },
+    "download": {
+      "title": "Pumpkin'i indir",
+      "description": "Yüksek performanslı Minecraft sunucusu Pumpkin'in en yeni sürümünü indir."
+    },
+    "developers": {
+      "title": "Geliştiriciler için - Pumpkin",
+      "description": "Pumpkin ile eklenti geliştirme: tip güvenli komutlar, değiştirilebilir olaylar, Java ve Bedrock desteği."
+    },
+    "sponsor": {
+      "title": "Sponsorluk - Pumpkin",
+      "description": "Pumpkin geliştirmesine sponsor ol; topluluk ayrıcalıklarından ve marka tanıtımından yararlan."
+    },
+    "contributors": {
+      "title": "Katkıda bulunanlar - Pumpkin",
+      "description": "Minecraft sunucusu Pumpkin'in geliştirilmesine katkıda bulunanlarla tanış."
+    },
+    "stats": {
+      "title": "Telemetri ve istatistikler - Pumpkin",
+      "description": "Pumpkin ve Vine için canlı kullanım verileri, sunucu durumu, donanım dağılımı, dünya haritası ve topluluk istatistikleri."
+    },
+    "tracker": {
+      "title": "Vanilla uyumluluğu - Pumpkin",
+      "description": "Pumpkin hangi Vanilla özelliklerini destekliyor? Varlıkların, blokların, eşyaların ve komutların geliştirme durumu."
+    },
+    "notFound": {
+      "title": "Sayfa bulunamadı - Pumpkin",
+      "description": "pumpkinmc.org üzerinde böyle bir sayfa yok."
+    }
+  },
+  "footer": {
+    "description": "Rust ile yazılmış bir Minecraft sunucusu. Hızlı açılır, az kaynak tüketir ve özgürce değiştirilebilir.",
+    "useIt": {
+      "heading": "Kullanım",
+      "gettingStarted": "İlk adımlar",
+      "configuration": "Yapılandırma",
+      "troubleshooting": "Sorun giderme"
+    },
+    "buildOnIt": {
+      "heading": "Geliştirme",
+      "pluginDocs": "Eklenti dokümantasyonu",
+      "developers": "Geliştiriciler için",
+      "examples": "Örnekler",
+      "contributing": "Katkı rehberi"
+    },
+    "follow": {
+      "heading": "Gelişmeler",
+      "blog": "Blog",
+      "stats": "İstatistikler",
+      "parity": "Vanilla özellikleri",
+      "benchmarks": "Performans testleri",
+      "sponsorship": "Sponsorluk"
+    },
+    "project": {
+      "heading": "Proje",
+      "releases": "Sürümler",
+      "reportBug": "Hata bildir",
+      "contributors": "Katkıda bulunanlar",
+      "license": "Lisans",
+      "repositories": "Tüm depolar"
+    },
+    "credit": "<purdze>purdze</purdze>, <megalith>MegalithOfficial</megalith> ve katkıda bulunanlar tarafından ❤️ ile geliştirildi · GPL-3.0",
+    "disclaimer": "Resmî bir Minecraft ürünü değildir. Mojang veya Microsoft tarafından onaylanmamıştır ve bu şirketlerle bağlantısı yoktur."
   }
 }

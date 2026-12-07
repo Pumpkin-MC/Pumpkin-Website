@@ -40,6 +40,12 @@ export interface Systems {
   software_versions: Share[];
   ram_distribution: Share[];
   total_ram_distribution: Share[];
+  plugin_languages?: Share[];
+  online_mode?: Share[];
+  player_editions?: Share[];
+  client_brands?: Share[];
+  player_locales?: Share[];
+  view_distances?: Share[];
 }
 
 export interface GeoEntry {
@@ -53,6 +59,7 @@ export interface GeoEntry {
 export interface PluginEntry {
   rank: number;
   name: string;
+  language?: string | null;
   server_count: number;
   adoption_percentage: number;
   market_plugin_id: string | number | null;
@@ -60,22 +67,3 @@ export interface PluginEntry {
 }
 
 export const RANGES: TrendRange[] = ["24h", "7d", "30d", "90d", "all"];
-
-export function formatNumber(value: number | null | undefined, locale = "en-US"): string {
-  return (value ?? 0).toLocaleString(locale);
-}
-
-export function formatPercent(value: number, locale = "en-US"): string {
-  if (locale === "en-US") return `${value.toFixed(1)}%`;
-  return (value / 100).toLocaleString(locale, { style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1 });
-}
-
-export function countryName(code: string, fallback: string, locale: string): string {
-  if (locale === "en-US") return fallback;
-  try {
-    const name = new Intl.DisplayNames([locale], { type: "region" }).of(code);
-    return name && name !== code ? name : fallback;
-  } catch {
-    return fallback;
-  }
-}

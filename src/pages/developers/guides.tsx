@@ -1,11 +1,13 @@
 import type { ReactNode } from "react";
 import type { Messages } from "../../i18n";
-import { rich } from "../../i18n/rich";
+import { rich, type RichTags } from "../../i18n/rich";
+import { DOCS_URL } from "../../links";
 import type { CodeSample } from "./CodeBlock";
 import type { SnippetName } from "./snippet-languages";
-import { DOCS_URL } from "../../links";
 
-export type GuideId = "rust" | "python" | "csharp" | "c" | "go" | "kotlin" | "d" | "zig" | "typescript";
+export const GUIDE_IDS = ["rust", "python", "csharp", "c", "go", "kotlin", "d", "zig", "typescript"] as const;
+
+export type GuideId = (typeof GUIDE_IDS)[number];
 
 export type StepContent = ReactNode | CodeSample;
 
@@ -39,48 +41,75 @@ function Link({ href, children }: { href: string; children: ReactNode }) {
   );
 }
 
-export const guideIds: GuideId[] = ["rust", "python", "csharp", "c", "go", "kotlin", "d", "zig", "typescript"];
+/**
+ * Renders inline markup of a translated paragraph: <code> becomes an inline
+ * code tag, every other tag name is looked up in the link targets.
+ */
+function body(text: string, links: Record<string, string> = {}): ReactNode {
+  const tags: RichTags = { code: (children) => <Code>{children}</Code> };
+  for (const [tag, href] of Object.entries(links)) {
+    tags[tag] = (children) => <Link href={href}>{children}</Link>;
+  }
+  return rich(text, tags);
+}
 
-export function createGuides(t: Messages["developersPage"]): Guide[] {
-  const terminal = (snippet: SnippetName): CodeSample => ({ snippet, label: t.code.terminal });
+const RUST_TEMPLATE_URL = "https://github.com/Pumpkin-MC/pumpkin-rust-template";
+const WASI_SDK_URL = "https://github.com/WebAssembly/wasi-sdk/releases";
+const API_C_URL = "https://github.com/Pumpkin-MC/pumpkin-api-c";
+const GO_URL = "https://go.dev/doc/install";
+const RUST_URL = "https://rust-lang.org/";
+const WASM_TOOLS_URL = "https://github.com/bytecodealliance/wasm-tools";
+const GNU_MAKE_URL = "https://www.gnu.org/software/make/";
+const LDC_URL = "https://github.com/ldc-developers/ldc";
+const DUB_URL = "https://dub.pm/";
+const API_D_URL = "https://github.com/Pumpkin-MC/pumpkin-api-d";
+const ZIG_URL = "https://ziglang.org/download/";
+const API_ZIG_URL = "https://github.com/Pumpkin-MC/pumpkin-api-zig";
+const API_TS_URL = "https://github.com/Pumpkin-MC/pumpkin-api-ts";
+
+/** Builds the per-language plugin guides for the current language. */
+export function getGuides(t: Messages): Guide[] {
+  const text = t.developers.guides;
+  const terminal = (snippet: SnippetName): CodeSample => ({ snippet, label: text.terminal });
+
   return [
     {
       id: "rust",
       label: "Rust",
       docsHref: `${DOCS_URL}/plugin-dev/rust/creating-project`,
-      docsLabel: t.guides.rust.docsLabel,
+      docsLabel: text.rust.docsLabel,
       steps: [
         {
-          title: t.guides.rust.titles[0],
+          title: text.rust.steps.create,
           content: [
-            <p key="build">{t.guides.rust.text["build"]}</p>,
-            <p key="template">{rich(t.guides.rust.text["template"], { link0: (children) => <Link href="https://github.com/Pumpkin-MC/pumpkin-rust-template">{children}</Link> })}</p>,
+            <p key="build">{text.rust.text.build}</p>,
+            <p key="template">{body(text.rust.text.template, { template: RUST_TEMPLATE_URL })}</p>,
           ],
         },
         {
-          title: t.guides.rust.titles[1],
+          title: text.rust.steps.toolchain,
           content: [
-            <p key="target">{rich(t.guides.rust.text["target"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="target">{body(text.rust.text.target)}</p>,
             terminal("rustTarget"),
           ],
         },
         {
-          title: t.guides.rust.titles[2],
+          title: text.rust.steps.crate,
           content: [
-            <p key="folder">{t.guides.rust.text["folder"]}</p>,
+            <p key="folder">{text.rust.text.folder}</p>,
             terminal("rustNewCrate"),
-            <p key="cargo">{rich(t.guides.rust.text["cargo"], { code0: (children) => <Code>{children}</Code>, code1: (children) => <Code>{children}</Code> })}</p>,
+            <p key="cargo">{body(text.rust.text.cargo)}</p>,
             { snippet: "rustCargoConfig", label: ".cargo/config.toml" },
-            <p key="tree">{t.guides.rust.text["tree"]}</p>,
-            { snippet: "rustTree", label: t.code.projectLayout },
+            <p key="tree">{text.rust.text.tree}</p>,
+            { snippet: "rustTree", label: text.projectLayout },
           ],
         },
         {
-          title: t.guides.rust.titles[3],
+          title: text.rust.steps.configure,
           content: [
-            <p key="cdylib">{t.guides.rust.text["cdylib"]}</p>,
+            <p key="cdylib">{text.rust.text.cdylib}</p>,
             { snippet: "rustManifest", label: "Cargo.toml" },
-            <p key="deps">{t.guides.rust.text["deps"]}</p>,
+            <p key="deps">{text.rust.text.deps}</p>,
             { snippet: "rustManifestWithDeps", label: "Cargo.toml" },
           ],
         },
@@ -90,28 +119,28 @@ export function createGuides(t: Messages["developersPage"]): Guide[] {
       id: "python",
       label: "Python",
       docsHref: `${DOCS_URL}/plugin-dev/python/quick-start`,
-      docsLabel: t.guides.python.docsLabel,
+      docsLabel: text.python.docsLabel,
       steps: [
         {
-          title: t.guides.python.titles[0],
+          title: text.python.steps.install,
           content: [
-            <p key="install">{rich(t.guides.python.text["install"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="install">{body(text.python.text.install)}</p>,
             terminal("pythonInstall"),
           ],
         },
         {
-          title: t.guides.python.titles[1],
+          title: text.python.steps.create,
           content: [
-            <p key="file">{rich(t.guides.python.text["file"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="file">{body(text.python.text.file)}</p>,
             { snippet: "pythonPlugin", label: "main.py" },
           ],
         },
         {
-          title: t.guides.python.titles[2],
+          title: text.python.steps.build,
           content: [
-            <p key="build">{t.guides.python.text["build"]}</p>,
+            <p key="build">{text.python.text.build}</p>,
             terminal("pythonBuild"),
-            <p key="output">{rich(t.guides.python.text["output"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="output">{body(text.python.text.output)}</p>,
           ],
         },
       ],
@@ -120,28 +149,28 @@ export function createGuides(t: Messages["developersPage"]): Guide[] {
       id: "csharp",
       label: "C#",
       docsHref: `${DOCS_URL}/plugin-dev/csharp/quick-start`,
-      docsLabel: t.guides.csharp.docsLabel,
+      docsLabel: text.csharp.docsLabel,
       steps: [
         {
-          title: t.guides.csharp.titles[0],
+          title: text.csharp.steps.install,
           content: [
-            <p key="sdk">{rich(t.guides.csharp.text["sdk"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="sdk">{body(text.csharp.text.sdk)}</p>,
             terminal("csharpInstall"),
           ],
         },
         {
-          title: t.guides.csharp.titles[1],
+          title: text.csharp.steps.create,
           content: [
-            <p key="library">{t.guides.csharp.text["library"]}</p>,
+            <p key="library">{text.csharp.text.library}</p>,
             { snippet: "csharpPlugin", label: "MyPlugin.cs" },
           ],
         },
         {
-          title: t.guides.csharp.titles[2],
+          title: text.csharp.steps.build,
           content: [
-            <p key="build">{t.guides.csharp.text["build"]}</p>,
+            <p key="build">{text.csharp.text.build}</p>,
             terminal("csharpBuild"),
-            <p key="output">{rich(t.guides.csharp.text["output"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="output">{body(text.csharp.text.output)}</p>,
           ],
         },
       ],
@@ -149,29 +178,29 @@ export function createGuides(t: Messages["developersPage"]): Guide[] {
     {
       id: "c",
       label: "C/C++",
-      docsHref: "https://github.com/Pumpkin-MC/pumpkin-api-c",
-      docsLabel: t.guides.c.docsLabel,
+      docsHref: API_C_URL,
+      docsLabel: text.c.docsLabel,
       steps: [
         {
-          title: t.guides.c.titles[0],
+          title: text.c.steps.install,
           content: [
-            <p key="sdk">{rich(t.guides.c.text["sdk"], { code0: (children) => <Code>{children}</Code>, link1: (children) => <Link href="https://github.com/WebAssembly/wasi-sdk/releases">{children}</Link> })}</p>,
-            <p key="repo">{rich(t.guides.c.text["repo"], { link0: (children) => <Link href="https://github.com/Pumpkin-MC/pumpkin-api-c">{children}</Link> })}</p>,
+            <p key="sdk">{body(text.c.text.sdk, { sdk: WASI_SDK_URL })}</p>,
+            <p key="repo">{body(text.c.text.repo, { repo: API_C_URL })}</p>,
           ],
         },
         {
-          title: t.guides.c.titles[1],
+          title: text.c.steps.create,
           content: [
-            <p key="file">{rich(t.guides.c.text["file"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="file">{body(text.c.text.file)}</p>,
             { snippet: "cPlugin", label: "main.c" },
           ],
         },
         {
-          title: t.guides.c.titles[2],
+          title: text.c.steps.build,
           content: [
-            <p key="clang">{rich(t.guides.c.text["clang"], { code0: (children) => <Code>{children}</Code>, code1: (children) => <Code>{children}</Code> })}</p>,
+            <p key="clang">{body(text.c.text.clang)}</p>,
             terminal("cBuild"),
-            <p key="output">{rich(t.guides.c.text["output"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="output">{body(text.c.text.output)}</p>,
           ],
         },
       ],
@@ -180,28 +209,28 @@ export function createGuides(t: Messages["developersPage"]): Guide[] {
       id: "go",
       label: "Go",
       docsHref: `${DOCS_URL}/plugin-dev/go/quick-start`,
-      docsLabel: t.guides.go.docsLabel,
+      docsLabel: text.go.docsLabel,
       steps: [
         {
-          title: t.guides.go.titles[0],
+          title: text.go.steps.install,
           content: [
-            <p key="tools">{rich(t.guides.go.text["tools"], { link0: (children) => <Link href="https://go.dev/doc/install">{children}</Link>, code1: (children) => <Code>{children}</Code> })}</p>,
+            <p key="tools">{body(text.go.text.tools, { go: GO_URL })}</p>,
             terminal("goInstall"),
           ],
         },
         {
-          title: t.guides.go.titles[1],
+          title: text.go.steps.create,
           content: [
-            <p key="file">{rich(t.guides.go.text["file"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="file">{body(text.go.text.file)}</p>,
             { snippet: "goPlugin", label: "main.go" },
           ],
         },
         {
-          title: t.guides.go.titles[2],
+          title: text.go.steps.build,
           content: [
-            <p key="build">{rich(t.guides.go.text["build"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="build">{body(text.go.text.build)}</p>,
             terminal("goBuild"),
-            <p key="output">{rich(t.guides.go.text["output"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="output">{body(text.go.text.output)}</p>,
           ],
         },
       ],
@@ -210,40 +239,38 @@ export function createGuides(t: Messages["developersPage"]): Guide[] {
       id: "kotlin",
       label: "Kotlin",
       docsHref: `${DOCS_URL}/plugin-dev/kotlin/quick-start`,
-      docsLabel: t.guides.kotlin.docsLabel,
+      docsLabel: text.kotlin.docsLabel,
       steps: [
         {
-          title: t.guides.kotlin.titles[0],
+          title: text.kotlin.steps.install,
           content: [
-            <p key="needs">{t.guides.kotlin.text["needs"]}</p>,
+            <p key="needs">{text.kotlin.text.needs}</p>,
             <ul key="list" className="grid list-inside list-disc gap-1 marker:text-pumpkin">
               <li>Git</li>
               <li>JDK 17+</li>
-              <li>{rich(t.guides.kotlin.text["item0"], { link0: (children) => <Link href="https://rust-lang.org/">{children}</Link> })}</li>
-              <li>
-                <Link href="https://github.com/bytecodealliance/wasm-tools">wasm-tools</Link>
-              </li>
-              <li>{rich(t.guides.kotlin.text["item1"], { code0: (children) => <Code>{children}</Code>, link1: (children) => <Link href="https://www.gnu.org/software/make/">{children}</Link> })}</li>
+              <li>{body(text.kotlin.text.rust, { rust: RUST_URL })}</li>
+              <li>{body(text.kotlin.text.wasmTools, { tools: WASM_TOOLS_URL })}</li>
+              <li>{body(text.kotlin.text.make, { make: GNU_MAKE_URL })}</li>
             </ul>,
-            <p key="template">{t.guides.kotlin.text["template"]}</p>,
+            <p key="template">{text.kotlin.text.template}</p>,
             terminal("kotlinClone"),
-            <p key="rename">{rich(t.guides.kotlin.text["rename"], { code0: (children) => <Code>{children}</Code>, code1: (children) => <Code>{children}</Code>, code2: (children) => <Code>{children}</Code>, code3: (children) => <Code>{children}</Code> })}</p>,
+            <p key="rename">{body(text.kotlin.text.rename)}</p>,
           ],
         },
         {
-          title: t.guides.kotlin.titles[1],
+          title: text.kotlin.steps.create,
           content: [
-            <p key="prepared">{rich(t.guides.kotlin.text["prepared"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="prepared">{body(text.kotlin.text.prepared)}</p>,
             { snippet: "kotlinPlugin", label: "Plugin.kt" },
           ],
         },
         {
-          title: t.guides.kotlin.titles[2],
+          title: text.kotlin.steps.build,
           content: [
-            <p key="make">{rich(t.guides.kotlin.text["make"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="make">{body(text.kotlin.text.makeCommand)}</p>,
             terminal("kotlinBuild"),
-            <p key="slow">{t.guides.kotlin.text["slow"]}</p>,
-            <p key="output">{rich(t.guides.kotlin.text["output"], { code0: (children) => <Code>{children}</Code>, code1: (children) => <Code>{children}</Code> })}</p>,
+            <p key="slow">{text.kotlin.text.slow}</p>,
+            <p key="output">{body(text.kotlin.text.output)}</p>,
           ],
         },
       ],
@@ -252,29 +279,29 @@ export function createGuides(t: Messages["developersPage"]): Guide[] {
       id: "d",
       label: "D",
       docsHref: `${DOCS_URL}/plugin-dev/d/quick-start`,
-      docsLabel: t.guides.d.docsLabel,
+      docsLabel: text.d.docsLabel,
       steps: [
         {
-          title: t.guides.d.titles[0],
+          title: text.d.steps.install,
           content: [
-            <p key="needs">{rich(t.guides.d.text["needs"], { link0: (children) => <Link href="https://github.com/ldc-developers/ldc">{children}</Link>, code1: (children) => <Code>{children}</Code>, link2: (children) => <Link href="https://dub.pm/">{children}</Link> })}</p>,
-            <p key="package">{rich(t.guides.d.text["package"], { link0: (children) => <Link href="https://github.com/Pumpkin-MC/pumpkin-api-d">{children}</Link>, code1: (children) => <Code>{children}</Code> })}</p>,
+            <p key="needs">{body(text.d.text.needs, { ldc: LDC_URL, dub: DUB_URL })}</p>,
+            <p key="package">{body(text.d.text.package, { api: API_D_URL })}</p>,
             { snippet: "dManifest", label: "dub.json" },
           ],
         },
         {
-          title: t.guides.d.titles[1],
+          title: text.d.steps.create,
           content: [
-            <p key="source">{rich(t.guides.d.text["source"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="source">{body(text.d.text.source)}</p>,
             { snippet: "dPlugin", label: "app.d" },
           ],
         },
         {
-          title: t.guides.d.titles[2],
+          title: text.d.steps.build,
           content: [
-            <p key="dub">{rich(t.guides.d.text["dub"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="dub">{body(text.d.text.dub)}</p>,
             terminal("dBuild"),
-            <p key="output">{rich(t.guides.d.text["output"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="output">{body(text.d.text.output)}</p>,
           ],
         },
       ],
@@ -283,31 +310,31 @@ export function createGuides(t: Messages["developersPage"]): Guide[] {
       id: "zig",
       label: "Zig",
       docsHref: `${DOCS_URL}/plugin-dev/zig/quick-start`,
-      docsLabel: t.guides.zig.docsLabel,
+      docsLabel: text.zig.docsLabel,
       steps: [
         {
-          title: t.guides.zig.titles[0],
+          title: text.zig.steps.install,
           content: [
-            <p key="needs">{rich(t.guides.zig.text["needs"], { link0: (children) => <Link href="https://ziglang.org/download/">{children}</Link>, link1: (children) => <Link href="https://github.com/bytecodealliance/wasm-tools">{children}</Link>, code2: (children) => <Code>{children}</Code> })}</p>,
-            <p key="fetch">{rich(t.guides.zig.text["fetch"], { link0: (children) => <Link href="https://github.com/Pumpkin-MC/pumpkin-api-zig">{children}</Link> })}</p>,
+            <p key="needs">{body(text.zig.text.needs, { zig: ZIG_URL, tools: WASM_TOOLS_URL })}</p>,
+            <p key="fetch">{body(text.zig.text.fetch, { api: API_ZIG_URL })}</p>,
             terminal("zigFetch"),
-            <p key="build-zig">{rich(t.guides.zig.text["build-zig"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="build-zig">{body(text.zig.text.buildFile)}</p>,
             { snippet: "zigBuildZig", label: "build.zig" },
           ],
         },
         {
-          title: t.guides.zig.titles[1],
+          title: text.zig.steps.create,
           content: [
-            <p key="source">{rich(t.guides.zig.text["source"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="source">{body(text.zig.text.source)}</p>,
             { snippet: "zigPlugin", label: "src/main.zig" },
           ],
         },
         {
-          title: t.guides.zig.titles[2],
+          title: text.zig.steps.build,
           content: [
-            <p key="build">{t.guides.zig.text["build"]}</p>,
+            <p key="build">{text.zig.text.build}</p>,
             terminal("zigBuild"),
-            <p key="output">{rich(t.guides.zig.text["output"], { code0: (children) => <Code>{children}</Code> })}</p>,
+            <p key="output">{body(text.zig.text.output)}</p>,
           ],
         },
       ],
@@ -315,12 +342,30 @@ export function createGuides(t: Messages["developersPage"]): Guide[] {
     {
       id: "typescript",
       label: "TypeScript",
-      docsHref: "https://github.com/Pumpkin-MC/pumpkin-api-ts",
-      docsLabel: t.guides.typescript.docsLabel,
-      intro: (
-        <p>{rich(t.guides.typescript.text["intro"], { link0: (children) => <Link href="https://github.com/Pumpkin-MC/pumpkin-api-ts">{children}</Link> })}</p>
-      ),
+      docsHref: API_TS_URL,
+      docsLabel: text.typescript.docsLabel,
+      intro: <p>{body(text.typescript.intro, { repo: API_TS_URL })}</p>,
       steps: [],
     },
   ];
+}
+
+/**
+ * Returns either the first command of a guide or an explanatory note, for the
+ * inline picker on the developers page.
+ */
+export function getFirstSteps(t: Messages): Record<GuideId, { snippet: SnippetName } | { note: ReactNode }> {
+  const text = t.developers.guides;
+
+  return {
+    rust: { snippet: "rustTarget" },
+    python: { snippet: "pythonInstall" },
+    csharp: { snippet: "csharpInstall" },
+    c: { note: <>{body(text.firstSteps.c, { sdk: WASI_SDK_URL })}</> },
+    go: { snippet: "goInstall" },
+    kotlin: { snippet: "kotlinClone" },
+    d: { note: <>{body(text.firstSteps.d, { ldc: LDC_URL, dub: DUB_URL })}</> },
+    zig: { snippet: "zigFetch" },
+    typescript: { note: <>{body(text.firstSteps.typescript, { api: API_TS_URL })}</> },
+  };
 }
