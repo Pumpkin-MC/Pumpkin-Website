@@ -1,0 +1,988 @@
+{
+  "nav": {
+    "developers": "開発者",
+    "docs": "ドキュメント",
+    "community": "コミュニティ",
+    "market": "マーケット",
+    "tracker": "トラッカー",
+    "download": "ダウンロード",
+    "language": "言語",
+    "menu": "メニュー",
+    "main": "メイン",
+    "docsTranslations": "ドキュメントは <de>Deutsch</de>、<ja>日本語</ja>、<nl>Nederlands</nl>、<pt>Português</pt> でも利用できます。",
+    "panels": {
+      "developers": {
+        "writePlugins": "プラグインを書く",
+        "pickLanguage": "言語を選ぶ",
+        "hackServer": "サーバーを改造する",
+        "howPluginsWork": {
+          "label": "プラグインの仕組み",
+          "hint": "API、ランタイム、パッケージング。"
+        },
+        "fromBukkit": {
+          "label": "Bukkit からの移行",
+          "hint": "イベント、コマンド、インベントリの対応表。"
+        },
+        "examples": {
+          "label": "サンプルプラグイン",
+          "hint": "小さく、完結していて、コピー可能。"
+        },
+        "contributing": {
+          "label": "コントリビュート",
+          "hint": "環境構築、スタイル、PR のレビュー手順。"
+        },
+        "architecture": {
+          "label": "アーキテクチャ",
+          "hint": "サーバーの構成と仕組み。"
+        },
+        "networking": {
+          "label": "ネットワーク",
+          "hint": "パケット、認証、MSMP。"
+        },
+        "source": {
+          "label": "GitHub のソース",
+          "hint": "Issue、PR、リリース。"
+        }
+      },
+      "docs": {
+        "runServer": "サーバーを動かす",
+        "configure": "設定する",
+        "about": "概要",
+        "gettingStarted": {
+          "label": "はじめに",
+          "hint": "ダウンロード、初回起動、最初のプレイヤー参加。"
+        },
+        "migration": {
+          "label": "Paper や Spigot からの移行",
+          "hint": "引き継げるものと引き継げないもの。"
+        },
+        "patchBukkit": {
+          "label": "PatchBukkit",
+          "hint": "既存の Bukkit・Paper プラグインを動かし続ける。"
+        },
+        "troubleshooting": {
+          "label": "トラブルシューティング",
+          "hint": "よくある問題とその原因。"
+        },
+        "basicSettings": {
+          "label": "基本設定",
+          "hint": "ポート、MOTD、描画距離、ホワイトリスト。"
+        },
+        "world": {
+          "label": "ワールド",
+          "hint": "生成、保存、スポーン。"
+        },
+        "bedrock": {
+          "label": "Bedrock プレイヤー",
+          "hint": "Bedrock クライアントの参加を許可する。"
+        },
+        "proxy": {
+          "label": "プロキシ配下での運用",
+          "hint": "Velocity と BungeeCord のフォワーディング。"
+        },
+        "configReference": {
+          "label": "全設定キー一覧",
+          "hint": "完全なリファレンス。"
+        },
+        "benchmarks": {
+          "label": "ベンチマーク",
+          "hint": "数値の測定方法。"
+        },
+        "helping": {
+          "label": "プロジェクトを支援する",
+          "hint": "コード以外で貢献する方法。"
+        }
+      },
+      "community": {
+        "talk": "交流する",
+        "follow": "フォローする",
+        "discord": {
+          "label": "Discord",
+          "hint": "質問、開発チャット、お知らせ。"
+        },
+        "x": {
+          "label": "X",
+          "hint": "短いアップデート情報。"
+        },
+        "youtube": {
+          "label": "YouTube",
+          "hint": "デモやトーク動画。"
+        },
+        "blog": {
+          "label": "ブログ",
+          "hint": "リリースノートや詳細な記事。"
+        },
+        "stats": {
+          "label": "統計",
+          "hint": "現在稼働中の Pumpkin サーバー。"
+        },
+        "parity": {
+          "label": "バニラ互換性",
+          "hint": "実装済み・一部実装・計画中の機能。"
+        },
+        "contributors": {
+          "label": "コントリビューター",
+          "hint": "Pumpkin を作っている人々。"
+        },
+        "sponsor": {
+          "label": "スポンサー",
+          "hint": "スポンサープランとコミュニティ特典。"
+        }
+      }
+    }
+  },
+  "hero": {
+    "title": "<hl>5 ms</hl> で起動する Minecraft サーバー。",
+    "benchTitle": "起動時間",
+    "benchNote": "同じワールド・同じマシンで、起動から「プレイヤー参加可能」までを測定。",
+    "runAgain": "もう一度実行",
+    "loading": "読み込み中",
+    "ready": "準備完了",
+    "lede": "Pumpkin は Rust で書かれた Minecraft サーバーです。Java のインストール不要、単一ファイルで実行でき、Java 版と Bedrock 版のプレイヤーが同じワールドで遊べます。",
+    "download": "ダウンロード",
+    "docs": "ドキュメントを読む",
+    "secondsUnit": "秒"
+  },
+  "facts": {
+    "title": "<hl>現在の</hl> Pumpkin",
+    "items": [
+      {
+        "big": "JVM 不要",
+        "lead": "ネイティブ実行ファイル 1 つだけ。インストールもフラグ調整も起動スクリプトも不要。",
+        "rest": "フォルダに置いて実行するだけです。"
+      },
+      {
+        "big": "約 100 MB",
+        "lead": "ワールドを読み込んだ状態のアイドル時メモリ消費量。",
+        "rest": "バニラは誰も参加していなくても約 1.8 GB 消費します。"
+      },
+      {
+        "big": "全コア活用",
+        "lead": "最初のコミットから並列処理前提で設計されており、",
+        "rest": "メインスレッド 1 本に補助を後付けした構造ではありません。"
+      },
+      {
+        "big": "Java + Bedrock",
+        "lead": "両エディションが同じワールドに参加可能。",
+        "rest": "標準内蔵のため、プロキシも追加プラグインも不要です。"
+      },
+      {
+        "big": "9 言語対応",
+        "lead": "Rust、Kotlin、Python、Go、C#、C、D、Zig、TypeScript でプラグインを作成。",
+        "rest": "基盤となる API は共通なので、使い慣れた言語を選べます。"
+      },
+      {
+        "big": "GPL-3.0",
+        "lead": "有料プラン付きのコアではなく、サーバー全体がオープンソース。",
+        "rest": "読み、フォークし、自由に配布できます。"
+      }
+    ],
+    "earlyTag": "初期開発段階",
+    "earlyBody": "<b>Pumpkin はまだ完成していません。</b>すべてのバニラ仕様が実装されているわけではなく、バージョン間でワールドが壊れる可能性や設定キーが変更されることがあります。まずはテストサーバーで試し、バックアップを取り、<report>不具合を報告</report>してください。現在動作する機能は<docs>ドキュメント</docs>に記載しています。"
+  },
+  "checklist": {
+    "title": "機能<hl>チェックリスト</hl>",
+    "description": "現在の Pumpkin を Vanilla、Paper、Folia と比較しました。点の付いたマークには補足があります。",
+    "feature": "機能",
+    "support": {
+      "yes": "対応",
+      "partial": "一部対応",
+      "no": "非対応"
+    },
+    "noteLabel": "{status}、補足あり",
+    "items": {
+      "startup": {
+        "feature": "1 秒未満で起動",
+        "detail": "JVM のウォームアップが終わる前に準備完了。",
+        "notes": {
+          "1": "Vanilla は JVM の起動とワールド読み込みに時間がかかります。",
+          "3": "初期化処理が多いため、Paper より遅くなることがよくあります。"
+        }
+      },
+      "idleCpu": {
+        "feature": "アイドル時の低 CPU 使用率",
+        "detail": "誰もオンラインでないときはほぼゼロ。",
+        "notes": {}
+      },
+      "memory": {
+        "feature": "低メモリ消費",
+        "detail": "ワールド読み込み時で約 100 MB。",
+        "notes": {}
+      },
+      "parallel": {
+        "feature": "全コアを活用",
+        "detail": "単一メインスレッドではなく、設計段階から並列化。",
+        "notes": {
+          "0": "チャンク読み込みだけでなく、ゲームロジックやバックグラウンド処理も複数スレッドで動作します。",
+          "3": "並列化されているのは tick 処理のみです。"
+        }
+      },
+      "bukkitPlugins": {
+        "feature": "Bukkit・Paper プラグイン",
+        "detail": "PatchBukkit 経由の初期対応。未対応機能あり。",
+        "notes": {
+          "0": "Pumpkin 独自の API があります。Bukkit・Paper プラグインは初期段階の PatchBukkit 経由で動作します。",
+          "2": "ネイティブ対応。",
+          "3": "プラグイン次第です。多くは Folia のスレッドモデル向けに対応が必要です。"
+        }
+      },
+      "editions": {
+        "feature": "Java・Bedrock プレイヤー対応",
+        "detail": "プロキシなしで両エディションが同一ワールドに参加。",
+        "notes": {
+          "0": "標準内蔵。",
+          "2": "Geyser などの外部プラグイン経由。",
+          "3": "外部プラグイン経由ですが、Folia のスレッド構造により設定が難しくなります。"
+        }
+      },
+      "pluginLanguages": {
+        "feature": "9 言語対応のプラグイン API",
+        "detail": "Rust、Kotlin、Python、Go、C#、C、D、Zig、TypeScript。",
+        "notes": {}
+      },
+      "configuration": {
+        "feature": "きめ細かな設定",
+        "detail": "サブシステムごとに専用の設定ファイルを用意。",
+        "notes": {}
+      },
+      "openSource": {
+        "feature": "オープンソース",
+        "detail": "GPL-3.0、サーバー全体。",
+        "notes": {
+          "2": "パッチ部分のみオープンソースです。",
+          "3": "パッチ部分のみオープンソースです。"
+        }
+      },
+      "worldFormats": {
+        "feature": "複数のワールド形式",
+        "detail": "Anvil およびより高効率な代替形式。",
+        "notes": {
+          "3": "Anvil のみ。"
+        }
+      },
+      "executable": {
+        "feature": "単一実行ファイル・Java 不要",
+        "detail": "ダウンロードして実行するだけ。",
+        "notes": {}
+      }
+    }
+  },
+  "pluginLanguages": {
+    "title": "プラグインの開発言語",
+    "market": "またはマーケットからインストール"
+  },
+  "tryIt": {
+    "title": "予備のマシンで試してみてください。",
+    "body": "ファイルは 1 つだけです。今のサーバーの隣で起動してクライアントから接続し、移行前に自分のワールドでどこまで動くか確かめられます。",
+    "github": "GitHub でスターを付ける",
+    "contributors": "コントリビューターを見る"
+  },
+  "tracker": {
+    "title": "バニラ<hl>互換性</hl>",
+    "description": "Pumpkin がすでにバニラ同様に動く部分、実装途中の部分、そして今後の予定。",
+    "overallProgress": "全体の進捗",
+    "summary": "Minecraft {version} 向け Pumpkin {commit} から {count} 件を読み込み（{updated}）",
+    "status": {
+      "done": "実装済み",
+      "partial": "一部実装",
+      "planned": "計画中"
+    },
+    "progressLabel": "実装済み・一部実装・計画中項目の割合",
+    "issueState": {
+      "open": "オープン",
+      "closed": "クローズ",
+      "merged": "マージ済み"
+    },
+    "source": "ソース",
+    "issuesAndPrs": "Issue と PR",
+    "issues": "Issue",
+    "registered": "登録済み",
+    "browseTitle": "項目別に<hl>確認</hl>",
+    "browseDescription": "カテゴリを選び、ステータスや検索で絞り込めます。",
+    "category": "カテゴリ",
+    "statusLabel": "ステータス",
+    "any": "すべて",
+    "searchPlaceholder": "項目、目標、キーワードを検索...",
+    "searchLabel": "項目を検索",
+    "showing": "{total} {unit}中 {visible} 件を表示",
+    "trackingIssue": "追跡 Issue #{number}",
+    "collapseAll": "すべて折りたたむ",
+    "expandAll": "すべて展開",
+    "empty": "条件に一致する項目はありません。",
+    "other": "その他",
+    "sourceTag": "ソースからの集計",
+    "sourceBody": "<b>ステータスの根拠。</b>エンティティ、レッドストーン、戦闘、ワールドはメンテナーの追跡 Issue と照合して手動で確認しました。ブロック、アイテム、コマンドはソースツリーから自動抽出しています。Pumpkin に該当ファイルがあれば実装済みとし、ファイル内に TODO があれば一部実装に下げています。バニラの挙動を 1 行ずつ比較したわけではないため、緑色はコードが存在することを意味し、すべてのエッジケースが一致する保証ではありません。一覧全体は 1 つのファイルにまとまっています。<data>data.json</data> を修正してプルリクエストを送ってください。",
+    "categories": {
+      "all": {
+        "label": "すべて",
+        "unit": "項目",
+        "description": "全カテゴリのすべての追跡項目。"
+      },
+      "entities": {
+        "label": "エンティティ",
+        "unit": "エンティティ",
+        "description": "26.3-26.51 レジストリに含まれる全 160 種類のエンティティ（可能な場合はソースレビュー付き）。レジストリへの登録だけでは挙動の完全一致は保証されません。"
+      },
+      "blocks": {
+        "label": "ブロック",
+        "unit": "ブロック挙動",
+        "description": "サーバーソース内で検出されたブロック挙動ファイルと明示的に追跡中の未実装項目。ファイル検出はバニラブロックの完全な監査ではありません。"
+      },
+      "items": {
+        "label": "アイテム",
+        "unit": "アイテム挙動",
+        "description": "サーバーソース内で検出されたアイテム挙動ファイルと一部の共通メカニクス。ファイル検出はバニラアイテムの完全な監査ではありません。"
+      },
+      "commands": {
+        "label": "コマンド",
+        "unit": "コマンド",
+        "description": "整理済みの Java コマンド一覧と Pumpkin 独自コマンド。ファイル名の一致だけではコマンドやエイリアスの完全互換は保証されません。"
+      },
+      "redstone": {
+        "label": "レッドストーン",
+        "unit": "コンポーネント",
+        "description": "レッドストーンのコンポーネントとメカニクス一覧。正確な評価にはソースレビューが必要です。"
+      },
+      "combat": {
+        "label": "戦闘",
+        "unit": "メカニクス",
+        "description": "近接・遠距離・ダメージ処理のメカニクス一覧。正確な評価にはソースレビューが必要です。"
+      },
+      "world": {
+        "label": "ワールド",
+        "unit": "システム",
+        "description": "永続化・物理演算・ワールドシステムの一覧。正確な評価にはソースレビューが必要です。"
+      }
+    },
+    "groups": {
+      "hostile": "敵対的",
+      "boss": "ボス",
+      "passive": "友好的",
+      "villager": "村人",
+      "projectile": "発射物",
+      "vehicle": "乗り物",
+      "decoration": "装飾",
+      "misc": "その他",
+      "blocks": "ブロック",
+      "fireSculk": "炎・スカルク",
+      "pistons": "ピストン",
+      "plantsCrops": "植物・作物",
+      "redstone": "レッドストーン",
+      "toolsWeapons": "ツール・武器",
+      "throwables": "投擲アイテム",
+      "placeables": "設置可能アイテム",
+      "utility": "ユーティリティ",
+      "vanilla": "Vanilla",
+      "pumpkin": "Pumpkin",
+      "core": "コア",
+      "powerSensors": "動力・センサー",
+      "logicTiming": "論理・タイミング",
+      "mechanisms": "機構",
+      "interactive": "インタラクティブ",
+      "equipment": "装備",
+      "mechanics": "メカニクス",
+      "persistence": "永続化",
+      "logicPhysics": "ロジック・物理"
+    }
+  },
+  "download": {
+    "title": "Pumpkin をダウンロード",
+    "lede": "単体で動作する実行ファイル。Java 不要。ダウンロードして起動するだけで遊べます。",
+    "pluginManager": "プラグインマネージャーをお探しですか？",
+    "installPpm": "ppm (Pumpkin Package Manager) をインストール ↓",
+    "channel": "リリースチャネル",
+    "channels": {
+      "stable": "安定版",
+      "nightly": "Nightly"
+    },
+    "nightlyWarning": "Nightly ビルドは最新のコミットから直接生成され、リリース工程を省略しています。バグが発生する可能性があるため、事前にワールドをバックアップしてください。",
+    "generated": "{date} に生成。",
+    "detected": "このデバイスで検出",
+    "mostCommon": "最も一般的なダウンロード",
+    "downloadFor": "{system} 向けをダウンロード",
+    "downloadNightlyFor": "{system} 向け Nightly をダウンロード",
+    "allFiles": "すべてのファイル",
+    "releaseNotes": "リリースノート",
+    "nightlyRelease": "Nightly リリースページ",
+    "olderVersions": "旧バージョン",
+    "allReleases": "すべてのリリース",
+    "releaseFiles": "リリースファイル",
+    "system": "OS",
+    "architecture": "アーキテクチャ",
+    "file": "ファイル",
+    "download": "ダウンロード",
+    "thisDevice": "このデバイス",
+    "downloadFile": "{file} をダウンロード",
+    "downloadNightlyFile": "Nightly {file} をダウンロード",
+    "signing": "リリースは SignPath でデジタル署名されています。無料コード署名は <signpath>SignPath.io</signpath>、証明書は <foundation>SignPath Foundation</foundation> により提供されています。",
+    "copy": "コピー",
+    "copied": "コピー済み",
+    "copyInstall": "インストールコマンドをコピー",
+    "copiedInstall": "インストールコマンドをコピーしました",
+    "copyPpmInstall": "ppm インストールコマンドをコピー",
+    "copiedPpmInstall": "ppm インストールコマンドをコピーしました",
+    "installHint": "macOS、Linux およびその他の Unix 系システム向け。<code>./pumpkin-server</code> にインストールされます。",
+    "ppmInstallHint": "<code>ppm self-install</code> を実行し、バイナリを <code>~/.local/bin</code>（または <code>/usr/local/bin</code>）へ自動インストールします。",
+    "ppm": {
+      "eyebrow": "公式パッケージマネージャー",
+      "title": "Pumpkin Package Manager (ppm)",
+      "github": "GitHub リポジトリ",
+      "marketplace": "マーケットプレイス",
+      "description": "<ppm>ppm</ppm> は Pumpkin Minecraft サーバープラグイン用の公式 CLI ツール兼パッケージマネージャーです。マーケットプレイスから WebAssembly プラグインを検索・インストールしたり、最新状態に保ったり、対話型ウィザードで新しいプラグインプロジェクトを作成できます。",
+      "search": "キーワードやカテゴリでマーケットプレイスのプラグインを検索",
+      "install": ".wasm プラグインをダウンロードしてサーバーにインストール",
+      "new": "Rust、Python、Go などで新しいプラグインの雛形を作成",
+      "standalone": "スタンドアロンバイナリ:",
+      "allReleases": "すべての ppm リリース →"
+    },
+    "afterDownloading": "ダウンロード後の手順",
+    "steps": [
+      {
+        "title": "ファイルをダウンロード",
+        "body": "上からご利用の OS 向けファイルを取得するか、macOS や Linux ではインストールスクリプトを使用してください。単一の実行ファイルなのでインストーラーも Java の設定も不要です。"
+      },
+      {
+        "title": "起動する",
+        "body": "実行ファイルをダブルクリックするか、ターミナルから起動してください。数ミリ秒後にはサーバーが稼働します。"
+      },
+      {
+        "title": "接続する",
+        "body": "Java Edition プレイヤーはポート <code>25565</code>、Bedrock Edition プレイヤーはポート <code>19132</code> で参加できます。どちらも同じワールドで遊べます。"
+      },
+      {
+        "title": "設定する",
+        "body": "すべてのオプションは<docs>設定ドキュメント</docs>を確認してください。起動しない場合は <discord>Discord</discord> で質問できます。"
+      },
+      {
+        "title": "プラグインを追加",
+        "body": "公式パッケージマネージャーで WebAssembly プラグインを管理しましょう。<ppm>ppm</ppm> でインストールするか、<market>マーケットプレイス</market>でコミュニティの作品を探せます。"
+      }
+    ],
+    "quickStart": "クイックスタートガイド",
+    "discordHelp": "Discord で質問する",
+    "terminal": {
+      "label": "Pumpkin 起動アニメーションデモ",
+      "running": "実行中",
+      "idle": "待機中"
+    }
+  },
+  "developers": {
+    "hero": {
+      "overline": "NMS 不要。リフレクション不要。バージョン依存のハックも不要。",
+      "title": "ストレスなくプラグインを開発",
+      "description": "クリーンで型安全な API だけ。普段使っている言語で書けば、Pumpkin が WebAssembly プラグインとして読み込みます。",
+      "docs": "プラグインドキュメント",
+      "source": "GitHub のソース"
+    },
+    "picker": {
+      "title": "言語を選ぶ",
+      "language": "プラグイン言語",
+      "firstStep": "{language} ガイドの全 {count} ステップ中 1 ステップ目。",
+      "noGuide": "{language} のガイドはまだ作成されていません。",
+      "open": "ガイドを開く"
+    },
+    "comparison": {
+      "title": "同じ機能、<hl>2 つの API</hl>",
+      "description": "ウェルカムメッセージを送り、Java ならダイアログ、Bedrock ならフォームで確認を求める処理。Spigot では NMS へのリフレクションと別プラグインが必要ですが、Pumpkin なら 1 つの分岐だけで済みます。",
+      "api": "API を選択",
+      "reflectionCalls": "リフレクション呼び出し {count} 回",
+      "spigot": {
+        "badge": "Spigot + Reflection NMS + Geyser API (Java)",
+        "facts": [
+          "Geyser API が必要",
+          "バージョンアップで壊れる"
+        ]
+      },
+      "pumpkin": {
+        "badge": "Pumpkin ネイティブ API (Rust)",
+        "facts": [
+          "追加の依存関係なし",
+          "コンパイル時に型チェック"
+        ]
+      }
+    },
+    "featuresTitle": "API が提供する機能",
+    "features": [
+      {
+        "title": "すべてのプレイヤーを 1 つのプラグインで",
+        "body": "Java + Bedrock ネイティブ対応。マルチバージョンも標準内蔵。",
+        "rest": "一度書けば、すべてのプレイヤーに届きます。"
+      },
+      {
+        "title": "型安全なコマンドとイベント",
+        "body": "コマンド登録や型付きプラグインイベントのフックが可能",
+        "rest": "リフレクション、NMS、バージョン依存ハックは不要です。"
+      },
+      {
+        "title": "デフォルトで非同期",
+        "body": "Tokio ベースで構築。メインスレッドのボトルネックなし。",
+        "rest": "重い処理でもサーバーを止めません。"
+      },
+      {
+        "title": "メモリ安全",
+        "body": "Rust による保証。",
+        "rest": "ヌルポインタもメモリリークもデータ競合もありません。"
+      }
+    ],
+    "quickStart": {
+      "title": "クイック<hl>スタート</hl>",
+      "description": "言語を選んでください。どのガイドも空のフォルダから Pumpkin で読み込めるプラグインファイル作成までを案内します。",
+      "walkthrough": "完全な手順は <docs>{documentation}</docs> をご覧ください。"
+    },
+    "ready": {
+      "title": "開発を始める準備はできましたか？",
+      "description": "イベント、コマンド、その他の API はドキュメントで解説しています。載っていないことは Discord で質問してください。",
+      "getStarted": "はじめる",
+      "discord": "Discord で質問する"
+    },
+    "guides": {
+      "terminal": "ターミナル",
+      "projectLayout": "プロジェクト構成",
+      "copy": "コピー",
+      "copied": "コピー済み",
+      "copyCommand": "コマンドをコピー",
+      "copiedCommand": "コマンドをコピーしました",
+      "copyLabel": "{label} をコピー",
+      "copiedLabel": "{label} をコピーしました",
+      "firstSteps": {
+        "c": "まず <sdk>wasi-sdk</sdk> をダウンロードし、付属の clang でコンパイルします。",
+        "d": "addon-wasi パッケージ付きの <ldc>LDC</ldc> 1.43 以降と <dub>DUB</dub> をインストールします。",
+        "typescript": "ドキュメント化されたガイドはまだありません。API は <api>pumpkin-api-ts</api> にあります。"
+      },
+      "rust": {
+        "docsLabel": "Rust ドキュメント",
+        "steps": {
+          "create": "新しいプロジェクトの作成",
+          "toolchain": "ツールチェーンのインストール",
+          "crate": "新しいクレートの初期化",
+          "configure": "クレートの設定"
+        },
+        "text": {
+          "build": "Pumpkin プラグインは Cargo ビルドシステムを使用します。",
+          "template": "このプラグインの完全なコードは <template>GitHub のテンプレート</template>にあります。",
+          "target": "プラグインをコンパイルする前に、<code>wasm32-wasip2</code> ターゲットをインストールする必要があります。以下を実行してください:",
+          "folder": "まず新しいプロジェクトフォルダを作成します。作成したフォルダ内で次のコマンドを実行してください:",
+          "cargo": "これを追加したら、<code>.cargo</code> という新しいディレクトリを作成し、以下の内容で <code>config.toml</code> ファイルを追加します:",
+          "tree": "最終的なフォルダ構成は次のようになります:",
+          "cdylib": "Pumpkin プラグインは実行時に動的ライブラリとして読み込まれるため、Cargo にこのクレートを動的ライブラリとしてビルドするよう指定する必要があります。",
+          "deps": "次に基本となる依存関係を追加します。Pumpkin はまだ初期開発段階であり内部クレートが crates.io に公開されていないため、GitHub から直接ダウンロードするよう Cargo に指定します。"
+        }
+      },
+      "python": {
+        "docsLabel": "Python ドキュメント",
+        "steps": {
+          "install": "インストール",
+          "create": "最初のプラグインを作成",
+          "build": "プラグインをビルド"
+        },
+        "text": {
+          "install": "まず <code>pumpkin-api-py</code> ライブラリをインストールします:",
+          "file": "<code>main.py</code> というファイルを作成し、次の内容を追加します:",
+          "build": "付属のビルドツールを使ってプラグインを WebAssembly コンポーネントにビルドします:",
+          "output": "これにより <code>my_plugin.wasm</code> ファイルが生成されるので、Pumpkin サーバーの plugins フォルダに配置してください。"
+        }
+      },
+      "csharp": {
+        "docsLabel": "C# ドキュメント",
+        "steps": {
+          "install": "インストール",
+          "create": "最初のプラグインを作成",
+          "build": "プラグインをビルド"
+        },
+        "text": {
+          "sdk": "Pumpkin 向け C# プラグインをコンパイルするには、<code>.NET SDK</code> と WASI ワークロードが必要です。",
+          "library": "新しいクラスライブラリを作成し、次のコードを追加します:",
+          "build": "WASI ランタイム識別子を使用してプラグインを WebAssembly にコンパイルします:",
+          "output": "これにより出力ディレクトリに <code>.wasm</code> ファイルが生成され、Pumpkin で読み込めるようになります。"
+        }
+      },
+      "c": {
+        "docsLabel": "GitHub リポジトリ",
+        "steps": {
+          "install": "インストール",
+          "create": "最初のプラグインを作成",
+          "build": "プラグインをビルド"
+        },
+        "text": {
+          "sdk": "Pumpkin 向け C/C++ プラグインをコンパイルするには <code>wasi-sdk</code> が必要です。<sdk>wasi-sdk リポジトリ</sdk>から最新リリースをダウンロードしてください。",
+          "repo": "このプラグインの完全なコードは <repo>pumpkin-api-c リポジトリ</repo>にあります。",
+          "file": "<code>main.c</code> というファイルを作成し、次の内容を追加します:",
+          "clang": "このプラグインを WebAssembly コンポーネントにコンパイルするには、<code>wasi-sdk</code> の <code>clang</code> を使用します:",
+          "output": "これにより、Pumpkin で読み込める <code>my_plugin.wasm</code> ファイルが生成されます。"
+        }
+      },
+      "go": {
+        "docsLabel": "Go ドキュメント",
+        "steps": {
+          "install": "インストール",
+          "create": "最初のプラグインを作成",
+          "build": "プラグインをビルド"
+        },
+        "text": {
+          "tools": "Pumpkin 向け Go プラグインをコンパイルするには、<go>Go 1.23 以降</go>と <code>tinygo</code> が必要です。",
+          "file": "<code>main.go</code> というファイルを作成し、次の内容を追加します:",
+          "build": "<code>tinygo</code> を使用してプラグインを WebAssembly にコンパイルします:",
+          "output": "これにより、Pumpkin で読み込める <code>my_plugin.wasm</code> ファイルが生成されます。"
+        }
+      },
+      "kotlin": {
+        "docsLabel": "Kotlin ドキュメント",
+        "steps": {
+          "install": "インストール",
+          "create": "最初のプラグインを作成",
+          "build": "プラグインをビルド"
+        },
+        "text": {
+          "needs": "いくつか事前にインストールが必要です。",
+          "rust": "Rust（デフォルト／ホストツールチェーンのみ）",
+          "wasmTools": "wasm-tools",
+          "make": "<code>make</code>（例: <make>GNU Make</make>）",
+          "template": "他の多くの API とは異なり、こちらはテンプレートとして提供されています。クローンして名前を変更してください。",
+          "rename": "次に <code>settings.gradle.kts</code> の <code>rootProject.name</code> と <code>Makefile</code> の <code>PROJECT_NAME</code> を変更します。両者は一致している必要があります。ここで設定したプロジェクト名が生成される Wasm のファイル名になります。",
+          "prepared": "テンプレートにはあらかじめコードが用意されています。<code>src/wasmWasiMain/kotlin/plugin/Plugin.kt</code> の内容は次の通りです:",
+          "makeCommand": "<code>Makefile</code> を実行してプラグインを WebAssembly にコンパイルします:",
+          "slow": "初回は一部の Rust 依存関係をソースからビルドするため、少し時間がかかります。",
+          "output": "完了すると、<code>build</code> ディレクトリに <code>my_kotlin_plugin.wasm</code>（または設定した Gradle プロジェクト名）が生成され、Pumpkin へ読み込める状態になります。"
+        }
+      },
+      "d": {
+        "docsLabel": "D ドキュメント",
+        "steps": {
+          "install": "インストール",
+          "create": "最初のプラグインを作成",
+          "build": "プラグインをビルド"
+        },
+        "text": {
+          "needs": "<code>addon-wasi</code> パッケージを導入した <ldc>LDC</ldc> 1.43 以降と <dub>DUB</dub> が必要です。",
+          "package": "バインディングは <api>pumpkin-api-d</api> パッケージから提供されます。プラグインの隣に <code>dub.json</code> を作成して宣言してください:",
+          "source": "次にプラグイン本体を <code>source/app.d</code> に記述します:",
+          "dub": "DUB を使って <code>wasm32-wasip2</code> 向けの WebAssembly コンポーネントとしてコンパイルします:",
+          "output": "プロジェクトルートに <code>my-d-plugin.wasm</code> が生成され、Pumpkin へ読み込める状態になります。"
+        }
+      },
+      "zig": {
+        "docsLabel": "Zig ドキュメント",
+        "steps": {
+          "install": "プロジェクトのセットアップ",
+          "create": "最初のプラグインを作成",
+          "build": "プラグインをビルド"
+        },
+        "text": {
+          "needs": "<zig>Zig</zig> 0.16.0 以降と <tools>wasm-tools</tools> が <code>PATH</code> に通っている必要があります。",
+          "fetch": "<api>pumpkin-api-zig</api> パッケージを取得して依存関係に追加します:",
+          "buildFile": "プロジェクトルートに <code>build.zig</code> ファイルを作成します:",
+          "source": "<code>src/main.zig</code> にプラグインのソースコードを作成します:",
+          "build": "プラグインを WebAssembly コンポーネントにコンパイルします:",
+          "output": "これにより <code>zig-out/my-zig-plugin.wasm</code> が生成され、Pumpkin へ読み込める状態になります。"
+        }
+      },
+      "typescript": {
+        "docsLabel": "pumpkin-api-ts リポジトリ",
+        "intro": "TypeScript のクイックスタートはまだ作成されていません。API とセットアップ手順は <repo>pumpkin-api-ts リポジトリ</repo>にあります。"
+      }
+    }
+  },
+  "sponsor": {
+    "title": "スポンサー",
+    "description": "Pumpkin のパートナーになりませんか。プロジェクトクレジット、コミュニティ特典、または企業ブランドの掲載が選べるスポンサーパッケージを用意しています。",
+    "manage": "スポンサー契約を管理 →",
+    "community": {
+      "title": "コミュニティサポータープラン",
+      "description": "デジタル特典とディレクトリ掲載が付く月額メンバーシップ。"
+    },
+    "perMonth": "月額",
+    "monthlyPrice": "{amount} / 月",
+    "selectTier": "プランを選択",
+    "selectTierLabel": "月額 {amount} の {tier} プランを選択",
+    "tiers": {
+      "bronze": "ブロンズ",
+      "silver": "シルバー",
+      "gold": "ゴールド",
+      "platinum": "プラチナ",
+      "titanium": "チタニウム",
+      "diamond": "ダイヤモンド",
+      "corporateBronze": "コーポレート ブロンズ",
+      "corporateSilver": "コーポレート シルバー",
+      "corporateGold": "コーポレート ゴールド",
+      "corporatePlatinum": "コーポレート プラチナ"
+    },
+    "monthlyPerks": {
+      "bronze": "クレジット掲載 & Discord ロール",
+      "silver": "クレジット掲載、リンク & Discord ロール",
+      "gold": "ゴールドクレジット、リンク & Discord ロール",
+      "platinum": "優先クレジット、アバター & リンク",
+      "titanium": "注目クレジット、アバター & リンク",
+      "diamond": "最上位クレジット、アバター & リンク"
+    },
+    "corporate": {
+      "title": "法人スポンサーシップ",
+      "description": "クレジット欄へのロゴ掲載と外部リンクを通じて、貴社やホスティングサービス、開発者向けツールをアピールできます。",
+      "select": "パッケージを選択",
+      "selectLabel": "月額 {amount} の {tier} パッケージを選択"
+    },
+    "corporatePerks": {
+      "corporateBronze": "クレジットにロゴとリンクを掲載",
+      "corporateSilver": "クレジットに優先ロゴとリンクを掲載",
+      "corporateGold": "クレジットに注目ロゴとリンクを掲載",
+      "corporatePlatinum": "クレジットに最上位ロゴとリンクを掲載"
+    },
+    "partners": {
+      "title": "パートナー & スポンサー",
+      "description": "これらの企業およびコミュニティメンバーが Pumpkin の開発を積極的に支援しています。",
+      "list": "スポンサー一覧",
+      "active": "現在",
+      "past": "過去のスポンサー",
+      "private": "非公開スポンサー",
+      "loadError": "現在サーバーからスポンサー情報を読み込めません。しばらくしてから再度お試しください。",
+      "loading": "スポンサーを読み込み中...",
+      "noCurrent": "現在のスポンサーはまだいません。最初のスポンサーになりませんか。",
+      "noPast": "過去のスポンサーはありません。"
+    },
+    "terms": {
+      "title": "販売規約・請求・提供ポリシー",
+      "digital": "<b>デジタル特典の提供:</b> Discord コミュニティサポーターロール、Web サイトのクレジット掲載、法人ロゴ／リンク掲載などのデジタル特典は、決済完了後にデジタルで提供されます。手動設定や Discord 同期が必要な場合は、24 時間以内にアクセスを確認します。",
+      "corporate": "<b>法人スポンサーシップガイドライン:</b> 法人スポンサープランには pumpkinmc.org 上のロゴ掲載および外部リンククレジットが含まれます。すべてのブランド素材とリンクはコミュニティガイドラインに基づく審査対象となります。Pumpkin は基準に違反する素材の掲載を拒否、または修正を求める権利を留保します。",
+      "billing": "<b>請求と解約:</b> 月額スポンサー契約は定期課金となり、<portal>Stripe カスタマーポータル</portal>からいつでも変更・解約できます。解約は現在の請求期間の終了時に有効になります。",
+      "refund": "<b>返金ポリシー:</b> デジタル特典、コミュニティロール、ディレクトリ掲載は即時提供されるため、適用法で義務付けられる場合を除き、有効化後の支払いは返金不可となります。",
+      "signing": "<b>コード署名:</b> 無料コード署名は <signpath>SignPath.io</signpath>、証明書は <foundation>SignPath Foundation</foundation> により提供されています。Pumpkin のリリースは SignPath を使用してデジタル署名されています。"
+    }
+  },
+  "contributors": {
+    "title": "コントリビューターによって構築",
+    "description": "Pumpkin は素晴らしいオープンソースコントリビューターのコミュニティによって作られています。以下のコミット一つひとつが誰かの貴重な時間によるものです。",
+    "contributors": "コントリビューター",
+    "commits": "コミット",
+    "contributorLabel": "{name}、{count} コミット",
+    "mostCommits": "最多コミット",
+    "everyoneElse": "その他のメンバー",
+    "people": "{count} 人",
+    "loading": "コントリビューターを読み込み中...",
+    "loadError": "コントリビューターの読み込みに失敗しました。しばらくしてから再度お試しください。",
+    "rateLimitReset": "GitHub API のレート制限に達しました。{time} にリセットされます。しばらくしてから再度お試しください。",
+    "rateLimitSoon": "GitHub API のレート制限に達しました。まもなくリセットされます。しばらくしてから再度お試しください。",
+    "fullList": "完全な一覧は常に <github>GitHub</github> で確認できます。",
+    "contributeTitle": "コントリビュートしませんか？",
+    "contributeDescription": "コミュニティに参加して、史上最速の Minecraft サーバーづくりを手伝ってください。",
+    "guide": "コントリビュートガイド",
+    "github": "GitHub で見る",
+    "discord": "Discord に参加"
+  },
+  "stats": {
+    "live": "ライブテレメトリ",
+    "title": "エコシステムテレメトリ",
+    "description": "Pumpkin と Vine の稼働環境におけるリアルタイムのネットワークテレメトリ、世界のノード分布、ハードウェア構成、コミュニティサーバー統計。",
+    "timeRange": "期間",
+    "lastPolled": "最終取得",
+    "connecting": "接続中...",
+    "refresh": "更新",
+    "apiDocs": "API ドキュメント",
+    "unavailable": "現在テレメトリに接続できません。1 分ごとに再試行します。",
+    "loading": "読み込み中...",
+    "ranges": {
+      "24h": {
+        "label": "24時間",
+        "long": "過去 24 時間"
+      },
+      "7d": {
+        "label": "7日",
+        "long": "過去 7 日間"
+      },
+      "30d": {
+        "label": "30日",
+        "long": "過去 30 日間"
+      },
+      "90d": {
+        "label": "90日",
+        "long": "過去 90 日間"
+      },
+      "all": {
+        "label": "全期間",
+        "long": "全期間"
+      }
+    },
+    "kpi": {
+      "activeServers": "稼働サーバー · {range}",
+      "peakPlayers": "最大プレイヤー数 · {range}",
+      "liveNow": "現在 {count} 台稼働中 · Pumpkin {pumpkin} · Vine {vine}",
+      "onlineNow": "現在 {count} 人オンライン",
+      "countries": "国・地域",
+      "mostServers": "最多サーバー: {country}",
+      "plugins": "追跡プラグイン",
+      "mostUsed": "最多利用: {plugin}"
+    },
+    "activity": {
+      "title": "時系列アクティビティ",
+      "description": "同時接続プレイヤー数と稼働サーバー数（{range}）。",
+      "metric": "指標",
+      "noData": "テレメトリの推移データがありません。",
+      "showTable": "データテーブルを表示",
+      "hideTable": "データテーブルを隠す",
+      "time": "時刻",
+      "chartLabel": "{series}（{range}）。矢印キーで値を確認できます。",
+      "seriesJoiner": "・"
+    },
+    "series": {
+      "onlinePlayers": "オンラインプレイヤー",
+      "peakPlayers": "ピークプレイヤー",
+      "pumpkinServers": "Pumpkin サーバー",
+      "vineServers": "Vine サーバー"
+    },
+    "summary": {
+      "peak": "最大",
+      "average": "平均",
+      "low": "最小",
+      "latest": "最新"
+    },
+    "metrics": {
+      "players": "プレイヤー",
+      "servers": "サーバー"
+    },
+    "map": {
+      "title": "サーバーの稼働地域",
+      "description": "稼働サーバーとプレイヤートラフィックの地理的分布。国をクリックすると一覧で該当箇所を表示します。",
+      "metric": "マップ指標",
+      "fewer": "少ない",
+      "moreServers": "サーバーが多い",
+      "morePlayers": "プレイヤーが多い",
+      "topLocation": "最多地域",
+      "regions": "地域数",
+      "reportedPlayers": "報告プレイヤー数",
+      "playersPerServer": "サーバーあたりプレイヤー数",
+      "loading": "マップを読み込み中...",
+      "error": "マップを読み込めませんでした。",
+      "tooltip": "{servers} サーバー · {players} プレイヤー",
+      "noReporting": "報告サーバーなし"
+    },
+    "geoDetail": "{servers} サーバー · {players} プレイヤー",
+    "countries": {
+      "title": "国・地域",
+      "description": "ホスト国別のサーバー数とプレイヤートラフィック。",
+      "sort": "国の並び替え",
+      "empty": "位置情報データが報告されていません。"
+    },
+    "plugins": {
+      "title": "人気プラグイン",
+      "description": "報告サーバー全体で最も多く導入されているプラグイン。",
+      "empty": "プラグインのテレメトリが報告されていません。",
+      "detail": "{count} サーバー · {percent}"
+    },
+    "players": {
+      "title": "プレイヤー",
+      "description": "報告サーバー全体で集計したサーバーのオンラインモード比率と匿名クライアント内訳。",
+      "breakdown": "プレイヤー内訳",
+      "edition": "Java / Bedrock",
+      "editionDescription": "稼働サーバー全体で集計した Java Edition と Bedrock Edition クライアントの比率。",
+      "online": "オンラインモード",
+      "onlineDescription": "稼働サーバーにおける Mojang・Xbox Live 認証とオフライン／プロキシモードの比率。",
+      "view": "描画距離",
+      "viewDescription": "接続プレイヤーが設定しているチャンク描画距離。",
+      "empty": "まだデータが報告されていません。",
+      "clientBrands": "クライアント種別",
+      "clientBrandsDescription": "接続クライアントから報告された Minecraft ランチャーや MOD ローダー。",
+      "clientBrandsEmpty": "クライアント種別データはまだ報告されていません。",
+      "locales": "プレイヤー言語",
+      "localesDescription": "接続プレイヤーが設定している優先言語。",
+      "localesEmpty": "プレイヤー言語データはまだ報告されていません。"
+    },
+    "systems": {
+      "title": "システム & ハードウェア",
+      "description": "サーバーホストから報告された OS、CPU アーキテクチャ、ソフトウェアバージョン、メモリ使用量。",
+      "os": "オペレーティングシステム",
+      "arch": "CPU アーキテクチャ",
+      "software": "ソフトウェアバージョン",
+      "minecraft": "Minecraft バージョン",
+      "serverMemory": "サーバー割り当てメモリ",
+      "hostMemory": "ホストマシンメモリ",
+      "pluginLanguages": "プラグイン言語",
+      "pluginLanguagesDescription": "報告サーバー上の稼働プラグインで使用されているバインディング言語。",
+      "pluginLanguagesEmpty": "プラグイン言語データが報告されていません。",
+      "cpus": "サーバー CPU",
+      "cpusDescription": "最も多く報告されているプロセッサ。",
+      "empty": "データが報告されていません。",
+      "rustNative": "Rust（ネイティブ）"
+    },
+    "distribution": {
+      "showLess": "折りたたむ",
+      "showMore": "さらに {count} 件表示"
+    },
+    "privacy": {
+      "title": "プライバシー保護型オープンテレメトリ",
+      "body": "Pumpkin と Vine のテレメトリは完全に透明で、個人を特定せず、プライバシーを最優先に設計されています。パフォーマンス計測、マルチスレッド最適化、Minecraft バージョン互換性の優先付けのため、ユーザー名・IP・生 UUID を含まない集計システム指標（OS、CPU アーキテクチャ、メモリ範囲、ソフトウェアバージョン、認証モード、匿名クライアント設定）のみを収集しています。詳細の確認や独自ツールの連携については、<docs>テレメトリ API ドキュメント</docs>をご覧いただくか、<github>GitHub リポジトリ</github>内のテレメトリモジュールをご確認ください。"
+    }
+  },
+  "notFound": {
+    "title": "このページは存在しません。",
+    "description": "リンクが古いか、サイトリニューアル時にページが移動した可能性があります。よく探されているページはこちらです。",
+    "home": "ホームページに戻る",
+    "download": "Pumpkin をダウンロード",
+    "docs": "ドキュメントを読む"
+  },
+  "metadata": {
+    "home": {
+      "title": "Pumpkin - 超高速 Minecraft サーバー",
+      "description": "Pumpkin: Rust で書かれた最速・最高効率の Minecraft サーバーソフトウェア。"
+    },
+    "download": {
+      "title": "Pumpkin をダウンロード - 超高速 Minecraft サーバー",
+      "description": "最速の Minecraft サーバー Pumpkin の最新リリースをダウンロード。"
+    },
+    "developers": {
+      "title": "開発者向け - Pumpkin",
+      "description": "開発者が Pumpkin を選ぶ理由。型安全なコマンド、可変イベント、Java + Bedrock 対応など。"
+    },
+    "sponsor": {
+      "title": "スポンサー - Pumpkin",
+      "description": "スポンサーになって Pumpkin の開発を支援し、コミュニティ特典やブランド掲載を受け取りましょう。"
+    },
+    "contributors": {
+      "title": "コントリビューター - Pumpkin",
+      "description": "最速の Minecraft サーバー Pumpkin に貢献している素晴らしい人々を紹介します。"
+    },
+    "stats": {
+      "title": "テレメトリ & 統計 - Pumpkin",
+      "description": "Pumpkin と Vine のライブエコシステムテレメトリ、サーバー稼働状況、ハードウェア分布、世界マップ、コミュニティ統計。"
+    },
+    "tracker": {
+      "title": "バニラ互換性 - Pumpkin",
+      "description": "Pumpkin のバニラ互換状況：実装済み・一部実装・未実装のエンティティ、ブロック、アイテム、コマンド一覧。"
+    },
+    "notFound": {
+      "title": "ページが見つかりません - Pumpkin",
+      "description": "このページは pumpkinmc.org に存在しません。"
+    }
+  },
+  "footer": {
+    "description": "Rust で書かれた Minecraft サーバー。高速起動、軽量動作、自由に改変可能。",
+    "useIt": {
+      "heading": "使う",
+      "gettingStarted": "はじめに",
+      "configuration": "設定",
+      "troubleshooting": "トラブルシューティング"
+    },
+    "buildOnIt": {
+      "heading": "開発する",
+      "pluginDocs": "プラグインドキュメント",
+      "developers": "開発者向け",
+      "examples": "サンプル",
+      "contributing": "コントリビュート"
+    },
+    "follow": {
+      "heading": "フォロー",
+      "blog": "ブログ",
+      "stats": "統計",
+      "parity": "バニラ互換性",
+      "benchmarks": "ベンチマーク",
+      "sponsorship": "スポンサー"
+    },
+    "project": {
+      "heading": "プロジェクト",
+      "releases": "リリース",
+      "reportBug": "バグを報告",
+      "contributors": "コントリビューター",
+      "license": "ライセンス",
+      "repositories": "全リポジトリ"
+    },
+    "credit": "<purdze>purdze</purdze>、<megalith>MegalithOfficial</megalith> とコントリビューターが ❤️ を込めて制作 · GPL-3.0",
+    "disclaimer": "Minecraft の公式製品ではありません。Mojang または Microsoft による承認および提携はありません。"
+  }
+}

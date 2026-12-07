@@ -4,11 +4,132 @@
     "docs": "Tài liệu",
     "community": "Cộng đồng",
     "market": "Chợ",
-
     "tracker": "Trình theo dõi",
     "download": "Tải xuống",
     "language": "Ngôn ngữ",
-    "menu": "Menu"
+    "menu": "Menu",
+    "main": "Chính",
+    "docsTranslations": "Tài liệu cũng có sẵn bằng <de>Deutsch</de>, <ja>日本語</ja>, <nl>Nederlands</nl> và <pt>Português</pt>.",
+    "panels": {
+      "developers": {
+        "writePlugins": "Viết plugin",
+        "pickLanguage": "Chọn ngôn ngữ",
+        "hackServer": "Phát triển máy chủ",
+        "howPluginsWork": {
+          "label": "Cách plugin hoạt động",
+          "hint": "API, runtime và đóng gói."
+        },
+        "fromBukkit": {
+          "label": "Chuyển từ Bukkit",
+          "hint": "Ánh xạ sự kiện, lệnh và túi đồ."
+        },
+        "examples": {
+          "label": "Plugin mẫu",
+          "hint": "Gọn nhẹ, hoàn chỉnh, dễ sao chép."
+        },
+        "contributing": {
+          "label": "Đóng góp",
+          "hint": "Thiết lập, phong cách mã, cách duyệt PR."
+        },
+        "architecture": {
+          "label": "Kiến trúc",
+          "hint": "Cách máy chủ được tổ chức."
+        },
+        "networking": {
+          "label": "Mạng",
+          "hint": "Gói tin, xác thực, MSMP."
+        },
+        "source": {
+          "label": "Mã nguồn trên GitHub",
+          "hint": "Issue, PR, bản phát hành."
+        }
+      },
+      "docs": {
+        "runServer": "Chạy máy chủ",
+        "configure": "Cấu hình",
+        "about": "Giới thiệu",
+        "gettingStarted": {
+          "label": "Bắt đầu",
+          "hint": "Tải xuống, chạy lần đầu, người chơi đầu tiên."
+        },
+        "migration": {
+          "label": "Chuyển từ Paper hoặc Spigot",
+          "hint": "Những gì giữ lại được và những gì không."
+        },
+        "patchBukkit": {
+          "label": "PatchBukkit",
+          "hint": "Tiếp tục chạy các plugin Bukkit và Paper của bạn."
+        },
+        "troubleshooting": {
+          "label": "Khắc phục sự cố",
+          "hint": "Các lỗi thường gặp và ý nghĩa của chúng."
+        },
+        "basicSettings": {
+          "label": "Cài đặt cơ bản",
+          "hint": "Cổng, MOTD, tầm nhìn, danh sách trắng."
+        },
+        "world": {
+          "label": "Thế giới",
+          "hint": "Tạo thế giới, lưu trữ, điểm hồi sinh."
+        },
+        "bedrock": {
+          "label": "Người chơi Bedrock",
+          "hint": "Cho phép người chơi Bedrock tham gia."
+        },
+        "proxy": {
+          "label": "Đằng sau proxy",
+          "hint": "Chuyển tiếp Velocity và BungeeCord."
+        },
+        "configReference": {
+          "label": "Mọi khóa cấu hình",
+          "hint": "Tài liệu tham khảo đầy đủ."
+        },
+        "benchmarks": {
+          "label": "Điểm chuẩn",
+          "hint": "Cách các con số được đo lường."
+        },
+        "helping": {
+          "label": "Hỗ trợ dự án",
+          "hint": "Cách đóng góp mà không cần viết mã."
+        }
+      },
+      "community": {
+        "talk": "Trò chuyện",
+        "follow": "Theo dõi",
+        "discord": {
+          "label": "Discord",
+          "hint": "Trợ giúp, thảo luận lập trình, thông báo."
+        },
+        "x": {
+          "label": "X",
+          "hint": "Cập nhật ngắn."
+        },
+        "youtube": {
+          "label": "YouTube",
+          "hint": "Bản trình diễn và chia sẻ."
+        },
+        "blog": {
+          "label": "Blog",
+          "hint": "Ghi chú phát hành và bài viết chuyên sâu."
+        },
+        "stats": {
+          "label": "Thống kê",
+          "hint": "Các máy chủ đang chạy Pumpkin ngay lúc này."
+        },
+        "parity": {
+          "label": "Tương thích Vanilla",
+          "hint": "Những gì đã hoàn thiện, một phần hoặc đang lên kế hoạch."
+        },
+        "contributors": {
+          "label": "Người đóng góp",
+          "hint": "Những người xây dựng nên Pumpkin."
+        },
+        "sponsor": {
+          "label": "Tài trợ",
+          "hint": "Các gói tài trợ và đặc quyền cộng đồng."
+        }
+      }
+    }
   },
   "hero": {
     "title": "Máy chủ Minecraft khởi động chỉ trong <hl>5 ms.</hl>",
@@ -19,7 +140,8 @@
     "ready": "sẵn sàng",
     "lede": "Pumpkin là 1 phần mềm máy chủ Minecraft viết bằng Rust. Không cần cài đặt Java, chạy chỉ với một tệp, người chơi Java và Bedrock trên cùng một thế giới.",
     "download": "Tải xuống",
-    "docs": "Đọc tài liệu"
+    "docs": "Đọc tài liệu",
+    "secondsUnit": "s"
   },
   "facts": {
     "title": "Pumpkin có gì <hl>hiện tại</hl>",
@@ -57,5 +179,810 @@
     ],
     "earlyTag": "Đang phát triển ban đầu",
     "earlyBody": "<b>Pumpkin chưa hoàn thiện.</b> Không phải tất cả các cơ chế vanilla đều có sẵn, thế giới có thể hỏng giữa các phiên bản, và cấu hình có thể di chuyển. Chạy nó trên một máy chủ thử nghiệm trước, giữ bản sao lưu, và <report>báo cáo những gì bị hỏng</report>. <docs>Tài liệu</docs> cho biết những gì hiện đang hoạt động."
+  },
+  "checklist": {
+    "title": "Bảng kiểm <hl>tính năng</hl>",
+    "description": "So sánh Pumpkin bên cạnh Vanilla, Paper và Folia ở phiên bản hiện tại. Các dấu có chấm tròn sẽ có ghi chú.",
+    "feature": "Tính năng",
+    "support": {
+      "yes": "Có",
+      "partial": "Một phần",
+      "no": "Không"
+    },
+    "noteLabel": "{status}, có ghi chú",
+    "items": {
+      "startup": {
+        "feature": "Khởi động dưới một giây",
+        "detail": "Sẵn sàng trước khi JVM kịp khởi chạy xong.",
+        "notes": {
+          "1": "Vanilla phải chờ JVM khởi động và tải thế giới.",
+          "3": "Thường chậm hơn Paper vì có nhiều thành phần cần khởi tạo hơn."
+        }
+      },
+      "idleCpu": {
+        "feature": "CPU thấp khi rảnh",
+        "detail": "Gần như bằng 0 khi không có ai trực tuyến.",
+        "notes": {}
+      },
+      "memory": {
+        "feature": "Tiêu tốn ít bộ nhớ",
+        "detail": "Khoảng 100 MB khi đã tải một thế giới.",
+        "notes": {}
+      },
+      "parallel": {
+        "feature": "Tận dụng mọi nhân CPU",
+        "detail": "Thiết kế song song từ gốc, không phải một luồng chính.",
+        "notes": {
+          "0": "Logic trò chơi và các tác vụ nền chạy trên nhiều luồng, không chỉ riêng việc tải chunk.",
+          "3": "Chỉ có tiến trình tick chạy song song."
+        }
+      },
+      "bukkitPlugins": {
+        "feature": "Plugin Bukkit và Paper",
+        "detail": "Giai đoạn đầu, thông qua PatchBukkit. Còn nhiều thiếu sót.",
+        "notes": {
+          "0": "Pumpkin có API riêng. Plugin Bukkit và Paper có thể chạy qua PatchBukkit, hiện đang ở giai đoạn đầu.",
+          "2": "Hỗ trợ gốc.",
+          "3": "Tùy trường hợp. Nhiều plugin cần cập nhật để tương thích với cơ chế đa luồng của Folia."
+        }
+      },
+      "editions": {
+        "feature": "Người chơi Java và Bedrock",
+        "detail": "Cả hai phiên bản trong cùng một thế giới, không cần proxy.",
+        "notes": {
+          "0": "Tích hợp sẵn.",
+          "2": "Thông qua plugin bên ngoài như Geyser.",
+          "3": "Thông qua plugin bên ngoài, và cơ chế đa luồng của Folia khiến việc thiết lập khó hơn."
+        }
+      },
+      "pluginLanguages": {
+        "feature": "API plugin bằng 9 ngôn ngữ",
+        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "notes": {}
+      },
+      "configuration": {
+        "feature": "Cấu hình chi tiết",
+        "detail": "Mỗi hệ thống con có tệp cấu hình riêng.",
+        "notes": {}
+      },
+      "openSource": {
+        "feature": "Mã nguồn mở",
+        "detail": "GPL-3.0, toàn bộ máy chủ.",
+        "notes": {
+          "2": "Chỉ các bản vá mới là mã nguồn mở.",
+          "3": "Chỉ các bản vá mới là mã nguồn mở."
+        }
+      },
+      "worldFormats": {
+        "feature": "Hỗ trợ nhiều định dạng thế giới",
+        "detail": "Anvil và các định dạng thay thế hiệu quả hơn.",
+        "notes": {
+          "3": "Chỉ hỗ trợ Anvil."
+        }
+      },
+      "executable": {
+        "feature": "Một tệp thực thi duy nhất, không cần Java",
+        "detail": "Tải xuống, chạy, xong.",
+        "notes": {}
+      }
+    }
+  },
+  "pluginLanguages": {
+    "title": "Viết plugin bằng",
+    "market": "Hoặc cài đặt sẵn từ Chợ"
+  },
+  "tryIt": {
+    "title": "Thử trên một máy dự phòng.",
+    "body": "Chỉ là một tệp duy nhất. Chạy song song với máy chủ hiện tại của bạn, trỏ client vào đó và xem những gì hoạt động với thế giới của bạn trước khi chuyển hẳn.",
+    "github": "Tặng sao trên GitHub",
+    "contributors": "Gặp gỡ người đóng góp"
+  },
+  "tracker": {
+    "title": "Tương thích <hl>Vanilla</hl>",
+    "description": "Những gì Pumpkin đã làm giống vanilla, những gì đã hoàn thiện một phần và những gì vẫn còn trong danh sách.",
+    "overallProgress": "Tiến độ tổng thể",
+    "summary": "{count} mục được đọc từ Pumpkin {commit} cho Minecraft {version}, {updated}",
+    "status": {
+      "done": "Đã triển khai",
+      "partial": "Một phần",
+      "planned": "Dự kiến"
+    },
+    "progressLabel": "Tỷ lệ các mục đã triển khai, một phần và dự kiến",
+    "issueState": {
+      "open": "đang mở",
+      "closed": "đã đóng",
+      "merged": "đã gộp"
+    },
+    "source": "Mã nguồn",
+    "issuesAndPrs": "Issue và PR",
+    "issues": "Issue",
+    "registered": "Đã đăng ký",
+    "browseTitle": "Chi tiết từng <hl>phần</hl>",
+    "browseDescription": "Chọn một danh mục, sau đó lọc theo trạng thái hoặc tìm kiếm.",
+    "category": "Danh mục",
+    "statusLabel": "Trạng thái",
+    "any": "Bất kỳ",
+    "searchPlaceholder": "Tìm mục, mục tiêu, từ khóa...",
+    "searchLabel": "Tìm kiếm mục",
+    "showing": "Đang hiển thị {visible} trên {total} {unit}",
+    "trackingIssue": "Issue theo dõi #{number}",
+    "collapseAll": "Thu gọn tất cả",
+    "expandAll": "Mở rộng tất cả",
+    "empty": "Không có mục nào khớp với bộ lọc này.",
+    "other": "Khác",
+    "sourceTag": "Từ mã nguồn",
+    "sourceBody": "<b>Nguồn gốc của các trạng thái.</b> Thực thể, redstone, chiến đấu và thế giới được kiểm tra thủ công theo các issue theo dõi của nhóm phát triển. Khối, vật phẩm và lệnh được lấy từ cây mã nguồn: nếu Pumpkin có tệp tương ứng, mục đó được tính là đã triển khai, và nếu có TODO bên trong tệp thì sẽ hạ xuống mức một phần. Chưa có ai đối chiếu hành vi với vanilla từng dòng một, vì vậy màu xanh nghĩa là mã đã tồn tại, không có nghĩa mọi trường hợp biên đều khớp. Toàn bộ danh sách nằm trong một tệp. Hãy sửa <data>data.json</data> và mở pull request.",
+    "categories": {
+      "all": {
+        "label": "Tất cả",
+        "unit": "mục",
+        "description": "Mọi mục đang được theo dõi trên tất cả các danh mục."
+      },
+      "entities": {
+        "label": "Thực thể",
+        "unit": "thực thể",
+        "description": "Toàn bộ 160 loại thực thể trong bảng đăng ký 26.3-26.51, kèm đánh giá mã nguồn khi có. Chỉ có mặt trong bảng đăng ký không đảm bảo tương thích hành vi."
+      },
+      "blocks": {
+        "label": "Khối",
+        "unit": "hành vi khối",
+        "description": "Các tệp hành vi khối tìm thấy trong mã nguồn máy chủ, cộng thêm các phần còn thiếu được theo dõi rõ ràng. Việc phát hiện tệp không phải là kiểm toán đầy đủ các khối vanilla."
+      },
+      "items": {
+        "label": "Vật phẩm",
+        "unit": "hành vi vật phẩm",
+        "description": "Các tệp hành vi vật phẩm tìm thấy trong mã nguồn máy chủ, cộng thêm một số cơ chế dùng chung. Việc phát hiện tệp không phải là kiểm toán đầy đủ các vật phẩm vanilla."
+      },
+      "commands": {
+        "label": "Lệnh",
+        "unit": "lệnh",
+        "description": "Danh mục lệnh Java chọn lọc và các lệnh mở rộng của Pumpkin. Tên tệp khớp không đảm bảo tương thích hoàn toàn về lệnh hoặc bí danh."
+      },
+      "redstone": {
+        "label": "Redstone",
+        "unit": "thành phần",
+        "description": "Danh mục các thành phần và cơ chế redstone; việc đánh giá cần kiểm tra mã nguồn."
+      },
+      "combat": {
+        "label": "Chiến đấu",
+        "unit": "cơ chế",
+        "description": "Danh mục các cơ chế cận chiến, tầm xa và sát thương; việc đánh giá cần kiểm tra mã nguồn."
+      },
+      "world": {
+        "label": "Thế giới",
+        "unit": "hệ thống",
+        "description": "Danh mục các hệ thống lưu trữ, vật lý và thế giới; việc đánh giá cần kiểm tra mã nguồn."
+      }
+    },
+    "groups": {
+      "hostile": "Thù địch",
+      "boss": "Trùm",
+      "passive": "Thân thiện",
+      "villager": "Dân làng",
+      "projectile": "Đạn đạo",
+      "vehicle": "Phương tiện",
+      "decoration": "Trang trí",
+      "misc": "Khác",
+      "blocks": "Khối",
+      "fireSculk": "Lửa & Sculk",
+      "pistons": "Pít-tông",
+      "plantsCrops": "Cây cối & Mùa màng",
+      "redstone": "Redstone",
+      "toolsWeapons": "Công cụ & Vũ khí",
+      "throwables": "Vật phẩm ném",
+      "placeables": "Vật phẩm đặt được",
+      "utility": "Tiện ích",
+      "vanilla": "Vanilla",
+      "pumpkin": "Pumpkin",
+      "core": "Cốt lõi",
+      "powerSensors": "Nguồn & Cảm biến",
+      "logicTiming": "Logic & Định thời",
+      "mechanisms": "Cơ cấu",
+      "interactive": "Tương tác",
+      "equipment": "Trang bị",
+      "mechanics": "Cơ chế",
+      "persistence": "Lưu trữ",
+      "logicPhysics": "Logic & Vật lý"
+    }
+  },
+  "download": {
+    "title": "Tải xuống Pumpkin",
+    "lede": "Tệp thực thi độc lập. Không cần Java. Chỉ cần tải xuống, chạy và chơi.",
+    "pluginManager": "Bạn đang tìm trình quản lý plugin?",
+    "installPpm": "Cài đặt ppm (Pumpkin Package Manager) ↓",
+    "channel": "Kênh phát hành",
+    "channels": {
+      "stable": "Ổn định",
+      "nightly": "Nightly"
+    },
+    "nightlyWarning": "Bản dựng nightly được tạo trực tiếp từ các commit mới nhất và bỏ qua quy trình phát hành. Có thể có lỗi, hãy sao lưu thế giới của bạn trước.",
+    "generated": "Tạo ngày {date}.",
+    "detected": "Được phát hiện trên thiết bị này",
+    "mostCommon": "Bản tải phổ biến nhất",
+    "downloadFor": "Tải xuống cho {system}",
+    "downloadNightlyFor": "Tải bản nightly cho {system}",
+    "allFiles": "Tất cả tệp",
+    "releaseNotes": "Ghi chú phát hành",
+    "nightlyRelease": "Trang phát hành nightly",
+    "olderVersions": "Các phiên bản cũ hơn",
+    "allReleases": "Tất cả bản phát hành",
+    "releaseFiles": "Tệp phát hành",
+    "system": "Hệ điều hành",
+    "architecture": "Kiến trúc",
+    "file": "Tệp",
+    "download": "Tải xuống",
+    "thisDevice": "Thiết bị này",
+    "downloadFile": "Tải xuống {file}",
+    "downloadNightlyFile": "Tải bản nightly {file}",
+    "signing": "Các bản phát hành được ký số bằng SignPath. Dịch vụ ký mã miễn phí do <signpath>SignPath.io</signpath> cung cấp, chứng chỉ bởi <foundation>SignPath Foundation</foundation>.",
+    "copy": "Sao chép",
+    "copied": "Đã sao chép",
+    "copyInstall": "Sao chép lệnh cài đặt",
+    "copiedInstall": "Đã sao chép lệnh cài đặt",
+    "copyPpmInstall": "Sao chép lệnh cài đặt ppm",
+    "copiedPpmInstall": "Đã sao chép lệnh cài đặt ppm",
+    "installHint": "Dành cho macOS, Linux và các hệ thống tương tự Unix. Cài đặt vào <code>./pumpkin-server</code>.",
+    "ppmInstallHint": "Chạy <code>ppm self-install</code> để tự động cài đặt tệp nhị phân vào <code>~/.local/bin</code> (hoặc <code>/usr/local/bin</code>).",
+    "ppm": {
+      "eyebrow": "Trình quản lý gói chính thức",
+      "title": "Pumpkin Package Manager (ppm)",
+      "github": "Kho lưu trữ GitHub",
+      "marketplace": "Chợ",
+      "description": "<ppm>ppm</ppm> là công cụ CLI và trình quản lý gói chính thức cho plugin máy chủ Minecraft Pumpkin. Tìm kiếm và cài đặt plugin WebAssembly từ chợ, cập nhật chúng hoặc khởi tạo dự án plugin mới bằng trình hướng dẫn tương tác.",
+      "search": "Tìm kiếm plugin trên chợ theo từ khóa hoặc danh mục",
+      "install": "Tải xuống & cài đặt plugin .wasm vào máy chủ",
+      "new": "Khởi tạo khung plugin mới bằng Rust, Python, Go, v.v.",
+      "standalone": "Tệp nhị phân độc lập:",
+      "allReleases": "Tất cả bản phát hành ppm →"
+    },
+    "afterDownloading": "Sau khi tải xuống",
+    "steps": [
+      {
+        "title": "Tải tệp xuống",
+        "body": "Lấy tệp phù hợp với hệ thống của bạn ở trên, hoặc dùng tập lệnh cài đặt trên macOS và Linux. Đây là một tệp thực thi duy nhất, không có trình cài đặt và không cần thiết lập Java."
+      },
+      {
+        "title": "Chạy tệp",
+        "body": "Nhấp đúp vào tệp thực thi hoặc khởi chạy từ terminal. Máy chủ của bạn sẽ hoạt động chỉ sau vài mili giây."
+      },
+      {
+        "title": "Kết nối",
+        "body": "Người chơi Java Edition tham gia qua cổng <code>25565</code>, người chơi Bedrock Edition qua cổng <code>19132</code>. Cả hai có thể chơi trong cùng một thế giới."
+      },
+      {
+        "title": "Cấu hình",
+        "body": "Xem <docs>tài liệu cấu hình</docs> để biết mọi tùy chọn, hoặc hỏi trên <discord>Discord</discord> nếu có sự cố khi khởi chạy."
+      },
+      {
+        "title": "Thêm plugin",
+        "body": "Quản lý plugin WebAssembly bằng trình quản lý gói chính thức. Cài đặt với <ppm>ppm</ppm> hoặc duyệt các sản phẩm của cộng đồng trên <market>Chợ</market>."
+      }
+    ],
+    "quickStart": "Hướng dẫn bắt đầu nhanh",
+    "discordHelp": "Nhận trợ giúp trên Discord",
+    "terminal": {
+      "label": "Minh họa khởi động Pumpkin",
+      "running": "đang chạy",
+      "idle": "nhàn rỗi"
+    }
+  },
+  "developers": {
+    "hero": {
+      "overline": "Không NMS. Không reflection. Không thủ thuật theo phiên bản.",
+      "title": "Xây dựng plugin thật nhẹ nhàng",
+      "description": "Chỉ có các API gọn gàng và an toàn kiểu. Viết bằng ngôn ngữ bạn đang dùng, và Pumpkin sẽ tải kết quả dưới dạng plugin WebAssembly.",
+      "docs": "Tài liệu plugin",
+      "source": "Mã nguồn trên GitHub"
+    },
+    "picker": {
+      "title": "Chọn ngôn ngữ của bạn",
+      "language": "Ngôn ngữ plugin",
+      "firstStep": "Bước đầu tiên trong {count} bước của hướng dẫn {language}.",
+      "noGuide": "{language} hiện chưa có hướng dẫn chi tiết.",
+      "open": "Mở hướng dẫn"
+    },
+    "comparison": {
+      "title": "Cùng một tính năng, <hl>hai API</hl>",
+      "description": "Gửi lời chào mừng, sau đó yêu cầu xác nhận bằng hộp thoại Java hoặc biểu mẫu Bedrock. Trên Spigot, điều đó đồng nghĩa với reflection vào NMS và một plugin thứ hai. Trên Pumpkin, chỉ cần một nhánh rẽ.",
+      "api": "Chọn API",
+      "reflectionCalls": "{count} lệnh gọi reflection",
+      "spigot": {
+        "badge": "Spigot + Reflection NMS + Geyser API (Java)",
+        "facts": [
+          "Cần Geyser API",
+          "Dễ hỏng khi nâng phiên bản"
+        ]
+      },
+      "pumpkin": {
+        "badge": "Pumpkin Native API (Rust)",
+        "facts": [
+          "Không cần phụ thuộc bổ sung",
+          "Kiểm tra ngay lúc biên dịch"
+        ]
+      }
+    },
+    "featuresTitle": "Những gì API mang lại",
+    "features": [
+      {
+        "title": "Mọi người chơi, một plugin",
+        "body": "Hỗ trợ gốc Java + Bedrock. Tích hợp sẵn đa phiên bản.",
+        "rest": "Viết một lần, tiếp cận mọi người chơi."
+      },
+      {
+        "title": "Lệnh và sự kiện có kiểu rõ ràng",
+        "body": "Đăng ký lệnh và bắt sự kiện plugin an toàn kiểu",
+        "rest": "không cần reflection, NMS hay thủ thuật theo phiên bản."
+      },
+      {
+        "title": "Bất đồng bộ mặc định",
+        "body": "Xây dựng trên Tokio. Không nghẽn cổ chai ở luồng chính.",
+        "rest": "Các tác vụ nặng không làm treo máy chủ."
+      },
+      {
+        "title": "An toàn bộ nhớ",
+        "body": "Bảo đảm từ Rust.",
+        "rest": "Không con trỏ null, không rò rỉ bộ nhớ, không xung đột dữ liệu."
+      }
+    ],
+    "quickStart": {
+      "title": "Bắt đầu <hl>nhanh</hl>",
+      "description": "Chọn một ngôn ngữ. Mỗi hướng dẫn đưa bạn từ thư mục trống đến tệp plugin mà Pumpkin có thể tải.",
+      "walkthrough": "Hướng dẫn đầy đủ nằm trong <docs>{documentation}</docs>."
+    },
+    "ready": {
+      "title": "Sẵn sàng xây dựng?",
+      "description": "Tài liệu bao quát sự kiện, lệnh và phần còn lại của API. Khi tài liệu chưa giải đáp được, hãy hỏi trên Discord.",
+      "getStarted": "Bắt đầu",
+      "discord": "Hỏi trên Discord"
+    },
+    "guides": {
+      "terminal": "Terminal",
+      "projectLayout": "Cấu trúc dự án",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép",
+      "copyCommand": "Sao chép lệnh",
+      "copiedCommand": "Đã sao chép lệnh",
+      "copyLabel": "Sao chép {label}",
+      "copiedLabel": "Đã sao chép {label}",
+      "firstSteps": {
+        "c": "Bắt đầu bằng cách tải <sdk>wasi-sdk</sdk>, sau đó biên dịch với clang đi kèm.",
+        "d": "Cài đặt <ldc>LDC</ldc> 1.43 trở lên cùng gói addon-wasi, và <dub>DUB</dub>.",
+        "typescript": "Chưa có hướng dẫn chi tiết. API nằm tại <api>pumpkin-api-ts</api>."
+      },
+      "rust": {
+        "docsLabel": "tài liệu Rust",
+        "steps": {
+          "create": "Tạo dự án mới",
+          "toolchain": "Cài đặt toolchain",
+          "crate": "Khởi tạo crate mới",
+          "configure": "Cấu hình crate"
+        },
+        "text": {
+          "build": "Plugin Pumpkin sử dụng hệ thống build Cargo.",
+          "template": "Mã nguồn đầy đủ cho plugin này có sẵn dưới dạng <template>mẫu trên GitHub</template>.",
+          "target": "Trước khi biên dịch plugin, chúng ta cần cài đặt mục tiêu <code>wasm32-wasip2</code>. Bạn có thể cài đặt bằng lệnh:",
+          "folder": "Trước tiên chúng ta cần tạo một thư mục dự án mới. Bạn có thể thực hiện bằng cách chạy lệnh này trong thư mục vừa tạo:",
+          "cargo": "Sau khi thêm phần này, hãy tạo thư mục mới tên <code>.cargo</code> và thêm tệp <code>config.toml</code> với nội dung sau:",
+          "tree": "Tổng thể, cấu trúc thư mục mới của bạn sẽ trông như thế này:",
+          "cdylib": "Vì plugin Pumpkin được tải lúc chạy dưới dạng thư viện động, chúng ta cần báo cho Cargo biên dịch crate này thành thư viện động.",
+          "deps": "Tiếp theo cần thêm một số phụ thuộc cơ bản. Vì Pumpkin vẫn đang ở giai đoạn phát triển ban đầu, các crate nội bộ chưa được xuất bản lên crates.io, nên chúng ta cần yêu cầu Cargo tải trực tiếp từ GitHub."
+        }
+      },
+      "python": {
+        "docsLabel": "tài liệu Python",
+        "steps": {
+          "install": "Cài đặt",
+          "create": "Tạo plugin đầu tiên",
+          "build": "Biên dịch plugin"
+        },
+        "text": {
+          "install": "Trước tiên, bạn cần cài đặt thư viện <code>pumpkin-api-py</code>:",
+          "file": "Tạo một tệp tên <code>main.py</code> và thêm nội dung sau:",
+          "build": "Biên dịch plugin thành thành phần WebAssembly bằng công cụ build được cung cấp:",
+          "output": "Lệnh này sẽ tạo tệp <code>my_plugin.wasm</code> để bạn đặt vào thư mục plugins của máy chủ Pumpkin."
+        }
+      },
+      "csharp": {
+        "docsLabel": "tài liệu C#",
+        "steps": {
+          "install": "Cài đặt",
+          "create": "Tạo plugin đầu tiên",
+          "build": "Biên dịch plugin"
+        },
+        "text": {
+          "sdk": "Bạn sẽ cần <code>.NET SDK</code> và workload WASI để biên dịch plugin C# cho Pumpkin.",
+          "library": "Tạo một thư viện lớp mới và thêm đoạn mã sau:",
+          "build": "Biên dịch plugin sang WebAssembly bằng mã định danh runtime WASI:",
+          "output": "Lệnh này sẽ tạo một tệp <code>.wasm</code> trong thư mục đầu ra để Pumpkin có thể tải."
+        }
+      },
+      "c": {
+        "docsLabel": "kho lưu trữ GitHub",
+        "steps": {
+          "install": "Cài đặt",
+          "create": "Tạo plugin đầu tiên",
+          "build": "Biên dịch plugin"
+        },
+        "text": {
+          "sdk": "Bạn sẽ cần <code>wasi-sdk</code> để biên dịch plugin C/C++ cho Pumpkin. Tải bản phát hành mới nhất từ <sdk>kho lưu trữ wasi-sdk</sdk>.",
+          "repo": "Mã nguồn đầy đủ cho plugin này nằm tại <repo>kho lưu trữ pumpkin-api-c</repo>.",
+          "file": "Tạo một tệp tên <code>main.c</code> và thêm nội dung sau:",
+          "clang": "Để biên dịch plugin này thành thành phần WebAssembly, hãy dùng <code>clang</code> từ <code>wasi-sdk</code>:",
+          "output": "Lệnh này sẽ tạo tệp <code>my_plugin.wasm</code> để Pumpkin có thể tải."
+        }
+      },
+      "go": {
+        "docsLabel": "tài liệu Go",
+        "steps": {
+          "install": "Cài đặt",
+          "create": "Tạo plugin đầu tiên",
+          "build": "Biên dịch plugin"
+        },
+        "text": {
+          "tools": "Bạn sẽ cần <go>Go 1.23 trở lên</go> và <code>tinygo</code> để biên dịch plugin Go cho Pumpkin.",
+          "file": "Tạo một tệp tên <code>main.go</code> và thêm nội dung sau:",
+          "build": "Biên dịch plugin sang WebAssembly bằng <code>tinygo</code>:",
+          "output": "Lệnh này sẽ tạo tệp <code>my_plugin.wasm</code> để Pumpkin có thể tải."
+        }
+      },
+      "kotlin": {
+        "docsLabel": "tài liệu Kotlin",
+        "steps": {
+          "install": "Cài đặt",
+          "create": "Tạo plugin đầu tiên",
+          "build": "Biên dịch plugin"
+        },
+        "text": {
+          "needs": "Bạn sẽ cần cài đặt một số công cụ sau.",
+          "rust": "Rust (chỉ cần toolchain mặc định/máy chủ)",
+          "wasmTools": "wasm-tools",
+          "make": "<code>make</code> (ví dụ <make>GNU Make</make>)",
+          "template": "Khác với hầu hết các API khác, đây là một dự án mẫu. Hãy clone về và đổi tên.",
+          "rename": "Sau đó đổi <code>rootProject.name</code> trong <code>settings.gradle.kts</code> và <code>PROJECT_NAME</code> trong <code>Makefile</code>. Cả hai phải trùng khớp. Tên bạn đặt cho dự án sẽ là tên tệp Wasm được tạo ra.",
+          "prepared": "Dự án mẫu đã chuẩn bị sẵn một số mã nguồn. <code>src/wasmWasiMain/kotlin/plugin/Plugin.kt</code> chứa:",
+          "makeCommand": "Biên dịch plugin sang WebAssembly bằng cách chạy <code>Makefile</code>:",
+          "slow": "Lần đầu sẽ mất khá nhiều thời gian vì cần biên dịch một số phụ thuộc Rust từ mã nguồn.",
+          "output": "Sau khi hoàn tất, <code>my_kotlin_plugin.wasm</code> (hoặc tên dự án Gradle của bạn) sẽ xuất hiện trong <code>build</code>, sẵn sàng tải vào Pumpkin."
+        }
+      },
+      "d": {
+        "docsLabel": "tài liệu D",
+        "steps": {
+          "install": "Cài đặt",
+          "create": "Tạo plugin đầu tiên",
+          "build": "Biên dịch plugin"
+        },
+        "text": {
+          "needs": "Bạn sẽ cần <ldc>LDC</ldc> 1.43 trở lên đã cài gói <code>addon-wasi</code>, cùng với <dub>DUB</dub>.",
+          "package": "Các binding đến từ gói <api>pumpkin-api-d</api>. Khai báo nó trong tệp <code>dub.json</code> cạnh plugin của bạn:",
+          "source": "Sau đó đặt mã nguồn plugin trong <code>source/app.d</code>:",
+          "dub": "Biên dịch plugin thành thành phần WebAssembly nhắm tới <code>wasm32-wasip2</code> bằng DUB:",
+          "output": "<code>my-d-plugin.wasm</code> sẽ xuất hiện ở thư mục gốc dự án, sẵn sàng tải vào Pumpkin."
+        }
+      },
+      "zig": {
+        "docsLabel": "tài liệu Zig",
+        "steps": {
+          "install": "Thiết lập dự án",
+          "create": "Tạo plugin đầu tiên",
+          "build": "Biên dịch plugin"
+        },
+        "text": {
+          "needs": "Bạn sẽ cần <zig>Zig</zig> 0.16.0 trở lên và <tools>wasm-tools</tools> trong <code>PATH</code>.",
+          "fetch": "Tải và thêm gói <api>pumpkin-api-zig</api> làm phụ thuộc:",
+          "buildFile": "Tạo tệp <code>build.zig</code> ở thư mục gốc dự án:",
+          "source": "Tạo mã nguồn plugin trong <code>src/main.zig</code>:",
+          "build": "Biên dịch plugin thành thành phần WebAssembly:",
+          "output": "Lệnh này sẽ tạo <code>zig-out/my-zig-plugin.wasm</code> sẵn sàng để tải vào Pumpkin."
+        }
+      },
+      "typescript": {
+        "docsLabel": "kho lưu trữ pumpkin-api-ts",
+        "intro": "Hiện chưa có hướng dẫn bắt đầu nhanh bằng văn bản cho TypeScript. API và hướng dẫn thiết lập nằm tại <repo>kho lưu trữ pumpkin-api-ts</repo>."
+      }
+    }
+  },
+  "sponsor": {
+    "title": "Tài trợ",
+    "description": "Đồng hành cùng Pumpkin. Chọn một gói tài trợ để được ghi danh trong dự án, nhận đặc quyền cộng đồng hoặc đặt thương hiệu doanh nghiệp.",
+    "manage": "Quản lý tài trợ →",
+    "community": {
+      "title": "Các gói ủng hộ cộng đồng",
+      "description": "Tư cách thành viên hàng tháng kèm đặc quyền số và ghi danh trên danh bạ."
+    },
+    "perMonth": "mỗi tháng",
+    "monthlyPrice": "{amount} / tháng",
+    "selectTier": "Chọn gói",
+    "selectTierLabel": "Chọn gói {tier} với mức {amount} mỗi tháng",
+    "tiers": {
+      "bronze": "Đồng",
+      "silver": "Bạc",
+      "gold": "Vàng",
+      "platinum": "Bạch kim",
+      "titanium": "Titan",
+      "diamond": "Kim cương",
+      "corporateBronze": "Doanh nghiệp Đồng",
+      "corporateSilver": "Doanh nghiệp Bạc",
+      "corporateGold": "Doanh nghiệp Vàng",
+      "corporatePlatinum": "Doanh nghiệp Bạch kim"
+    },
+    "monthlyPerks": {
+      "bronze": "Ghi danh & vai trò Discord",
+      "silver": "Ghi danh, liên kết & vai trò Discord",
+      "gold": "Ghi danh Vàng, liên kết & vai trò Discord",
+      "platinum": "Ghi danh ưu tiên, ảnh đại diện & liên kết",
+      "titanium": "Ghi danh nổi bật, ảnh đại diện & liên kết",
+      "diamond": "Ghi danh hạng cao nhất, ảnh đại diện & liên kết"
+    },
+    "corporate": {
+      "title": "Tài trợ doanh nghiệp",
+      "description": "Quảng bá công ty, dịch vụ lưu trữ hoặc công cụ lập trình của bạn với vị trí đặt logo và liên kết ngoài trong mục ghi danh của chúng tôi.",
+      "select": "Chọn gói",
+      "selectLabel": "Chọn gói {tier} với mức {amount} mỗi tháng"
+    },
+    "corporatePerks": {
+      "corporateBronze": "Logo & liên kết trong mục ghi danh",
+      "corporateSilver": "Logo & liên kết ưu tiên trong mục ghi danh",
+      "corporateGold": "Logo & liên kết nổi bật trong mục ghi danh",
+      "corporatePlatinum": "Logo & liên kết hạng cao nhất trong mục ghi danh"
+    },
+    "partners": {
+      "title": "Đối tác & Nhà tài trợ",
+      "description": "Những công ty và thành viên cộng đồng này đang tích cực hỗ trợ quá trình phát triển Pumpkin.",
+      "list": "Danh sách nhà tài trợ",
+      "active": "Đang hoạt động",
+      "past": "Nhà tài trợ trước đây",
+      "private": "Nhà tài trợ ẩn danh",
+      "loadError": "Hiện không thể tải danh sách nhà tài trợ từ máy chủ. Vui lòng thử lại sau.",
+      "loading": "Đang tải nhà tài trợ...",
+      "noCurrent": "Chưa có nhà tài trợ nào hiện tại. Bạn có thể là người đầu tiên.",
+      "noPast": "Chưa có nhà tài trợ trước đây."
+    },
+    "terms": {
+      "title": "Điều khoản bán hàng, thanh toán & chính sách cung cấp",
+      "digital": "<b>Cung cấp kỹ thuật số:</b> Các đặc quyền số—bao gồm vai trò ủng hộ cộng đồng trên Discord, ghi danh trên trang web và đặt logo/liên kết doanh nghiệp—được cung cấp trực tuyến sau khi thanh toán thành công. Nếu đặc quyền của bạn cần thiết lập thủ công hoặc đồng bộ Discord, quyền truy cập sẽ được xác nhận trong vòng 24 giờ.",
+      "corporate": "<b>Quy định tài trợ doanh nghiệp:</b> Các gói tài trợ doanh nghiệp bao gồm vị trí đặt logo và liên kết ngoài trên pumpkinmc.org. Mọi tài nguyên thương hiệu và liên kết đều phải tuân thủ quy định cộng đồng. Pumpkin có quyền từ chối hoặc yêu cầu chỉnh sửa các nội dung vi phạm tiêu chuẩn này.",
+      "billing": "<b>Thanh toán & Hủy bỏ:</b> Khoản tài trợ hàng tháng được tính phí định kỳ và có thể thay đổi hoặc hủy bất cứ lúc nào thông qua <portal>Stripe Customer Portal</portal>. Việc hủy có hiệu lực khi kết thúc chu kỳ thanh toán hiện tại.",
+      "refund": "<b>Chính sách hoàn tiền:</b> Do đặc quyền số, vai trò cộng đồng và vị trí ghi danh được cung cấp ngay lập tức, các khoản thanh toán sẽ không được hoàn lại sau khi kích hoạt, trừ trường hợp pháp luật hiện hành yêu cầu.",
+      "signing": "<b>Ký mã:</b> Dịch vụ ký mã miễn phí do <signpath>SignPath.io</signpath> cung cấp, chứng chỉ bởi <foundation>SignPath Foundation</foundation>. Các bản phát hành Pumpkin được ký số bằng SignPath."
+    }
+  },
+  "contributors": {
+    "title": "Được xây dựng bởi những người đóng góp",
+    "description": "Pumpkin được xây dựng bởi một cộng đồng mã nguồn mở tuyệt vời. Mỗi commit bên dưới là thời gian rảnh quý báu của một ai đó.",
+    "contributors": "người đóng góp",
+    "commits": "commit",
+    "contributorLabel": "{name}, {count} commit",
+    "mostCommits": "Nhiều commit nhất",
+    "everyoneElse": "Những người khác",
+    "people": "{count} người",
+    "loading": "Đang tải người đóng góp...",
+    "loadError": "Không thể tải danh sách người đóng góp. Vui lòng thử lại sau.",
+    "rateLimitReset": "Đã đạt giới hạn tần suất API GitHub. Đặt lại lúc {time}. Vui lòng thử lại sau.",
+    "rateLimitSoon": "Đã đạt giới hạn tần suất API GitHub. Sẽ sớm đặt lại. Vui lòng thử lại sau.",
+    "fullList": "Danh sách đầy đủ luôn có trên <github>GitHub</github>.",
+    "contributeTitle": "Bạn muốn đóng góp?",
+    "contributeDescription": "Tham gia cộng đồng của chúng tôi và cùng xây dựng máy chủ Minecraft nhanh nhất từ trước đến nay.",
+    "guide": "Hướng dẫn đóng góp",
+    "github": "Xem trên GitHub",
+    "discord": "Tham gia Discord"
+  },
+  "stats": {
+    "live": "Đo lường trực tiếp",
+    "title": "Số liệu hệ sinh thái",
+    "description": "Số liệu mạng thời gian thực, phân bố nút toàn cầu, hạ tầng phần cứng và thống kê máy chủ cộng đồng trên các hệ thống triển khai Pumpkin và Vine.",
+    "timeRange": "Khoảng thời gian",
+    "lastPolled": "Cập nhật lần cuối",
+    "connecting": "đang kết nối...",
+    "refresh": "Làm mới",
+    "apiDocs": "Tài liệu API",
+    "unavailable": "Hiện không thể kết nối đến hệ thống đo lường. Trang sẽ tự thử lại mỗi phút.",
+    "loading": "Đang tải...",
+    "ranges": {
+      "24h": {
+        "label": "24G",
+        "long": "24 giờ qua"
+      },
+      "7d": {
+        "label": "7N",
+        "long": "7 ngày qua"
+      },
+      "30d": {
+        "label": "30N",
+        "long": "30 ngày qua"
+      },
+      "90d": {
+        "label": "90N",
+        "long": "90 ngày qua"
+      },
+      "all": {
+        "label": "Tất cả",
+        "long": "mọi thời điểm"
+      }
+    },
+    "kpi": {
+      "activeServers": "Máy chủ hoạt động · {range}",
+      "peakPlayers": "Người chơi cao điểm · {range}",
+      "liveNow": "{count} đang chạy · Pumpkin {pumpkin} · Vine {vine}",
+      "onlineNow": "{count} đang trực tuyến",
+      "countries": "Quốc gia",
+      "mostServers": "Nhiều máy chủ nhất tại {country}",
+      "plugins": "Plugin được theo dõi",
+      "mostUsed": "Dùng nhiều nhất: {plugin}"
+    },
+    "activity": {
+      "title": "Hoạt động theo thời gian",
+      "description": "Người chơi đồng thời và máy chủ trực tuyến, {range}.",
+      "metric": "Chỉ số",
+      "noData": "Không có dữ liệu xu hướng đo lường.",
+      "showTable": "Hiện bảng dữ liệu",
+      "hideTable": "Ẩn bảng dữ liệu",
+      "time": "Thời gian",
+      "chartLabel": "{series}, {range}. Dùng các phím mũi tên để đọc giá trị.",
+      "seriesJoiner": " và "
+    },
+    "series": {
+      "onlinePlayers": "Người chơi trực tuyến",
+      "peakPlayers": "Người chơi cao điểm",
+      "pumpkinServers": "Máy chủ Pumpkin",
+      "vineServers": "Máy chủ Vine"
+    },
+    "summary": {
+      "peak": "Cao nhất",
+      "average": "Trung bình",
+      "low": "Thấp nhất",
+      "latest": "Mới nhất"
+    },
+    "metrics": {
+      "players": "Người chơi",
+      "servers": "Máy chủ"
+    },
+    "map": {
+      "title": "Nơi các máy chủ đang chạy",
+      "description": "Phân bố địa lý của các máy chủ hoạt động và lưu lượng người chơi. Nhấp vào một quốc gia để tìm trong danh sách.",
+      "metric": "Chỉ số bản đồ",
+      "fewer": "Ít hơn",
+      "moreServers": "Nhiều máy chủ hơn",
+      "morePlayers": "Nhiều người chơi hơn",
+      "topLocation": "Vị trí hàng đầu",
+      "regions": "Khu vực",
+      "reportedPlayers": "Người chơi báo cáo",
+      "playersPerServer": "Người chơi mỗi máy chủ",
+      "loading": "Đang tải bản đồ...",
+      "error": "Không thể tải bản đồ.",
+      "tooltip": "{servers} máy chủ · {players} người chơi",
+      "noReporting": "Không có máy chủ báo cáo"
+    },
+    "geoDetail": "{servers} máy chủ · {players} người chơi",
+    "countries": {
+      "title": "Quốc gia",
+      "description": "Máy chủ và lưu lượng người chơi theo quốc gia đặt máy chủ.",
+      "sort": "Sắp xếp quốc gia theo",
+      "empty": "Chưa có dữ liệu vị trí địa lý nào được báo cáo."
+    },
+    "plugins": {
+      "title": "Plugin phổ biến",
+      "description": "Các plugin được sử dụng nhiều nhất trên các máy chủ gửi báo cáo.",
+      "empty": "Chưa có số liệu plugin nào được báo cáo.",
+      "detail": "{count} máy chủ · {percent}"
+    },
+    "players": {
+      "title": "Người chơi",
+      "description": "Tỷ lệ chế độ trực tuyến của máy chủ và phân tích ẩn danh client người chơi tổng hợp từ các máy chủ gửi báo cáo.",
+      "breakdown": "Phân tích người chơi",
+      "edition": "Java / Bedrock",
+      "editionDescription": "Tổng hợp client Java Edition so với Bedrock Edition trên các máy chủ đang hoạt động.",
+      "online": "Chế độ trực tuyến",
+      "onlineDescription": "Xác thực Mojang và Xbox Live so với chế độ ngoại tuyến hoặc proxy trên các máy chủ đang hoạt động.",
+      "view": "Tầm nhìn",
+      "viewDescription": "Khoảng cách hiển thị chunk do các người chơi đang kết nối cấu hình.",
+      "empty": "Chưa có dữ liệu nào được báo cáo.",
+      "clientBrands": "Loại client",
+      "clientBrandsDescription": "Các trình khởi chạy Minecraft và mod loader do client đang kết nối báo cáo.",
+      "clientBrandsEmpty": "Chưa có dữ liệu loại client nào được báo cáo.",
+      "locales": "Ngôn ngữ người chơi",
+      "localesDescription": "Cài đặt ngôn ngữ ưu tiên do người chơi đang kết nối cấu hình.",
+      "localesEmpty": "Chưa có dữ liệu ngôn ngữ người chơi nào được báo cáo."
+    },
+    "systems": {
+      "title": "Hệ thống & phần cứng",
+      "description": "Hệ điều hành, kiến trúc CPU, phiên bản phần mềm và dung lượng bộ nhớ do máy chủ lưu trữ báo cáo.",
+      "os": "Hệ điều hành",
+      "arch": "Kiến trúc CPU",
+      "software": "Phiên bản phần mềm",
+      "minecraft": "Phiên bản Minecraft",
+      "serverMemory": "Bộ nhớ máy chủ được cấp phát",
+      "hostMemory": "Bộ nhớ máy chủ vật lý",
+      "pluginLanguages": "Ngôn ngữ plugin",
+      "pluginLanguagesDescription": "Các ngôn ngữ binding được các plugin đang hoạt động sử dụng trên các máy chủ gửi báo cáo.",
+      "pluginLanguagesEmpty": "Chưa có dữ liệu ngôn ngữ plugin nào được báo cáo.",
+      "cpus": "CPU máy chủ",
+      "cpusDescription": "Các bộ xử lý được báo cáo nhiều nhất.",
+      "empty": "Chưa có dữ liệu nào được báo cáo.",
+      "rustNative": "Rust (Gốc)"
+    },
+    "distribution": {
+      "showLess": "Thu gọn",
+      "showMore": "Hiện thêm {count}"
+    },
+    "privacy": {
+      "title": "Đo lường mở bảo vệ quyền riêng tư",
+      "body": "Hệ thống đo lường của Pumpkin và Vine hoàn toàn minh bạch, không định danh và ưu tiên quyền riêng tư. Chúng tôi chỉ thu thập các chỉ số hệ thống tổng hợp (hệ điều hành, kiến trúc CPU, mức bộ nhớ, phiên bản phần mềm, chế độ xác thực và cài đặt client ẩn danh không kèm tên người dùng, IP hay UUID thô) để đo hiệu năng, tối ưu đa luồng và ưu tiên tương thích phiên bản Minecraft. Để tìm hiểu thêm hoặc tích hợp công cụ của riêng bạn, hãy xem <docs>tài liệu API Đo lường</docs> hoặc kiểm tra các mô-đun đo lường trong <github>kho lưu trữ GitHub</github> của chúng tôi."
+    }
+  },
+  "notFound": {
+    "title": "Trang này không tồn tại.",
+    "description": "Liên kết có thể đã cũ, hoặc trang đã được chuyển đi khi trang web được xây dựng lại. Đây là những nơi mọi người thường tìm kiếm nhất.",
+    "home": "Quay về trang chủ",
+    "download": "Tải xuống Pumpkin",
+    "docs": "Đọc tài liệu"
+  },
+  "metadata": {
+    "home": {
+      "title": "Pumpkin - Máy chủ Minecraft Siêu Nhanh",
+      "description": "Pumpkin: Phần mềm máy chủ Minecraft nhanh nhất và hiệu quả nhất. Viết bằng Rust."
+    },
+    "download": {
+      "title": "Tải xuống Pumpkin - Máy chủ Minecraft Siêu Nhanh",
+      "description": "Tải xuống bản phát hành mới nhất của Pumpkin, máy chủ Minecraft nhanh nhất."
+    },
+    "developers": {
+      "title": "Dành cho lập trình viên - Pumpkin",
+      "description": "Vì sao lập trình viên yêu thích xây dựng trên Pumpkin. Lệnh có kiểu, sự kiện có thể thay đổi, hỗ trợ Java + Bedrock và hơn thế nữa."
+    },
+    "sponsor": {
+      "title": "Tài trợ - Pumpkin",
+      "description": "Trở thành nhà tài trợ để hỗ trợ phát triển Pumpkin, mở khóa đặc quyền cộng đồng và đặt thương hiệu."
+    },
+    "contributors": {
+      "title": "Người đóng góp - Pumpkin",
+      "description": "Gặp gỡ những con người tuyệt vời đã đóng góp cho Pumpkin, máy chủ Minecraft nhanh nhất."
+    },
+    "stats": {
+      "title": "Đo lường & Thống kê - Pumpkin",
+      "description": "Số liệu hệ sinh thái trực tiếp, tình trạng máy chủ, phân bố phần cứng, bản đồ thế giới và thống kê cộng đồng cho Pumpkin và Vine."
+    },
+    "tracker": {
+      "title": "Tương thích Vanilla - Pumpkin",
+      "description": "Pumpkin gần với vanilla đến mức nào: thực thể, khối, vật phẩm và lệnh nào đã triển khai, một phần hay vẫn còn trong danh sách."
+    },
+    "notFound": {
+      "title": "Không tìm thấy trang - Pumpkin",
+      "description": "Trang này không tồn tại trên pumpkinmc.org."
+    }
+  },
+  "footer": {
+    "description": "Máy chủ Minecraft viết bằng Rust. Khởi động nhanh, vận hành nhẹ, tự do tùy chỉnh.",
+    "useIt": {
+      "heading": "Sử dụng",
+      "gettingStarted": "Bắt đầu",
+      "configuration": "Cấu hình",
+      "troubleshooting": "Khắc phục sự cố"
+    },
+    "buildOnIt": {
+      "heading": "Phát triển trên đó",
+      "pluginDocs": "Tài liệu plugin",
+      "developers": "Dành cho lập trình viên",
+      "examples": "Ví dụ",
+      "contributing": "Đóng góp"
+    },
+    "follow": {
+      "heading": "Theo dõi",
+      "blog": "Blog",
+      "stats": "Thống kê",
+      "parity": "Tương thích Vanilla",
+      "benchmarks": "Điểm chuẩn",
+      "sponsorship": "Tài trợ"
+    },
+    "project": {
+      "heading": "Dự án",
+      "releases": "Bản phát hành",
+      "reportBug": "Báo lỗi",
+      "contributors": "Người đóng góp",
+      "license": "Giấy phép",
+      "repositories": "Tất cả kho lưu trữ"
+    },
+    "credit": "Tạo bằng ❤️ bởi <purdze>purdze</purdze>, <megalith>MegalithOfficial</megalith> và những người đóng góp · GPL-3.0",
+    "disclaimer": "Không phải sản phẩm chính thức của Minecraft. Không được Mojang hoặc Microsoft phê duyệt hay liên kết."
   }
 }

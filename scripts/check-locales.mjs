@@ -5,7 +5,23 @@ import { fileURLToPath } from "node:url";
 const LOCALES_DIR = fileURLToPath(new URL("../src/i18n/locales/", import.meta.url));
 const BASE_LOCALE = "en_us";
 /** Locales that must translate every key; partial locales fall back to English. */
-const COMPLETE_LOCALES = new Set(["zh_cn", "zh_hk", "zh_tw"]);
+const COMPLETE_LOCALES = new Set([
+  "de_de",
+  "es_es",
+  "fr_fr",
+  "id_id",
+  "ja_jp",
+  "ko_kr",
+  "nl_nl",
+  "pl_pl",
+  "pt_br",
+  "ru_ru",
+  "tr_tr",
+  "vi_vn",
+  "zh_cn",
+  "zh_hk",
+  "zh_tw",
+]);
 /** Catalogs that grow automatically and fall back to the English source text. */
 const OPTIONAL_PREFIXES = ["tracker."];
 

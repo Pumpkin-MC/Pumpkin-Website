@@ -1,0 +1,988 @@
+{
+  "nav": {
+    "developers": "Deweloperzy",
+    "docs": "Dokumentacja",
+    "community": "Społeczność",
+    "market": "Market",
+    "tracker": "Postęp",
+    "download": "Pobierz",
+    "language": "Język",
+    "menu": "Menu",
+    "main": "Główne",
+    "docsTranslations": "Dokumentacja jest również dostępna w językach: <de>Deutsch</de>, <ja>日本語</ja>, <nl>Nederlands</nl> i <pt>Português</pt>.",
+    "panels": {
+      "developers": {
+        "writePlugins": "Twórz wtyczki",
+        "pickLanguage": "Wybierz język",
+        "hackServer": "Rozwijaj serwer",
+        "howPluginsWork": {
+          "label": "Jak działają wtyczki",
+          "hint": "API, środowisko uruchomieniowe, pakowanie."
+        },
+        "fromBukkit": {
+          "label": "Przejście z Bukkit",
+          "hint": "Zdarzenia, komendy, ekwipunki — zestawienie."
+        },
+        "examples": {
+          "label": "Przykładowe wtyczki",
+          "hint": "Małe, kompletne, gotowe do skopiowania."
+        },
+        "contributing": {
+          "label": "Współtworzenie",
+          "hint": "Konfiguracja, styl kodu, proces recenzji PR."
+        },
+        "architecture": {
+          "label": "Architektura",
+          "hint": "Jak zbudowany jest serwer."
+        },
+        "networking": {
+          "label": "Sieć",
+          "hint": "Pakiety, uwierzytelnianie, MSMP."
+        },
+        "source": {
+          "label": "Kod źródłowy na GitHub",
+          "hint": "Zgłoszenia, PR-y, wydania."
+        }
+      },
+      "docs": {
+        "runServer": "Uruchom serwer",
+        "configure": "Konfiguracja",
+        "about": "O projekcie",
+        "gettingStarted": {
+          "label": "Pierwsze kroki",
+          "hint": "Pobranie, pierwsze uruchomienie, pierwszy gracz."
+        },
+        "migration": {
+          "label": "Migracja z Paper lub Spigot",
+          "hint": "Co przeniesiesz, a czego nie."
+        },
+        "patchBukkit": {
+          "label": "PatchBukkit",
+          "hint": "Nadal uruchamiaj swoje wtyczki Bukkit i Paper."
+        },
+        "troubleshooting": {
+          "label": "Rozwiązywanie problemów",
+          "hint": "Najczęstsze problemy i ich przyczyny."
+        },
+        "basicSettings": {
+          "label": "Podstawowe ustawienia",
+          "hint": "Port, MOTD, zasięg widzenia, biała lista."
+        },
+        "world": {
+          "label": "Świat",
+          "hint": "Generowanie, zapisywanie, spawn."
+        },
+        "bedrock": {
+          "label": "Gracze Bedrock",
+          "hint": "Pozwól klientom Bedrock dołączyć."
+        },
+        "proxy": {
+          "label": "Za serwerem proxy",
+          "hint": "Przekazywanie Velocity i BungeeCord."
+        },
+        "configReference": {
+          "label": "Wszystkie klucze konfiguracji",
+          "hint": "Pełna dokumentacja referencyjna."
+        },
+        "benchmarks": {
+          "label": "Benchmarki",
+          "hint": "Jak zmierzono wyniki."
+        },
+        "helping": {
+          "label": "Jak pomóc",
+          "hint": "Sposoby wsparcia bez pisania kodu."
+        }
+      },
+      "community": {
+        "talk": "Rozmowy",
+        "follow": "Śledź na bieżąco",
+        "discord": {
+          "label": "Discord",
+          "hint": "Pomoc, czat deweloperski, ogłoszenia."
+        },
+        "x": {
+          "label": "X",
+          "hint": "Krótkie aktualizacje."
+        },
+        "youtube": {
+          "label": "YouTube",
+          "hint": "Dema i prezentacje."
+        },
+        "blog": {
+          "label": "Blog",
+          "hint": "Opisy wydań i dłuższe artykuły."
+        },
+        "stats": {
+          "label": "Statystyki",
+          "hint": "Serwery działające teraz na Pumpkin."
+        },
+        "parity": {
+          "label": "Zgodność z Vanilla",
+          "hint": "Co jest zaimplementowane, częściowe lub planowane."
+        },
+        "contributors": {
+          "label": "Współtwórcy",
+          "hint": "Osoby tworzące Pumpkin."
+        },
+        "sponsor": {
+          "label": "Sponsoring",
+          "hint": "Progi sponsorskie i przywileje społecznościowe."
+        }
+      }
+    }
+  },
+  "hero": {
+    "title": "Serwer Minecraft, który uruchamia się w <hl>5 ms.</hl>",
+    "benchTitle": "Czas uruchamiania",
+    "benchNote": "Ten sam świat, ta sama maszyna, pomiar od uruchomienia do momentu, gdy gracze mogą dołączyć.",
+    "runAgain": "Uruchom ponownie",
+    "loading": "ładowanie",
+    "ready": "gotowy",
+    "lede": "Pumpkin to serwer Minecraft napisany w Rust. Bez instalacji Java, jeden plik do uruchomienia, gracze Java i Bedrock w tym samym świecie.",
+    "download": "Pobierz",
+    "docs": "Czytaj dokumentację",
+    "secondsUnit": "s"
+  },
+  "facts": {
+    "title": "Czym Pumpkin jest <hl>dzisiaj</hl>",
+    "items": [
+      {
+        "big": "Bez JVM",
+        "lead": "Jeden natywny plik wykonywalny. Nic do instalowania, żadnych flag do dostrajania, żadnego skryptu startowego.",
+        "rest": "Wrzuć do folderu i uruchom."
+      },
+      {
+        "big": "~100 MB",
+        "lead": "Zużycie pamięci w spoczynku z załadowanym światem.",
+        "rest": "Vanilla zajmuje blisko 1,8 GB, zanim ktokolwiek dołączy."
+      },
+      {
+        "big": "Wszystkie rdzenie",
+        "lead": "Pisany z myślą o przetwarzaniu równoległym od pierwszego commitu,",
+        "rest": "a nie jeden wątek główny z doklejonymi wątkami pomocniczymi."
+      },
+      {
+        "big": "Java + Bedrock",
+        "lead": "Obie edycje łączą się do tego samego świata.",
+        "rest": "Wbudowane — bez proxy z przodu, bez dodatkowych wtyczek."
+      },
+      {
+        "big": "9 języków",
+        "lead": "Twórz wtyczki w Rust, Kotlin, Python, Go, C#, C, D, Zig lub TypeScript.",
+        "rest": "Jedno API pod spodem — wybierz język, który już znasz."
+      },
+      {
+        "big": "GPL-3.0",
+        "lead": "Cały serwer, a nie rdzeń z płatnym planem.",
+        "rest": "Czytaj, forkuj, wdrażaj."
+      }
+    ],
+    "earlyTag": "Wczesny etap rozwoju",
+    "earlyBody": "<b>Pumpkin nie jest jeszcze ukończony.</b> Nie każda mechanika vanilla jest już gotowa, światy mogą przestać być zgodne między wersjami, a klucze konfiguracji wciąż się zmieniają. Najpierw uruchom go na serwerze testowym, rób kopie zapasowe i <report>zgłaszaj, co nie działa</report>. W <docs>dokumentacji</docs> sprawdzisz, co działa już dziś."
+  },
+  "checklist": {
+    "title": "Lista <hl>funkcji</hl>",
+    "description": "Pumpkin w porównaniu z Vanilla, Paper i Folia w obecnej postaci. Znaki z kropką mają dodatkową notatkę.",
+    "feature": "Funkcja",
+    "support": {
+      "yes": "Tak",
+      "partial": "Częściowo",
+      "no": "Nie"
+    },
+    "noteLabel": "{status}, ma notatkę",
+    "items": {
+      "startup": {
+        "feature": "Startuje w mniej niż sekundę",
+        "detail": "Gotowy, zanim JVM zdąży się rozgrzać.",
+        "notes": {
+          "1": "Vanilla czeka na uruchomienie JVM i załadowanie świata.",
+          "3": "Często wolniejszy niż Paper, ponieważ ma więcej do zainicjalizowania."
+        }
+      },
+      "idleCpu": {
+        "feature": "Niskie użycie CPU w spoczynku",
+        "detail": "Blisko zera, gdy nikogo nie ma online.",
+        "notes": {}
+      },
+      "memory": {
+        "feature": "Niskie zużycie pamięci",
+        "detail": "Około 100 MB z załadowanym światem.",
+        "notes": {}
+      },
+      "parallel": {
+        "feature": "Wykorzystuje każdy rdzeń",
+        "detail": "Równoległy z założenia, bez jednego głównego wątku.",
+        "notes": {
+          "0": "Logika gry i zadania w tle działają wielowątkowo, nie tylko ładowanie chunków.",
+          "3": "Równoległe jest tylko taktowanie (ticking)."
+        }
+      },
+      "bukkitPlugins": {
+        "feature": "Wtyczki Bukkit i Paper",
+        "detail": "Wczesne wsparcie przez PatchBukkit. Możliwe braki.",
+        "notes": {
+          "0": "Pumpkin ma własne API. Wtyczki Bukkit i Paper mogą działać przez PatchBukkit, który jest na wczesnym etapie.",
+          "2": "Natywnie.",
+          "3": "Różnie. Wiele wtyczek wymaga aktualizacji pod wielowątkowość Folia."
+        }
+      },
+      "editions": {
+        "feature": "Gracze Java i Bedrock",
+        "detail": "Obie edycje w jednym świecie, bez proxy.",
+        "notes": {
+          "0": "Wbudowane.",
+          "2": "Przez zewnętrzną wtyczkę, taką jak Geyser.",
+          "3": "Przez zewnętrzne wtyczki, a wielowątkowość Folia utrudnia konfigurację."
+        }
+      },
+      "pluginLanguages": {
+        "feature": "API wtyczek w 9 językach",
+        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "notes": {}
+      },
+      "configuration": {
+        "feature": "Szczegółowa konfiguracja",
+        "detail": "Każdy podsystem ma własny plik konfiguracyjny.",
+        "notes": {}
+      },
+      "openSource": {
+        "feature": "Open source",
+        "detail": "GPL-3.0, cały serwer.",
+        "notes": {
+          "2": "Tylko łatki są open source.",
+          "3": "Tylko łatki są open source."
+        }
+      },
+      "worldFormats": {
+        "feature": "Wiele formatów świata",
+        "detail": "Anvil oraz wydajniejsze alternatywy.",
+        "notes": {
+          "3": "Tylko Anvil."
+        }
+      },
+      "executable": {
+        "feature": "Jeden plik wykonywalny, bez Java",
+        "detail": "Pobierz, uruchom, gotowe.",
+        "notes": {}
+      }
+    }
+  },
+  "pluginLanguages": {
+    "title": "Twórz wtyczki w",
+    "market": "Lub zainstaluj jedną z Marketu"
+  },
+  "tryIt": {
+    "title": "Wypróbuj na zapasowej maszynie.",
+    "body": "To tylko jeden plik. Uruchom go obok obecnego serwera, połącz się klientem i sprawdź, co działa w Twoim świecie, zanim podejmiesz decyzję.",
+    "github": "Daj gwiazdkę na GitHub",
+    "contributors": "Poznaj współtwórców"
+  },
+  "tracker": {
+    "title": "Zgodność z <hl>Vanilla</hl>",
+    "description": "Co Pumpkin robi już tak jak vanilla, co jest w połowie gotowe, a co wciąż czeka na liście.",
+    "overallProgress": "Ogólny postęp",
+    "summary": "{count} pozycji odczytanych z Pumpkin {commit} dla Minecraft {version}, {updated}",
+    "status": {
+      "done": "Zaimplementowane",
+      "partial": "Częściowe",
+      "planned": "Planowane"
+    },
+    "progressLabel": "Udział pozycji zaimplementowanych, częściowych i planowanych",
+    "issueState": {
+      "open": "otwarte",
+      "closed": "zamknięte",
+      "merged": "scalone"
+    },
+    "source": "Źródło",
+    "issuesAndPrs": "Zgłoszenia i PR-y",
+    "issues": "Zgłoszenia",
+    "registered": "Zarejestrowane",
+    "browseTitle": "Element po <hl>elemencie</hl>",
+    "browseDescription": "Wybierz kategorię, a następnie zawęź wyniki według statusu lub wyszukiwania.",
+    "category": "Kategoria",
+    "statusLabel": "Status",
+    "any": "Dowolny",
+    "searchPlaceholder": "Szukaj pozycji, celów, słów kluczowych...",
+    "searchLabel": "Szukaj pozycji",
+    "showing": "Wyświetlono {visible} z {total} {unit}",
+    "trackingIssue": "Zgłoszenie śledzące #{number}",
+    "collapseAll": "Zwiń wszystko",
+    "expandAll": "Rozwiń wszystko",
+    "empty": "Nic nie pasuje do tych filtrów.",
+    "other": "Inne",
+    "sourceTag": "Z kodu źródłowego",
+    "sourceBody": "<b>Skąd pochodzą statusy.</b> Bytom (entities), redstone, walce i światu przypisano statusy ręcznie na podstawie zgłoszeń śledzących opiekunów projektu. Bloki, przedmioty i komendy pochodzą z drzewa źródeł: jeśli Pumpkin ma dla nich plik, liczą się jako zaimplementowane, a komentarz TODO w tym pliku obniża status do częściowego. Nikt nie porównywał zachowania z vanilla linijka po linijce, więc zielony oznacza, że kod istnieje, a nie że każdy przypadek brzegowy jest identyczny. Cała lista znajduje się w jednym pliku. Popraw <data>data.json</data> i otwórz pull request.",
+    "categories": {
+      "all": {
+        "label": "Wszystkie",
+        "unit": "pozycji",
+        "description": "Wszystkie śledzone pozycje ze wszystkich kategorii."
+      },
+      "entities": {
+        "label": "Byty",
+        "unit": "bytów",
+        "description": "Wszystkie 160 typów bytów w rejestrze 26.3-26.51, wraz z przeglądami kodu tam, gdzie są dostępne. Sama obecność w rejestrze nie oznacza pełnej zgodności zachowania."
+      },
+      "blocks": {
+        "label": "Bloki",
+        "unit": "zachowań bloków",
+        "description": "Pliki zachowań bloków znalezione w kodzie źródłowym serwera oraz jawnie śledzone braki. Wykrycie pliku nie stanowi pełnego audytu bloków vanilla."
+      },
+      "items": {
+        "label": "Przedmioty",
+        "unit": "zachowań przedmiotów",
+        "description": "Pliki zachowań przedmiotów znalezione w kodzie źródłowym serwera oraz wybrane współdzielone mechaniki. Wykrycie pliku nie stanowi pełnego audytu przedmiotów vanilla."
+      },
+      "commands": {
+        "label": "Komendy",
+        "unit": "komend",
+        "description": "Wyselekcjonowana lista komend Java oraz dodatków Pumpkin. Dopasowana nazwa pliku nie gwarantuje pełnej zgodności komendy ani aliasów."
+      },
+      "redstone": {
+        "label": "Redstone",
+        "unit": "komponentów",
+        "description": "Zestawienie komponentów i mechanik redstone; oceny wymagają przeglądu kodu źródłowego."
+      },
+      "combat": {
+        "label": "Walka",
+        "unit": "mechanik",
+        "description": "Zestawienie mechanik walki wręcz, dystansowej i obrażeń; oceny wymagają przeglądu kodu źródłowego."
+      },
+      "world": {
+        "label": "Świat",
+        "unit": "systemów",
+        "description": "Zestawienie systemów zapisu, fizyki i świata; oceny wymagają przeglądu kodu źródłowego."
+      }
+    },
+    "groups": {
+      "hostile": "Wrogie",
+      "boss": "Bossowie",
+      "passive": "Pasywne",
+      "villager": "Osadnicy",
+      "projectile": "Pociski",
+      "vehicle": "Pojazdy",
+      "decoration": "Dekoracje",
+      "misc": "Różne",
+      "blocks": "Bloki",
+      "fireSculk": "Ogień i sculk",
+      "pistons": "Tłoki",
+      "plantsCrops": "Rośliny i uprawy",
+      "redstone": "Redstone",
+      "toolsWeapons": "Narzędzia i broń",
+      "throwables": "Miotane",
+      "placeables": "Do postawienia",
+      "utility": "Użytkowe",
+      "vanilla": "Vanilla",
+      "pumpkin": "Pumpkin",
+      "core": "Podstawowe",
+      "powerSensors": "Zasilanie i czujniki",
+      "logicTiming": "Logika i taktowanie",
+      "mechanisms": "Mechanizmy",
+      "interactive": "Interaktywne",
+      "equipment": "Ekwipunek",
+      "mechanics": "Mechaniki",
+      "persistence": "Trwałość danych",
+      "logicPhysics": "Logika i fizyka"
+    }
+  },
+  "download": {
+    "title": "Pobierz Pumpkin",
+    "lede": "Samodzielny plik wykonywalny. Nie wymaga Java. Po prostu pobierz, uruchom i graj.",
+    "pluginManager": "Szukasz menedżera wtyczek?",
+    "installPpm": "Zainstaluj ppm (Pumpkin Package Manager) ↓",
+    "channel": "Kanał wydań",
+    "channels": {
+      "stable": "Stabilny",
+      "nightly": "Nightly"
+    },
+    "nightlyWarning": "Kompilacje nightly powstają bezpośrednio z najnowszych commitów i pomijają proces wydawniczy. Spodziewaj się błędów i najpierw zrób kopię zapasową świata.",
+    "generated": "Wygenerowano {date}.",
+    "detected": "Wykryto na tym urządzeniu",
+    "mostCommon": "Najczęściej wybierane",
+    "downloadFor": "Pobierz dla {system}",
+    "downloadNightlyFor": "Pobierz nightly dla {system}",
+    "allFiles": "Wszystkie pliki",
+    "releaseNotes": "Opis wydania",
+    "nightlyRelease": "Strona wydania nightly",
+    "olderVersions": "Starsze wersje",
+    "allReleases": "Wszystkie wydania",
+    "releaseFiles": "Pliki wydania",
+    "system": "System",
+    "architecture": "Architektura",
+    "file": "Plik",
+    "download": "Pobierz",
+    "thisDevice": "To urządzenie",
+    "downloadFile": "Pobierz {file}",
+    "downloadNightlyFile": "Pobierz nightly {file}",
+    "signing": "Wydania są cyfrowo podpisane przy użyciu SignPath. Darmowe podpisywanie kodu zapewnia <signpath>SignPath.io</signpath>, a certyfikat <foundation>SignPath Foundation</foundation>.",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "copyInstall": "Kopiuj polecenie instalacji",
+    "copiedInstall": "Skopiowano polecenie instalacji",
+    "copyPpmInstall": "Kopiuj polecenie instalacji ppm",
+    "copiedPpmInstall": "Skopiowano polecenie instalacji ppm",
+    "installHint": "Dla macOS, Linux i innych systemów uniksopodobnych. Instaluje w <code>./pumpkin-server</code>.",
+    "ppmInstallHint": "Uruchamia <code>ppm self-install</code>, aby automatycznie zainstalować plik binarny w <code>~/.local/bin</code> (lub <code>/usr/local/bin</code>).",
+    "ppm": {
+      "eyebrow": "Oficjalny menedżer pakietów",
+      "title": "Pumpkin Package Manager (ppm)",
+      "github": "Repozytorium GitHub",
+      "marketplace": "Market",
+      "description": "<ppm>ppm</ppm> to oficjalne narzędzie CLI i menedżer pakietów dla wtyczek serwera Minecraft Pumpkin. Wyszukuj i instaluj wtyczki WebAssembly z marketu, utrzymuj je aktualne lub twórz szkielet nowych projektów wtyczek za pomocą interaktywnego kreatora.",
+      "search": "Wyszukuj wtyczki w markecie po słowie kluczowym lub kategorii",
+      "install": "Pobierz i zainstaluj wtyczkę .wasm na serwerze",
+      "new": "Utwórz szkielet nowej wtyczki w Rust, Python, Go itd.",
+      "standalone": "Samodzielne pliki binarne:",
+      "allReleases": "Wszystkie wydania ppm →"
+    },
+    "afterDownloading": "Po pobraniu",
+    "steps": [
+      {
+        "title": "Pobierz plik",
+        "body": "Pobierz powyżej plik dla swojego systemu lub użyj skryptu instalacyjnego na macOS i Linux. To jeden plik wykonywalny — bez instalatora i bez konfiguracji Java."
+      },
+      {
+        "title": "Uruchom go",
+        "body": "Kliknij dwukrotnie plik wykonywalny lub uruchom go z terminala. Twój serwer będzie działać po kilku milisekundach."
+      },
+      {
+        "title": "Połącz się",
+        "body": "Gracze Java Edition łączą się na porcie <code>25565</code>, a gracze Bedrock Edition na porcie <code>19132</code>. Jedni i drudzy mogą grać w tym samym świecie."
+      },
+      {
+        "title": "Skonfiguruj",
+        "body": "Sprawdź <docs>dokumentację konfiguracji</docs>, aby poznać wszystkie opcje, albo zapytaj na <discord>Discord</discord>, jeśli coś się nie uruchamia."
+      },
+      {
+        "title": "Dodaj wtyczki",
+        "body": "Zarządzaj wtyczkami WebAssembly za pomocą oficjalnego menedżera pakietów. Instaluj przez <ppm>ppm</ppm> lub przeglądaj dzieła społeczności w <market>Markecie</market>."
+      }
+    ],
+    "quickStart": "Przewodnik szybkiego startu",
+    "discordHelp": "Uzyskaj pomoc na Discord",
+    "terminal": {
+      "label": "Animowane demo uruchamiania Pumpkin",
+      "running": "uruchomiony",
+      "idle": "bezczynny"
+    }
+  },
+  "developers": {
+    "hero": {
+      "overline": "Bez NMS. Bez refleksji. Bez obejść zależnych od wersji.",
+      "title": "Twórz wtyczki bez bólu",
+      "description": "Po prostu czyste, bezpieczne typowo API. Pisz w języku, którego już używasz, a Pumpkin załaduje wynik jako wtyczkę WebAssembly.",
+      "docs": "Dokumentacja wtyczek",
+      "source": "Kod źródłowy na GitHub"
+    },
+    "picker": {
+      "title": "Wybierz swój język",
+      "language": "Język wtyczki",
+      "firstStep": "Pierwszy krok z {count} w przewodniku dla języka {language}.",
+      "noGuide": "{language} nie ma jeszcze napisanego przewodnika.",
+      "open": "Otwórz przewodnik"
+    },
+    "comparison": {
+      "title": "Ta sama funkcja, <hl>dwa API</hl>",
+      "description": "Wyślij wiadomość powitalną, a następnie poproś o potwierdzenie oknem dialogowym Java lub formularzem Bedrock. W Spigot oznacza to refleksję do NMS i drugą wtyczkę. W Pumpkin to jedna gałąź warunku.",
+      "api": "Wybierz API",
+      "reflectionCalls": "{count} wywołań refleksji",
+      "spigot": {
+        "badge": "Spigot + Refleksja NMS + Geyser API (Java)",
+        "facts": [
+          "Wymaga Geyser API",
+          "Psuje się przy zmianach wersji"
+        ]
+      },
+      "pumpkin": {
+        "badge": "Natywne API Pumpkin (Rust)",
+        "facts": [
+          "Bez dodatkowych zależności",
+          "Sprawdzane w czasie kompilacji"
+        ]
+      }
+    },
+    "featuresTitle": "Co daje Ci API",
+    "features": [
+      {
+        "title": "Każdy gracz, jedna wtyczka",
+        "body": "Natywne wsparcie Java + Bedrock. Wielowersyjność wbudowana.",
+        "rest": "Napisz raz, dotrzyj do wszystkich."
+      },
+      {
+        "title": "Typowane komendy i zdarzenia",
+        "body": "Rejestruj komendy i podpinaj typowane zdarzenia wtyczek",
+        "rest": "bez refleksji, NMS ani obejść zależnych od wersji."
+      },
+      {
+        "title": "Domyślnie asynchroniczne",
+        "body": "Zbudowane na Tokio. Brak wąskiego gardła głównego wątku.",
+        "rest": "Ciężkie zadania nie zamrażają serwera."
+      },
+      {
+        "title": "Bezpieczeństwo pamięci",
+        "body": "Gwarancje języka Rust.",
+        "rest": "Brak wskaźników null, brak wycieków pamięci, brak wyścigów danych."
+      }
+    ],
+    "quickStart": {
+      "title": "Szybki <hl>start</hl>",
+      "description": "Wybierz język. Każdy przewodnik prowadzi od pustego folderu do pliku wtyczki, który Pumpkin może załadować.",
+      "walkthrough": "Pełny poradnik znajdziesz w <docs>{documentation}</docs>."
+    },
+    "ready": {
+      "title": "Gotowy do tworzenia?",
+      "description": "Dokumentacja opisuje zdarzenia, komendy i resztę API. Gdy czegoś w niej brakuje, zapytaj na Discord.",
+      "getStarted": "Zacznij teraz",
+      "discord": "Zapytaj na Discord"
+    },
+    "guides": {
+      "terminal": "Terminal",
+      "projectLayout": "Struktura projektu",
+      "copy": "Kopiuj",
+      "copied": "Skopiowano",
+      "copyCommand": "Kopiuj polecenie",
+      "copiedCommand": "Skopiowano polecenie",
+      "copyLabel": "Kopiuj {label}",
+      "copiedLabel": "Skopiowano {label}",
+      "firstSteps": {
+        "c": "Zacznij od pobrania <sdk>wasi-sdk</sdk>, a następnie skompiluj za pomocą jego kompilatora clang.",
+        "d": "Zainstaluj <ldc>LDC</ldc> 1.43 lub nowszy z pakietem addon-wasi oraz <dub>DUB</dub>.",
+        "typescript": "Nie ma jeszcze napisanego przewodnika. API znajduje się w <api>pumpkin-api-ts</api>."
+      },
+      "rust": {
+        "docsLabel": "dokumentacji Rust",
+        "steps": {
+          "create": "Tworzenie nowego projektu",
+          "toolchain": "Instalacja toolchaina",
+          "crate": "Inicjalizacja nowej skrzynki (crate)",
+          "configure": "Konfiguracja skrzynki (crate)"
+        },
+        "text": {
+          "build": "Wtyczki Pumpkin korzystają z systemu budowania Cargo.",
+          "template": "Kompletny kod tej wtyczki znajdziesz jako <template>szablon na GitHub</template>.",
+          "target": "Zanim skompilujemy wtyczkę, musimy mieć zainstalowany cel <code>wasm32-wasip2</code>. Możesz go zainstalować poleceniem:",
+          "folder": "Najpierw utwórz nowy folder projektu. Możesz to zrobić, uruchamiając poniższe polecenie w utworzonym folderze:",
+          "cargo": "Po dodaniu tego utwórz nowy katalog o nazwie <code>.cargo</code> i dodaj w nim plik <code>config.toml</code> o następującej zawartości:",
+          "tree": "Całościowo nowa struktura folderów powinna wyglądać tak:",
+          "cdylib": "Ponieważ wtyczki Pumpkin są ładowane w czasie działania jako biblioteki dynamiczne, musimy wskazać Cargo, aby budował tę skrzynkę właśnie w taki sposób.",
+          "deps": "Następnie musimy dodać podstawowe zależności. Ponieważ Pumpkin jest wciąż na wczesnym etapie rozwoju, wewnętrzne skrzynki nie są opublikowane w crates.io, więc musimy wskazać Cargo pobranie zależności bezpośrednio z GitHub."
+        }
+      },
+      "python": {
+        "docsLabel": "dokumentacji Python",
+        "steps": {
+          "install": "Instalacja",
+          "create": "Tworzenie pierwszej wtyczki",
+          "build": "Budowanie wtyczki"
+        },
+        "text": {
+          "install": "Najpierw zainstaluj bibliotekę <code>pumpkin-api-py</code>:",
+          "file": "Utwórz plik o nazwie <code>main.py</code> i dodaj następującą zawartość:",
+          "build": "Zbuduj swoją wtyczkę jako komponent WebAssembly za pomocą dostarczonego narzędzia budowania:",
+          "output": "Wygeneruje to plik <code>my_plugin.wasm</code>, który możesz umieścić w folderze plugins swojego serwera Pumpkin."
+        }
+      },
+      "csharp": {
+        "docsLabel": "dokumentacji C#",
+        "steps": {
+          "install": "Instalacja",
+          "create": "Tworzenie pierwszej wtyczki",
+          "build": "Budowanie wtyczki"
+        },
+        "text": {
+          "sdk": "Do kompilacji wtyczek C# dla Pumpkin potrzebujesz <code>.NET SDK</code> oraz pakietu roboczego WASI.",
+          "library": "Utwórz nową bibliotekę klas i dodaj następujący kod:",
+          "build": "Skompiluj wtyczkę do WebAssembly z użyciem identyfikatora środowiska uruchomieniowego WASI:",
+          "output": "Wygeneruje to plik <code>.wasm</code> w katalogu wyjściowym, gotowy do załadowania przez Pumpkin."
+        }
+      },
+      "c": {
+        "docsLabel": "repozytorium GitHub",
+        "steps": {
+          "install": "Instalacja",
+          "create": "Tworzenie pierwszej wtyczki",
+          "build": "Budowanie wtyczki"
+        },
+        "text": {
+          "sdk": "Do kompilacji wtyczek C/C++ dla Pumpkin potrzebujesz <code>wasi-sdk</code>. Pobierz najnowsze wydanie z <sdk>repozytorium wasi-sdk</sdk>.",
+          "repo": "Kompletny kod tej wtyczki znajdziesz w <repo>repozytorium pumpkin-api-c</repo>.",
+          "file": "Utwórz plik o nazwie <code>main.c</code> i dodaj następującą zawartość:",
+          "clang": "Aby skompilować tę wtyczkę do komponentu WebAssembly, użyj <code>clang</code> z pakietu <code>wasi-sdk</code>:",
+          "output": "Wygeneruje to plik <code>my_plugin.wasm</code>, który może zostać załadowany przez Pumpkin."
+        }
+      },
+      "go": {
+        "docsLabel": "dokumentacji Go",
+        "steps": {
+          "install": "Instalacja",
+          "create": "Tworzenie pierwszej wtyczki",
+          "build": "Budowanie wtyczki"
+        },
+        "text": {
+          "tools": "Do kompilacji wtyczek Go dla Pumpkin potrzebujesz <go>Go 1.23 lub nowszego</go> oraz <code>tinygo</code>.",
+          "file": "Utwórz plik o nazwie <code>main.go</code> i dodaj następującą zawartość:",
+          "build": "Skompiluj wtyczkę do WebAssembly za pomocą <code>tinygo</code>:",
+          "output": "Wygeneruje to plik <code>my_plugin.wasm</code>, który może zostać załadowany przez Pumpkin."
+        }
+      },
+      "kotlin": {
+        "docsLabel": "dokumentacji Kotlin",
+        "steps": {
+          "install": "Instalacja",
+          "create": "Tworzenie pierwszej wtyczki",
+          "build": "Budowanie wtyczki"
+        },
+        "text": {
+          "needs": "Będziesz potrzebować kilku zainstalowanych narzędzi.",
+          "rust": "Rust (tylko domyślny toolchain hosta)",
+          "wasmTools": "wasm-tools",
+          "make": "<code>make</code> (np. <make>GNU Make</make>)",
+          "template": "W przeciwieństwie do większości pozostałych API, to jest w rzeczywistości szablonem. Sklonuj go i zmień nazwę.",
+          "rename": "Następnie zmień <code>rootProject.name</code> w <code>settings.gradle.kts</code> oraz <code>PROJECT_NAME</code> w <code>Makefile</code>. Obie wartości muszą się zgadzać. Nazwa projektu będzie jednocześnie nazwą wygenerowanego pliku Wasm.",
+          "prepared": "Szablon zawiera już przygotowany kod. Plik <code>src/wasmWasiMain/kotlin/plugin/Plugin.kt</code> zawiera:",
+          "makeCommand": "Skompiluj wtyczkę do WebAssembly, uruchamiając <code>Makefile</code>:",
+          "slow": "Za pierwszym razem potrwa to chwilę, ponieważ budowane są ze źródeł niektóre zależności Rust.",
+          "output": "Po zakończeniu w katalogu <code>build</code> pojawi się plik <code>my_kotlin_plugin.wasm</code> (lub odpowiadający nazwie projektu Gradle), gotowy do załadowania w Pumpkin."
+        }
+      },
+      "d": {
+        "docsLabel": "dokumentacji D",
+        "steps": {
+          "install": "Instalacja",
+          "create": "Tworzenie pierwszej wtyczki",
+          "build": "Budowanie wtyczki"
+        },
+        "text": {
+          "needs": "Potrzebujesz <ldc>LDC</ldc> 1.43 lub nowszego z zainstalowanym pakietem <code>addon-wasi</code> oraz <dub>DUB</dub>.",
+          "package": "Wiązania pochodzą z pakietu <api>pumpkin-api-d</api>. Zadeklaruj go w pliku <code>dub.json</code> obok swojej wtyczki:",
+          "source": "Następnie umieść kod samej wtyczki w <code>source/app.d</code>:",
+          "dub": "Skompiluj wtyczkę do komponentu WebAssembly dla celu <code>wasm32-wasip2</code> za pomocą DUB:",
+          "output": "Plik <code>my-d-plugin.wasm</code> pojawi się w katalogu głównym projektu, gotowy do załadowania w Pumpkin."
+        }
+      },
+      "zig": {
+        "docsLabel": "dokumentacji Zig",
+        "steps": {
+          "install": "Konfiguracja projektu",
+          "create": "Tworzenie pierwszej wtyczki",
+          "build": "Budowanie wtyczki"
+        },
+        "text": {
+          "needs": "Potrzebujesz <zig>Zig</zig> 0.16.0 lub nowszego oraz <tools>wasm-tools</tools> w swoim <code>PATH</code>.",
+          "fetch": "Pobierz i dodaj pakiet <api>pumpkin-api-zig</api> jako zależność:",
+          "buildFile": "Utwórz plik <code>build.zig</code> w katalogu głównym projektu:",
+          "source": "Utwórz kod źródłowy swojej wtyczki w <code>src/main.zig</code>:",
+          "build": "Skompiluj wtyczkę do komponentu WebAssembly:",
+          "output": "Wygeneruje to plik <code>zig-out/my-zig-plugin.wasm</code> gotowy do załadowania w Pumpkin."
+        }
+      },
+      "typescript": {
+        "docsLabel": "repozytorium pumpkin-api-ts",
+        "intro": "Nie ma jeszcze napisanego szybkiego startu dla TypeScript. API i instrukcje konfiguracji znajdują się w <repo>repozytorium pumpkin-api-ts</repo>."
+      }
+    }
+  },
+  "sponsor": {
+    "title": "Sponsoring",
+    "description": "Zostań partnerem Pumpkin. Wybierz pakiet sponsorski, aby otrzymać wzmiankę w podziękowaniach, przywileje społecznościowe lub ekspozycję marki firmowej.",
+    "manage": "Zarządzaj sponsoringiem →",
+    "community": {
+      "title": "Progi wsparcia społeczności",
+      "description": "Miesięczne członkostwo z cyfrowymi przywilejami i wyróżnieniem na liście."
+    },
+    "perMonth": "miesięcznie",
+    "monthlyPrice": "{amount} / mies.",
+    "selectTier": "Wybierz próg",
+    "selectTierLabel": "Wybierz próg {tier} za {amount} miesięcznie",
+    "tiers": {
+      "bronze": "Brązowy",
+      "silver": "Srebrny",
+      "gold": "Złoty",
+      "platinum": "Platynowy",
+      "titanium": "Tytanowy",
+      "diamond": "Diamentowy",
+      "corporateBronze": "Firmowy Brązowy",
+      "corporateSilver": "Firmowy Srebrny",
+      "corporateGold": "Firmowy Złoty",
+      "corporatePlatinum": "Firmowy Platynowy"
+    },
+    "monthlyPerks": {
+      "bronze": "Wpis w podziękowaniach i rola na Discord",
+      "silver": "Wpis w podziękowaniach, link i rola na Discord",
+      "gold": "Złoty wpis w podziękowaniach, link i rola na Discord",
+      "platinum": "Priorytetowy wpis, awatar i link",
+      "titanium": "Wyróżniony wpis, awatar i link",
+      "diamond": "Najwyższy wpis w podziękowaniach, awatar i link"
+    },
+    "corporate": {
+      "title": "Sponsoring firmowy",
+      "description": "Promuj swoją firmę, hosting lub narzędzia deweloperskie poprzez ekspozycję logo i linki wychodzące w naszych podziękowaniach.",
+      "select": "Wybierz pakiet",
+      "selectLabel": "Wybierz pakiet {tier} za {amount} miesięcznie"
+    },
+    "corporatePerks": {
+      "corporateBronze": "Logo i link w podziękowaniach",
+      "corporateSilver": "Priorytetowe logo i link w podziękowaniach",
+      "corporateGold": "Wyróżnione logo i link w podziękowaniach",
+      "corporatePlatinum": "Najwyższe logo i link w podziękowaniach"
+    },
+    "partners": {
+      "title": "Partnerzy i sponsorzy",
+      "description": "Te firmy i członkowie społeczności aktywnie wspierają rozwój Pumpkin.",
+      "list": "Lista sponsorów",
+      "active": "Aktywni",
+      "past": "Byli sponsorzy",
+      "private": "Prywatny sponsor",
+      "loadError": "Nie udało się w tym momencie załadować listy sponsorów z serwera. Spróbuj ponownie później.",
+      "loading": "Ładowanie sponsorów...",
+      "noCurrent": "Brak obecnych sponsorów. Możesz być pierwszy.",
+      "noPast": "Brak byłych sponsorów."
+    },
+    "terms": {
+      "title": "Warunki sprzedaży, rozliczeń i realizacji",
+      "digital": "<b>Realizacja cyfrowa:</b> Cyfrowe przywileje — w tym role wspierających na Discord, wpisy w podziękowaniach na stronie oraz ekspozycja logo/linków firmowych — są przyznawane cyfrowo po pomyślnym zakończeniu płatności. Jeśli Twoje przywileje wymagają ręcznej konfiguracji lub synchronizacji z Discord, dostęp zostaje potwierdzony w ciągu 24 godzin.",
+      "corporate": "<b>Wytyczne sponsoringu firmowego:</b> Progi sponsoringu firmowego obejmują umieszczenie logo i linku wychodzącego na pumpkinmc.org. Wszystkie materiały marki i linki podlegają weryfikacji pod kątem zasad społeczności. Pumpkin zastrzega sobie prawo do odrzucenia lub zażądania modyfikacji materiałów naruszających te standardy.",
+      "billing": "<b>Rozliczenia i anulowanie:</b> Miesięczny sponsoring jest rozliczany w cyklu cyklicznym i można go w dowolnym momencie zmienić lub anulować w <portal>Stripe Customer Portal</portal>. Anulowanie wchodzi w życie z końcem bieżącego okresu rozliczeniowego.",
+      "refund": "<b>Polityka zwrotów:</b> Ze względu na natychmiastowe dostarczenie cyfrowych przywilejów, ról społecznościowych i umieszczenia na liście, płatności po aktywacji nie podlegają zwrotowi, chyba że wymagają tego obowiązujące przepisy prawa.",
+      "signing": "<b>Podpisywanie kodu:</b> Darmowe podpisywanie kodu zapewnia <signpath>SignPath.io</signpath>, a certyfikat <foundation>SignPath Foundation</foundation>. Wydania Pumpkin są cyfrowo podpisane za pomocą SignPath."
+    }
+  },
+  "contributors": {
+    "title": "Tworzony przez współtwórców",
+    "description": "Pumpkin powstaje dzięki niesamowitej społeczności współtwórców open source. Każdy poniższy commit to czyjś wolny czas.",
+    "contributors": "współtwórców",
+    "commits": "commitów",
+    "contributorLabel": "{name}, {count} commitów",
+    "mostCommits": "Najwięcej commitów",
+    "everyoneElse": "Wszyscy pozostali",
+    "people": "{count} osób",
+    "loading": "Ładowanie współtwórców...",
+    "loadError": "Nie udało się załadować współtwórców. Spróbuj ponownie później.",
+    "rateLimitReset": "Osiągnięto limit zapytań GitHub API. Reset o {time}. Spróbuj ponownie później.",
+    "rateLimitSoon": "Osiągnięto limit zapytań GitHub API. Wkrótce zostanie zresetowany. Spróbuj ponownie później.",
+    "fullList": "Pełna lista znajduje się zawsze na <github>GitHub</github>.",
+    "contributeTitle": "Chcesz współtworzyć?",
+    "contributeDescription": "Dołącz do naszej społeczności i pomóż zbudować najszybszy serwer Minecraft w historii.",
+    "guide": "Przewodnik współtworzenia",
+    "github": "Zobacz na GitHub",
+    "discord": "Dołącz do Discord"
+  },
+  "stats": {
+    "live": "Telemetria na żywo",
+    "title": "Telemetria ekosystemu",
+    "description": "Telemetria sieci w czasie rzeczywistym, globalne rozmieszczenie węzłów, infrastruktura sprzętowa i statystyki serwerów społeczności dla wdrożeń Pumpkin i Vine.",
+    "timeRange": "Zakres czasu",
+    "lastPolled": "Ostatni odczyt",
+    "connecting": "łączenie...",
+    "refresh": "Odśwież",
+    "apiDocs": "Dokumentacja API",
+    "unavailable": "Telemetria jest obecnie niedostępna. Strona ponawia próbę co minutę.",
+    "loading": "Ładowanie...",
+    "ranges": {
+      "24h": {
+        "label": "24H",
+        "long": "ostatnie 24 godziny"
+      },
+      "7d": {
+        "label": "7D",
+        "long": "ostatnie 7 dni"
+      },
+      "30d": {
+        "label": "30D",
+        "long": "ostatnie 30 dni"
+      },
+      "90d": {
+        "label": "90D",
+        "long": "ostatnie 90 dni"
+      },
+      "all": {
+        "label": "Wszystko",
+        "long": "cały okres"
+      }
+    },
+    "kpi": {
+      "activeServers": "Aktywne serwery · {range}",
+      "peakPlayers": "Szczyt graczy · {range}",
+      "liveNow": "{count} aktywnych teraz · Pumpkin {pumpkin} · Vine {vine}",
+      "onlineNow": "{count} online teraz",
+      "countries": "Kraje",
+      "mostServers": "Najwięcej serwerów w: {country}",
+      "plugins": "Śledzone wtyczki",
+      "mostUsed": "Najpopularniejsza: {plugin}"
+    },
+    "activity": {
+      "title": "Aktywność w czasie",
+      "description": "Jednocześni gracze i serwery online, {range}.",
+      "metric": "Metryka",
+      "noData": "Brak dostępnych danych trendów telemetrii.",
+      "showTable": "Pokaż tabelę danych",
+      "hideTable": "Ukryj tabelę danych",
+      "time": "Czas",
+      "chartLabel": "{series}, {range}. Użyj klawiszy strzałek, aby odczytać wartości.",
+      "seriesJoiner": " oraz "
+    },
+    "series": {
+      "onlinePlayers": "Gracze online",
+      "peakPlayers": "Szczyt graczy",
+      "pumpkinServers": "Serwery Pumpkin",
+      "vineServers": "Serwery Vine"
+    },
+    "summary": {
+      "peak": "Szczyt",
+      "average": "Średnia",
+      "low": "Minimum",
+      "latest": "Ostatni"
+    },
+    "metrics": {
+      "players": "Gracze",
+      "servers": "Serwery"
+    },
+    "map": {
+      "title": "Gdzie działają serwery",
+      "description": "Rozmieszczenie geograficzne aktywnych serwerów i ruchu graczy. Kliknij kraj, aby znaleźć go na liście.",
+      "metric": "Metryka mapy",
+      "fewer": "Mniej",
+      "moreServers": "Więcej serwerów",
+      "morePlayers": "Więcej graczy",
+      "topLocation": "Główna lokalizacja",
+      "regions": "Regiony",
+      "reportedPlayers": "Zgłoszeni gracze",
+      "playersPerServer": "Gracze na serwer",
+      "loading": "Ładowanie mapy...",
+      "error": "Nie udało się załadować mapy.",
+      "tooltip": "{servers} serwerów · {players} graczy",
+      "noReporting": "Brak raportujących serwerów"
+    },
+    "geoDetail": "{servers} serwerów · {players} graczy",
+    "countries": {
+      "title": "Kraje",
+      "description": "Serwery i ruch graczy według kraju hostingu.",
+      "sort": "Sortuj kraje według",
+      "empty": "Nie zgłoszono danych geolokalizacyjnych."
+    },
+    "plugins": {
+      "title": "Popularne wtyczki",
+      "description": "Najczęściej używane wtyczki na raportujących serwerach.",
+      "empty": "Nie zgłoszono telemetrii wtyczek.",
+      "detail": "{count} serwerów · {percent}"
+    },
+    "players": {
+      "title": "Gracze",
+      "description": "Udział trybu online serwerów oraz anonimowe zestawienie klientów graczy z raportujących serwerów.",
+      "breakdown": "Podział graczy",
+      "edition": "Java / Bedrock",
+      "editionDescription": "Klienci Java Edition kontra Bedrock Edition zsumowani na aktywnych serwerach.",
+      "online": "Tryb online",
+      "onlineDescription": "Uwierzytelnianie Mojang i Xbox Live kontra tryb offline lub proxy na aktywnych serwerach.",
+      "view": "Zasięg widzenia",
+      "viewDescription": "Odległości renderowania chunków skonfigurowane przez połączonych graczy.",
+      "empty": "Nie zgłoszono jeszcze żadnych danych.",
+      "clientBrands": "Marki klientów",
+      "clientBrandsDescription": "Launchery Minecraft i loadery modów zgłaszane przez połączonych klientów.",
+      "clientBrandsEmpty": "Nie zgłoszono jeszcze danych o markach klientów.",
+      "locales": "Języki graczy",
+      "localesDescription": "Preferowane ustawienia językowe połączonych graczy.",
+      "localesEmpty": "Nie zgłoszono jeszcze danych o językach graczy."
+    },
+    "systems": {
+      "title": "Systemy i sprzęt",
+      "description": "Systemy operacyjne, architektury CPU, wersje oprogramowania i zużycie pamięci zgłaszane przez hosty serwerów.",
+      "os": "Systemy operacyjne",
+      "arch": "Architektura CPU",
+      "software": "Wersje oprogramowania",
+      "minecraft": "Wersje Minecraft",
+      "serverMemory": "Przydzielona pamięć serwera",
+      "hostMemory": "Pamięć maszyny hosta",
+      "pluginLanguages": "Języki wtyczek",
+      "pluginLanguagesDescription": "Języki wiązań używane przez aktywne wtyczki na raportujących serwerach.",
+      "pluginLanguagesEmpty": "Nie zgłoszono danych o językach wtyczek.",
+      "cpus": "Procesory serwerów",
+      "cpusDescription": "Najczęściej zgłaszane procesory.",
+      "empty": "Nie zgłoszono danych.",
+      "rustNative": "Rust (natywny)"
+    },
+    "distribution": {
+      "showLess": "Pokaż mniej",
+      "showMore": "Pokaż jeszcze {count}"
+    },
+    "privacy": {
+      "title": "Otwarta telemetria z poszanowaniem prywatności",
+      "body": "Telemetria Pumpkin i Vine jest w pełni przejrzysta, nieidentyfikująca i skoncentrowana na prywatności. Zbieramy zagregowane metryki systemowe (system operacyjny, architektura CPU, zakres pamięci, wersje oprogramowania, tryb uwierzytelniania oraz anonimowe ustawienia klientów graczy bez nazw użytkowników, adresów IP i surowych UUID), aby mierzyć wydajność, optymalizować wielowątkowość i nadawać priorytet zgodności z wersjami Minecraft. Aby dowiedzieć się więcej lub zintegrować własne narzędzia, odwiedź naszą <docs>dokumentację Telemetry API</docs> lub sprawdź moduły telemetrii w naszym <github>repozytorium GitHub</github>."
+    }
+  },
+  "notFound": {
+    "title": "Ta strona nie istnieje.",
+    "description": "Link może być nieaktualny lub strona została przeniesiona podczas przebudowy witryny. Oto miejsca, których większość osób szuka.",
+    "home": "Wróć na stronę główną",
+    "download": "Pobierz Pumpkin",
+    "docs": "Czytaj dokumentację"
+  },
+  "metadata": {
+    "home": {
+      "title": "Pumpkin - Błyskawicznie szybki serwer Minecraft",
+      "description": "Pumpkin: najszybsze, najbardziej wydajne oprogramowanie serwera Minecraft. Napisane w Rust."
+    },
+    "download": {
+      "title": "Pobierz Pumpkin - Błyskawicznie szybki serwer Minecraft",
+      "description": "Pobierz najnowsze wydanie Pumpkin, najszybszego serwera Minecraft."
+    },
+    "developers": {
+      "title": "Dla deweloperów - Pumpkin",
+      "description": "Dlaczego deweloperzy uwielbiają tworzyć na Pumpkin. Typowane komendy, modyfikowalne zdarzenia, wsparcie Java + Bedrock i więcej."
+    },
+    "sponsor": {
+      "title": "Sponsoring - Pumpkin",
+      "description": "Zostań sponsorem, aby wesprzeć rozwój Pumpkin i odblokować przywileje społecznościowe oraz ekspozycję marki."
+    },
+    "contributors": {
+      "title": "Współtwórcy - Pumpkin",
+      "description": "Poznaj niesamowite osoby, które współtworzą Pumpkin — najszybszy serwer Minecraft."
+    },
+    "stats": {
+      "title": "Telemetria i statystyki - Pumpkin",
+      "description": "Telemetria ekosystemu na żywo, kondycja serwerów, rozkład sprzętu, globalna mapa świata i statystyki społeczności dla Pumpkin i Vine."
+    },
+    "tracker": {
+      "title": "Zgodność z Vanilla - Pumpkin",
+      "description": "Jak blisko vanilla jest Pumpkin: które byty, bloki, przedmioty i komendy są zaimplementowane, które częściowo, a które nadal czekają."
+    },
+    "notFound": {
+      "title": "Nie znaleziono strony - Pumpkin",
+      "description": "Ta strona nie istnieje na pumpkinmc.org."
+    }
+  },
+  "footer": {
+    "description": "Serwer Minecraft napisany w Rust. Szybki w uruchomieniu, lekki w działaniu, swobodny do modyfikacji.",
+    "useIt": {
+      "heading": "Używaj",
+      "gettingStarted": "Pierwsze kroki",
+      "configuration": "Konfiguracja",
+      "troubleshooting": "Rozwiązywanie problemów"
+    },
+    "buildOnIt": {
+      "heading": "Twórz",
+      "pluginDocs": "Dokumentacja wtyczek",
+      "developers": "Dla deweloperów",
+      "examples": "Przykłady",
+      "contributing": "Współtworzenie"
+    },
+    "follow": {
+      "heading": "Śledź",
+      "blog": "Blog",
+      "stats": "Statystyki",
+      "parity": "Zgodność z Vanilla",
+      "benchmarks": "Benchmarki",
+      "sponsorship": "Sponsoring"
+    },
+    "project": {
+      "heading": "Projekt",
+      "releases": "Wydania",
+      "reportBug": "Zgłoś błąd",
+      "contributors": "Współtwórcy",
+      "license": "Licencja",
+      "repositories": "Wszystkie repozytoria"
+    },
+    "credit": "Stworzone z ❤️ przez <purdze>purdze</purdze>, <megalith>MegalithOfficial</megalith> oraz współtwórców · GPL-3.0",
+    "disclaimer": "Nie jest to oficjalny produkt Minecraft. Niezatwierdzone przez Mojang ani Microsoft ani z nimi niepowiązane."
+  }
+}

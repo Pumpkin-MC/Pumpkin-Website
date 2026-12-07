@@ -89,7 +89,7 @@ function LanguageSwitcher() {
       <div
         role="radiogroup"
         aria-label={t.nav.language}
-        className="grid w-full grid-cols-4 border-2 border-white/15 nav:hidden"
+        className="grid w-full grid-cols-4 gap-0.5 border-2 border-white/15 bg-white/15 nav:hidden"
       >
         {(Object.keys(languages) as Lang[]).map((code) => (
           <button
@@ -100,8 +100,8 @@ function LanguageSwitcher() {
             title={languages[code]}
             aria-checked={code === lang}
             onClick={() => setLang(code)}
-            className={`cursor-pointer border-white/15 py-2.5 text-sm font-bold uppercase not-last:border-r-2 ${
-              code === lang ? "bg-pumpkin text-black" : "text-muted hover:text-fg"
+            className={`cursor-pointer py-2.5 text-sm font-bold uppercase ${
+              code === lang ? "bg-pumpkin text-black" : "bg-surface text-muted hover:text-fg"
             }`}
           >
             {languageCode(code)}
@@ -123,10 +123,10 @@ function LanguageSwitcher() {
       {open && (
         <ul
           role="menu"
-          className="absolute top-full right-0 z-30 mt-2 min-w-40 border-3 border-pumpkin bg-surface brutal-4"
+          className="absolute top-full right-0 z-30 mt-2 grid w-max grid-cols-2 border-3 border-pumpkin bg-surface brutal-4"
         >
           {(Object.keys(languages) as Lang[]).map((code) => (
-            <li key={code} role="none">
+            <li key={code} role="none" className="border-b border-white/10 odd:border-r">
               <button
                 type="button"
                 role="menuitemradio"
@@ -135,7 +135,7 @@ function LanguageSwitcher() {
                   setLang(code);
                   setOpen(false);
                 }}
-                className={`block w-full cursor-pointer border-b border-white/10 px-4 py-2.5 text-left text-[0.9rem] font-semibold last:border-b-0 hover:bg-pumpkin hover:text-black ${code === lang ? "bg-pumpkin text-black" : "text-fg"}`}
+                className={`block w-full cursor-pointer px-4 py-2.5 text-left text-[0.9rem] font-semibold whitespace-nowrap hover:bg-pumpkin hover:text-black ${code === lang ? "bg-pumpkin text-black" : "text-fg"}`}
               >
                 {languages[code]} ({languageCode(code)})
               </button>

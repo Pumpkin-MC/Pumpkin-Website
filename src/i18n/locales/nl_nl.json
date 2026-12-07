@@ -1,0 +1,988 @@
+{
+  "nav": {
+    "developers": "Ontwikkelaars",
+    "docs": "Documentatie",
+    "community": "Community",
+    "market": "Marktplaats",
+    "tracker": "Tracker",
+    "download": "Download",
+    "language": "Taal",
+    "menu": "Menu",
+    "main": "Hoofdmenu",
+    "docsTranslations": "Documentatie is ook beschikbaar in <de>Deutsch</de>, <ja>日本語</ja>, <nl>Nederlands</nl> en <pt>Português</pt>.",
+    "panels": {
+      "developers": {
+        "writePlugins": "Plugins schrijven",
+        "pickLanguage": "Kies een taal",
+        "hackServer": "Meebouwen aan de server",
+        "howPluginsWork": {
+          "label": "Hoe plugins werken",
+          "hint": "De API, de runtime, het verpakken."
+        },
+        "fromBukkit": {
+          "label": "Overstappen van Bukkit",
+          "hint": "Events, commando's en inventarissen in kaart gebracht."
+        },
+        "examples": {
+          "label": "Voorbeeldplugins",
+          "hint": "Klein, compleet, direct te kopiëren."
+        },
+        "contributing": {
+          "label": "Bijdragen",
+          "hint": "Installatie, stijl, hoe PR's worden beoordeeld."
+        },
+        "architecture": {
+          "label": "Architectuur",
+          "hint": "Hoe de server is opgebouwd."
+        },
+        "networking": {
+          "label": "Netwerken",
+          "hint": "Pakketten, authenticatie, MSMP."
+        },
+        "source": {
+          "label": "Broncode op GitHub",
+          "hint": "Issues, PR's, releases."
+        }
+      },
+      "docs": {
+        "runServer": "Een server draaien",
+        "configure": "Configureren",
+        "about": "Over",
+        "gettingStarted": {
+          "label": "Aan de slag",
+          "hint": "Downloaden, eerste start, eerste speler."
+        },
+        "migration": {
+          "label": "Overstappen van Paper of Spigot",
+          "hint": "Wat wel meegaat en wat niet."
+        },
+        "patchBukkit": {
+          "label": "PatchBukkit",
+          "hint": "Blijf je Bukkit- en Paper-plugins gebruiken."
+        },
+        "troubleshooting": {
+          "label": "Probleemoplossing",
+          "hint": "Veelvoorkomende problemen en wat ze betekenen."
+        },
+        "basicSettings": {
+          "label": "Basisinstellingen",
+          "hint": "Poort, MOTD, zichtafstand, whitelist."
+        },
+        "world": {
+          "label": "Wereld",
+          "hint": "Generatie, opslaan, spawn."
+        },
+        "bedrock": {
+          "label": "Bedrock-spelers",
+          "hint": "Laat Bedrock-clients verbinden."
+        },
+        "proxy": {
+          "label": "Achter een proxy",
+          "hint": "Velocity- en BungeeCord-forwarding."
+        },
+        "configReference": {
+          "label": "Elke configuratiesleutel",
+          "hint": "De volledige referentie."
+        },
+        "benchmarks": {
+          "label": "Benchmarks",
+          "hint": "Hoe de cijfers zijn gemeten."
+        },
+        "helping": {
+          "label": "Meehelpen",
+          "hint": "Manieren om bij te dragen zonder code."
+        }
+      },
+      "community": {
+        "talk": "Praat mee",
+        "follow": "Volg ons",
+        "discord": {
+          "label": "Discord",
+          "hint": "Hulp, dev-chat, aankondigingen."
+        },
+        "x": {
+          "label": "X",
+          "hint": "Korte updates."
+        },
+        "youtube": {
+          "label": "YouTube",
+          "hint": "Demo's en presentaties."
+        },
+        "blog": {
+          "label": "Blog",
+          "hint": "Release-opmerkingen en langere artikelen."
+        },
+        "stats": {
+          "label": "Statistieken",
+          "hint": "Servers die nu op Pumpkin draaien."
+        },
+        "parity": {
+          "label": "Vanilla-pariteit",
+          "hint": "Wat geïmplementeerd, gedeeltelijk of gepland is."
+        },
+        "contributors": {
+          "label": "Bijdragers",
+          "hint": "De mensen die Pumpkin bouwen."
+        },
+        "sponsor": {
+          "label": "Sponsoren",
+          "hint": "Sponsorniveaus en communityvoordelen."
+        }
+      }
+    }
+  },
+  "hero": {
+    "title": "Een Minecraft-server die opstart in <hl>5 ms.</hl>",
+    "benchTitle": "Opstarttijd",
+    "benchNote": "Dezelfde wereld, dezelfde machine, gemeten van start tot \"spelers kunnen verbinden\".",
+    "runAgain": "Opnieuw uitvoeren",
+    "loading": "laden",
+    "ready": "gereed",
+    "lede": "Pumpkin is een Minecraft-server geschreven in Rust. Geen Java om te installeren, één bestand om uit te voeren, Java- en Bedrock-spelers in dezelfde wereld.",
+    "download": "Download",
+    "docs": "Lees de documentatie",
+    "secondsUnit": "s"
+  },
+  "facts": {
+    "title": "Wat Pumpkin <hl>vandaag</hl> is",
+    "items": [
+      {
+        "big": "Geen JVM",
+        "lead": "Eén native uitvoerbaar bestand. Niets te installeren, geen flags om af te stellen, geen startscript.",
+        "rest": "Zet het in een map en start het."
+      },
+      {
+        "big": "~100 MB",
+        "lead": "Geheugen in ruststand met een geladen wereld.",
+        "rest": "Vanilla verbruikt al bijna 1,8 GB voordat er iemand is verbonden."
+      },
+      {
+        "big": "Alle cores",
+        "lead": "Vanaf de eerste commit geschreven voor parallel werk,",
+        "rest": "niet één hoofdthread met aangeplakte helpers."
+      },
+      {
+        "big": "Java + Bedrock",
+        "lead": "Beide edities spelen in dezelfde wereld.",
+        "rest": "Ingebouwd, geen proxy ervoor, geen plugin te installeren."
+      },
+      {
+        "big": "9 talen",
+        "lead": "Schrijf plugins in Rust, Kotlin, Python, Go, C#, C, D, Zig of TypeScript.",
+        "rest": "Eén API eronder, kies de taal die je al kent."
+      },
+      {
+        "big": "GPL-3.0",
+        "lead": "De hele server, geen basisversie met betaalde functies.",
+        "rest": "Lees het, fork het, gebruik het."
+      }
+    ],
+    "earlyTag": "Vroege ontwikkeling",
+    "earlyBody": "<b>Pumpkin is nog niet af.</b> Nog niet elk vanilla-mechanisme is aanwezig, werelden kunnen tussen versies kapotgaan en configuratiesleutels veranderen nog. Draai het eerst op een testserver, maak back-ups en <report>meld wat er stuk gaat</report>. De <docs>documentatie</docs> laat zien wat vandaag al werkt."
+  },
+  "checklist": {
+    "title": "Functie<hl>checklist</hl>",
+    "description": "Pumpkin naast Vanilla, Paper en Folia, zoals ze vandaag beschikbaar zijn. Markeringen met een stip hebben een toelichting.",
+    "feature": "Functie",
+    "support": {
+      "yes": "Ja",
+      "partial": "Deels",
+      "no": "Nee"
+    },
+    "noteLabel": "{status}, heeft een toelichting",
+    "items": {
+      "startup": {
+        "feature": "Start op in minder dan een seconde",
+        "detail": "Klaar voordat een JVM is opgewarmd.",
+        "notes": {
+          "1": "Vanilla moet wachten op het opstarten van de JVM en het laden van de wereld.",
+          "3": "Vaak trager dan Paper, omdat er meer moet worden geïnitialiseerd."
+        }
+      },
+      "idleCpu": {
+        "feature": "Laag CPU-gebruik in rust",
+        "detail": "Blijft rond nul wanneer niemand online is.",
+        "notes": {}
+      },
+      "memory": {
+        "feature": "Laag geheugengebruik",
+        "detail": "Ongeveer 100 MB met een geladen wereld.",
+        "notes": {}
+      },
+      "parallel": {
+        "feature": "Gebruikt elke core",
+        "detail": "Parallel ontworpen, niet één hoofdthread.",
+        "notes": {
+          "0": "Spellogica en achtergrondtaken draaien verspreid over threads, niet alleen het laden van chunks.",
+          "3": "Alleen het ticken gebeurt parallel."
+        }
+      },
+      "bukkitPlugins": {
+        "feature": "Bukkit- en Paper-plugins",
+        "detail": "In vroege fase, via PatchBukkit. Verwacht beperkingen.",
+        "notes": {
+          "0": "Pumpkin heeft zijn eigen API. Bukkit- en Paper-plugins kunnen draaien via PatchBukkit, wat nog in een vroeg stadium is.",
+          "2": "Native.",
+          "3": "Wisselend. Veel plugins moeten worden aangepast voor Folia's threading."
+        }
+      },
+      "editions": {
+        "feature": "Java- en Bedrock-spelers",
+        "detail": "Beide edities in één wereld, zonder proxy.",
+        "notes": {
+          "0": "Ingebouwd.",
+          "2": "Via een externe plugin zoals Geyser.",
+          "3": "Via externe plugins, en Folia's threading maakt de installatie lastiger."
+        }
+      },
+      "pluginLanguages": {
+        "feature": "Plugin-API in 9 talen",
+        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "notes": {}
+      },
+      "configuration": {
+        "feature": "Fijnmazige configuratie",
+        "detail": "Elk subsysteem heeft zijn eigen configuratiebestand.",
+        "notes": {}
+      },
+      "openSource": {
+        "feature": "Open source",
+        "detail": "GPL-3.0, de volledige server.",
+        "notes": {
+          "2": "Alleen de patches zijn open source.",
+          "3": "Alleen de patches zijn open source."
+        }
+      },
+      "worldFormats": {
+        "feature": "Meerdere wereldformaten",
+        "detail": "Anvil en efficiëntere alternatieven.",
+        "notes": {
+          "3": "Alleen Anvil."
+        }
+      },
+      "executable": {
+        "feature": "Eén uitvoerbaar bestand, geen Java",
+        "detail": "Downloaden, starten, klaar.",
+        "notes": {}
+      }
+    }
+  },
+  "pluginLanguages": {
+    "title": "Schrijf plugins in",
+    "market": "Of installeer er een via de Marktplaats"
+  },
+  "tryIt": {
+    "title": "Probeer het op een reservemachine.",
+    "body": "Het is één bestand. Draai het naast je huidige server, verbind er met een client mee en kijk wat werkt voor jouw wereld voordat je overstapt.",
+    "github": "Geef een ster op GitHub",
+    "contributors": "Ontmoet de bijdragers"
+  },
+  "tracker": {
+    "title": "Vanilla-<hl>pariteit</hl>",
+    "description": "Wat Pumpkin al net zo doet als vanilla, wat halverwege is en wat nog op de lijst staat.",
+    "overallProgress": "Totale voortgang",
+    "summary": "{count} items uit Pumpkin {commit} voor Minecraft {version}, {updated}",
+    "status": {
+      "done": "Geïmplementeerd",
+      "partial": "Gedeeltelijk",
+      "planned": "Gepland"
+    },
+    "progressLabel": "Verdeling van geïmplementeerde, gedeeltelijke en geplande items",
+    "issueState": {
+      "open": "open",
+      "closed": "gesloten",
+      "merged": "samengevoegd"
+    },
+    "source": "Bron",
+    "issuesAndPrs": "Issues en PR's",
+    "issues": "Issues",
+    "registered": "Geregistreerd",
+    "browseTitle": "Stuk voor <hl>stuk</hl>",
+    "browseDescription": "Kies een categorie en verfijn vervolgens op status of zoekterm.",
+    "category": "Categorie",
+    "statusLabel": "Status",
+    "any": "Alle",
+    "searchPlaceholder": "Zoek items, doelen, trefwoorden...",
+    "searchLabel": "Zoek items",
+    "showing": "{visible} van {total} {unit} weergegeven",
+    "trackingIssue": "Tracking-issue #{number}",
+    "collapseAll": "Alles inklappen",
+    "expandAll": "Alles uitklappen",
+    "empty": "Niets komt overeen met deze filters.",
+    "other": "Overig",
+    "sourceTag": "Uit de broncode",
+    "sourceBody": "<b>Waar de statussen vandaan komen.</b> Entiteiten, redstone, gevechten en wereld zijn handmatig gecontroleerd aan de hand van de tracking-issues van de beheerders. Blokken, voorwerpen en commando's komen uit de broncode: als Pumpkin er een bestand voor heeft, telt het als geïmplementeerd, en een TODO in dat bestand zet het terug naar gedeeltelijk. Niemand heeft het gedrag regel voor regel met vanilla vergeleken, dus groen betekent dat de code bestaat, niet dat elk randgeval overeenkomt. De hele lijst staat in één bestand. Pas <data>data.json</data> aan en open een pull request.",
+    "categories": {
+      "all": {
+        "label": "Alles",
+        "unit": "items",
+        "description": "Elk bijgehouden item in alle categorieën."
+      },
+      "entities": {
+        "label": "Entiteiten",
+        "unit": "entiteiten",
+        "description": "Alle 160 entiteitstypen in het 26.3-26.51-register, met broncodebeoordelingen waar beschikbaar. Aanwezigheid in het register alleen garandeert geen gedragspariteit."
+      },
+      "blocks": {
+        "label": "Blokken",
+        "unit": "blokgedragingen",
+        "description": "Blokgedragsbestanden gevonden in de serverbroncode, plus expliciet bijgehouden ontbrekende onderdelen. Bestandsdetectie is geen volledige vanilla-blokaudit."
+      },
+      "items": {
+        "label": "Voorwerpen",
+        "unit": "voorwerpgedragingen",
+        "description": "Voorwerpgedragsbestanden gevonden in de serverbroncode, plus geselecteerde gedeelde mechanismen. Bestandsdetectie is geen volledige vanilla-voorwerpaudit."
+      },
+      "commands": {
+        "label": "Commando's",
+        "unit": "commando's",
+        "description": "Samengesteld overzicht van Java-commando's en extra's van Pumpkin. Een overeenkomende bestandsnaam garandeert geen pariteit van commando's of aliassen."
+      },
+      "redstone": {
+        "label": "Redstone",
+        "unit": "componenten",
+        "description": "Overzicht van redstone-componenten en -mechanismen; beoordelingen vereisen een broncodebeoordeling."
+      },
+      "combat": {
+        "label": "Gevechten",
+        "unit": "mechanismen",
+        "description": "Overzicht van melee-, afstands- en schademechanismen; beoordelingen vereisen een broncodebeoordeling."
+      },
+      "world": {
+        "label": "Wereld",
+        "unit": "systemen",
+        "description": "Overzicht van opslag-, fysica- en wereldsystemen; beoordelingen vereisen een broncodebeoordeling."
+      }
+    },
+    "groups": {
+      "hostile": "Vijandig",
+      "boss": "Baas",
+      "passive": "Passief",
+      "villager": "Dorpeling",
+      "projectile": "Projectiel",
+      "vehicle": "Voertuig",
+      "decoration": "Decoratie",
+      "misc": "Diversen",
+      "blocks": "Blokken",
+      "fireSculk": "Vuur & Sculk",
+      "pistons": "Zuigers",
+      "plantsCrops": "Planten & Gewassen",
+      "redstone": "Redstone",
+      "toolsWeapons": "Gereedschap & Wapens",
+      "throwables": "Werpvoorwerpen",
+      "placeables": "Plaatsbaar",
+      "utility": "Hulpmiddelen",
+      "vanilla": "Vanilla",
+      "pumpkin": "Pumpkin",
+      "core": "Kern",
+      "powerSensors": "Stroom & Sensoren",
+      "logicTiming": "Logica & Timing",
+      "mechanisms": "Mechanismen",
+      "interactive": "Interactief",
+      "equipment": "Uitrusting",
+      "mechanics": "Mechanismen",
+      "persistence": "Opslag",
+      "logicPhysics": "Logica & Fysica"
+    }
+  },
+  "download": {
+    "title": "Download Pumpkin",
+    "lede": "Zelfstandig uitvoerbaar bestand. Geen Java nodig. Gewoon downloaden, starten en spelen.",
+    "pluginManager": "Op zoek naar de pluginbeheerder?",
+    "installPpm": "Installeer ppm (Pumpkin Package Manager) ↓",
+    "channel": "Releasekanaal",
+    "channels": {
+      "stable": "Stabiel",
+      "nightly": "Nightly"
+    },
+    "nightlyWarning": "Nightly-builds komen rechtstreeks uit recente commits en slaan het releaseproces over. Verwacht bugs en maak eerst een back-up van je wereld.",
+    "generated": "Gegenereerd op {date}.",
+    "detected": "Gedetecteerd op dit apparaat",
+    "mostCommon": "Meest gebruikte download",
+    "downloadFor": "Download voor {system}",
+    "downloadNightlyFor": "Download nightly voor {system}",
+    "allFiles": "Alle bestanden",
+    "releaseNotes": "Release-opmerkingen",
+    "nightlyRelease": "Nightly-releasepagina",
+    "olderVersions": "Oudere versies",
+    "allReleases": "Alle releases",
+    "releaseFiles": "Releasebestanden",
+    "system": "Systeem",
+    "architecture": "Architectuur",
+    "file": "Bestand",
+    "download": "Download",
+    "thisDevice": "Dit apparaat",
+    "downloadFile": "Download {file}",
+    "downloadNightlyFile": "Download nightly {file}",
+    "signing": "Releases zijn digitaal ondertekend met SignPath. Gratis code-ondertekening aangeboden door <signpath>SignPath.io</signpath>, certificaat door <foundation>SignPath Foundation</foundation>.",
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd",
+    "copyInstall": "Kopieer installatiecommando",
+    "copiedInstall": "Installatiecommando gekopieerd",
+    "copyPpmInstall": "Kopieer ppm-installatiecommando",
+    "copiedPpmInstall": "ppm-installatiecommando gekopieerd",
+    "installHint": "Voor macOS, Linux en andere Unix-achtige systemen. Installeert in <code>./pumpkin-server</code>.",
+    "ppmInstallHint": "Voert <code>ppm self-install</code> uit om het uitvoerbare bestand automatisch te installeren in <code>~/.local/bin</code> (of <code>/usr/local/bin</code>).",
+    "ppm": {
+      "eyebrow": "Officiële pakketbeheerder",
+      "title": "Pumpkin Package Manager (ppm)",
+      "github": "GitHub-repository",
+      "marketplace": "Marktplaats",
+      "description": "<ppm>ppm</ppm> is de officiële CLI-tool en pakketbeheerder voor Pumpkin Minecraft-serverplugins. Zoek en installeer WebAssembly-plugins van de marktplaats, houd ze up-to-date of zet nieuwe pluginprojecten op met een interactieve wizard.",
+      "search": "Zoek plugins op de marktplaats op trefwoord of categorie",
+      "install": "Download en installeer .wasm-plugin op de server",
+      "new": "Zet een nieuwe plugin op in Rust, Python, Go, enz.",
+      "standalone": "Zelfstandige binaries:",
+      "allReleases": "Alle ppm-releases →"
+    },
+    "afterDownloading": "Na het downloaden",
+    "steps": [
+      {
+        "title": "Download het bestand",
+        "body": "Download het bestand voor jouw systeem hierboven, of gebruik het installatiescript op macOS en Linux. Het is één uitvoerbaar bestand, er is geen installatieprogramma en je hoeft geen Java in te stellen."
+      },
+      {
+        "title": "Start het",
+        "body": "Dubbelklik op het uitvoerbare bestand of start het vanuit een terminal. Een paar milliseconden later draait je server."
+      },
+      {
+        "title": "Verbind",
+        "body": "Java Edition-spelers verbinden op poort <code>25565</code>, Bedrock Edition-spelers op poort <code>19132</code>. Beiden kunnen in dezelfde wereld spelen."
+      },
+      {
+        "title": "Configureer",
+        "body": "Bekijk de <docs>configuratiedocumentatie</docs> voor elke optie, of vraag op <discord>Discord</discord> als iets niet start."
+      },
+      {
+        "title": "Voeg plugins toe",
+        "body": "Beheer WebAssembly-plugins met de officiële pakketbeheerder. Installeer met <ppm>ppm</ppm> of blader door communitycreaties op de <market>Marktplaats</market>."
+      }
+    ],
+    "quickStart": "Snelstartgids",
+    "discordHelp": "Vraag hulp op Discord",
+    "terminal": {
+      "label": "Geanimeerde opstartdemo van Pumpkin",
+      "running": "actief",
+      "idle": "in rust"
+    }
+  },
+  "developers": {
+    "hero": {
+      "overline": "Geen NMS. Geen reflectie. Geen versiespecifieke hacks.",
+      "title": "Bouw plugins zonder gedoe",
+      "description": "Gewoon schone, type-veilige API's. Schrijf in de taal die je al gebruikt, en Pumpkin laadt het resultaat als een WebAssembly-plugin.",
+      "docs": "Plugindocumentatie",
+      "source": "Broncode op GitHub"
+    },
+    "picker": {
+      "title": "Kies je taal",
+      "language": "Plugintaal",
+      "firstStep": "Eerste stap van {count} in de {language}-gids.",
+      "noGuide": "{language} heeft nog geen geschreven gids.",
+      "open": "Open de gids"
+    },
+    "comparison": {
+      "title": "Dezelfde functie, <hl>twee API's</hl>",
+      "description": "Stuur een welkomstbericht en vraag vervolgens om bevestiging met een Java-dialoog of een Bedrock-formulier. Op Spigot betekent dat reflectie in NMS en een tweede plugin. Op Pumpkin is het één aftakking.",
+      "api": "Kies een API",
+      "reflectionCalls": "{count} reflectie-aanroepen",
+      "spigot": {
+        "badge": "Spigot + Reflection NMS + Geyser API (Java)",
+        "facts": [
+          "Vereist de Geyser API",
+          "Gaat kapot bij versie-updates"
+        ]
+      },
+      "pumpkin": {
+        "badge": "Pumpkin Native API (Rust)",
+        "facts": [
+          "Geen extra afhankelijkheden",
+          "Gecontroleerd tijdens het compileren"
+        ]
+      }
+    },
+    "featuresTitle": "Wat de API je biedt",
+    "features": [
+      {
+        "title": "Elke speler, één plugin",
+        "body": "Native Java + Bedrock-ondersteuning. Multiversie ingebouwd.",
+        "rest": "Schrijf één keer, bereik iedereen."
+      },
+      {
+        "title": "Getypte commando's en events",
+        "body": "Registreer commando's en koppel getypte pluginevents",
+        "rest": "zonder reflectie, NMS of versiespecifieke hacks."
+      },
+      {
+        "title": "Standaard asynchroon",
+        "body": "Gebouwd op Tokio. Geen knelpunt op de hoofdthread.",
+        "rest": "Zware taken laten de server niet vastlopen."
+      },
+      {
+        "title": "Geheugenveilig",
+        "body": "Garanties van Rust.",
+        "rest": "Geen null pointers, geen geheugenlekken, geen data races."
+      }
+    ],
+    "quickStart": {
+      "title": "Snel <hl>aan de slag</hl>",
+      "description": "Kies een taal. Elke gids gaat van een lege map naar een pluginbestand dat Pumpkin kan laden.",
+      "walkthrough": "De volledige handleiding staat in <docs>{documentation}</docs>."
+    },
+    "ready": {
+      "title": "Klaar om te bouwen?",
+      "description": "De documentatie behandelt events, commando's en de rest van de API. Op Discord kun je terecht als iets er niet in staat.",
+      "getStarted": "Aan de slag",
+      "discord": "Vraag op Discord"
+    },
+    "guides": {
+      "terminal": "Terminal",
+      "projectLayout": "Projectstructuur",
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd",
+      "copyCommand": "Kopieer commando",
+      "copiedCommand": "Commando gekopieerd",
+      "copyLabel": "Kopieer {label}",
+      "copiedLabel": "{label} gekopieerd",
+      "firstSteps": {
+        "c": "Begin met het downloaden van de <sdk>wasi-sdk</sdk> en compileer vervolgens met de bijbehorende clang.",
+        "d": "Installeer <ldc>LDC</ldc> 1.43 of hoger met het pakket addon-wasi, plus <dub>DUB</dub>.",
+        "typescript": "Nog geen geschreven gids. De API staat in <api>pumpkin-api-ts</api>."
+      },
+      "rust": {
+        "docsLabel": "de Rust-documentatie",
+        "steps": {
+          "create": "Een nieuw project aanmaken",
+          "toolchain": "De toolchain installeren",
+          "crate": "Een nieuwe crate initialiseren",
+          "configure": "De crate configureren"
+        },
+        "text": {
+          "build": "Pumpkin-plugins gebruiken het Cargo-buildsysteem.",
+          "template": "De volledige code voor deze plugin is beschikbaar als <template>sjabloon op GitHub</template>.",
+          "target": "Voordat we een plugin kunnen compileren, moet het doel <code>wasm32-wasip2</code> geïnstalleerd zijn. Je installeert dit doel met:",
+          "folder": "Eerst maken we een nieuwe projectmap aan. Dat doe je door dit commando uit te voeren in de map die je hebt aangemaakt:",
+          "cargo": "Maak daarna een nieuwe map aan met de naam <code>.cargo</code> en voeg daarin een bestand <code>config.toml</code> toe met de volgende inhoud:",
+          "tree": "Alles bij elkaar zou je nieuwe mappenstructuur er zo uit moeten zien:",
+          "cdylib": "Omdat Pumpkin-plugins tijdens uitvoering als dynamische bibliotheken worden geladen, moeten we Cargo vertellen deze crate als zodanig te bouwen.",
+          "deps": "Vervolgens voegen we enkele basisafhankelijkheden toe. Omdat Pumpkin nog in vroege ontwikkeling is, staan de interne crates niet op crates.io, dus vertellen we Cargo om ze rechtstreeks van GitHub te downloaden."
+        }
+      },
+      "python": {
+        "docsLabel": "de Python-documentatie",
+        "steps": {
+          "install": "Installatie",
+          "create": "Je eerste plugin maken",
+          "build": "De plugin bouwen"
+        },
+        "text": {
+          "install": "Installeer eerst de bibliotheek <code>pumpkin-api-py</code>:",
+          "file": "Maak een bestand aan met de naam <code>main.py</code> en voeg de volgende inhoud toe:",
+          "build": "Bouw je plugin tot een WebAssembly-component met de meegeleverde buildtool:",
+          "output": "Dit genereert een <code>my_plugin.wasm</code>-bestand dat je in de plugins-map van je Pumpkin-server kunt plaatsen."
+        }
+      },
+      "csharp": {
+        "docsLabel": "de C#-documentatie",
+        "steps": {
+          "install": "Installatie",
+          "create": "Je eerste plugin maken",
+          "build": "De plugin bouwen"
+        },
+        "text": {
+          "sdk": "Je hebt de <code>.NET SDK</code> en de WASI-workload nodig om C#-plugins voor Pumpkin te compileren.",
+          "library": "Maak een nieuwe class library aan en voeg de volgende code toe:",
+          "build": "Compileer de plugin naar WebAssembly met de WASI-runtime-identifier:",
+          "output": "Dit genereert een <code>.wasm</code>-bestand in je uitvoermap dat door Pumpkin kan worden geladen."
+        }
+      },
+      "c": {
+        "docsLabel": "de GitHub-repository",
+        "steps": {
+          "install": "Installatie",
+          "create": "Je eerste plugin maken",
+          "build": "De plugin bouwen"
+        },
+        "text": {
+          "sdk": "Je hebt de <code>wasi-sdk</code> nodig om C/C++-plugins voor Pumpkin te compileren. Download de nieuwste release uit de <sdk>wasi-sdk-repository</sdk>.",
+          "repo": "De volledige code voor deze plugin staat in de <repo>pumpkin-api-c-repository</repo>.",
+          "file": "Maak een bestand aan met de naam <code>main.c</code> en voeg de volgende inhoud toe:",
+          "clang": "Gebruik <code>clang</code> uit de <code>wasi-sdk</code> om deze plugin te compileren naar een WebAssembly-component:",
+          "output": "Dit genereert een <code>my_plugin.wasm</code>-bestand dat door Pumpkin kan worden geladen."
+        }
+      },
+      "go": {
+        "docsLabel": "de Go-documentatie",
+        "steps": {
+          "install": "Installatie",
+          "create": "Je eerste plugin maken",
+          "build": "De plugin bouwen"
+        },
+        "text": {
+          "tools": "Je hebt <go>Go 1.23 of hoger</go> en <code>tinygo</code> nodig om Go-plugins voor Pumpkin te compileren.",
+          "file": "Maak een bestand aan met de naam <code>main.go</code> en voeg de volgende inhoud toe:",
+          "build": "Compileer de plugin naar WebAssembly met <code>tinygo</code>:",
+          "output": "Dit genereert een <code>my_plugin.wasm</code>-bestand dat door Pumpkin kan worden geladen."
+        }
+      },
+      "kotlin": {
+        "docsLabel": "de Kotlin-documentatie",
+        "steps": {
+          "install": "Installatie",
+          "create": "Je eerste plugin maken",
+          "build": "De plugin bouwen"
+        },
+        "text": {
+          "needs": "Je moet een aantal onderdelen geïnstalleerd hebben.",
+          "rust": "Rust (alleen de standaard/host-toolchain)",
+          "wasmTools": "wasm-tools",
+          "make": "<code>make</code> (bijv. <make>GNU Make</make>)",
+          "template": "In tegenstelling tot de meeste andere API's is dit eigenlijk een sjabloon. Kloon het en hernoem het.",
+          "rename": "Pas daarna <code>rootProject.name</code> in <code>settings.gradle.kts</code> en <code>PROJECT_NAME</code> in <code>Makefile</code> aan. Beide moeten overeenkomen. De naam die je het project geeft wordt de bestandsnaam van de gegenereerde Wasm.",
+          "prepared": "Het sjabloon bevat al voorbereide code. <code>src/wasmWasiMain/kotlin/plugin/Plugin.kt</code> bevat:",
+          "makeCommand": "Compileer de plugin naar WebAssembly door de <code>Makefile</code> uit te voeren:",
+          "slow": "De eerste keer duurt dit even omdat er enkele Rust-afhankelijkheden vanuit de broncode worden gebouwd.",
+          "output": "Zodra het klaar is, verschijnt <code>my_kotlin_plugin.wasm</code> (of hoe je Gradle-project ook heet) in <code>build</code>, klaar om in Pumpkin te laden."
+        }
+      },
+      "d": {
+        "docsLabel": "de D-documentatie",
+        "steps": {
+          "install": "Installatie",
+          "create": "Je eerste plugin maken",
+          "build": "De plugin bouwen"
+        },
+        "text": {
+          "needs": "Je hebt <ldc>LDC</ldc> 1.43 of hoger met het geïnstalleerde pakket <code>addon-wasi</code> nodig, plus <dub>DUB</dub>.",
+          "package": "De bindings komen uit het pakket <api>pumpkin-api-d</api>. Declareer dit in een <code>dub.json</code> naast je plugin:",
+          "source": "Plaats vervolgens de plugin zelf in <code>source/app.d</code>:",
+          "dub": "Compileer de plugin met DUB naar een WebAssembly-component gericht op <code>wasm32-wasip2</code>:",
+          "output": "<code>my-d-plugin.wasm</code> verschijnt in de hoofdmap van het project, klaar om in Pumpkin te laden."
+        }
+      },
+      "zig": {
+        "docsLabel": "de Zig-documentatie",
+        "steps": {
+          "install": "Het project instellen",
+          "create": "Je eerste plugin maken",
+          "build": "De plugin bouwen"
+        },
+        "text": {
+          "needs": "Je hebt <zig>Zig</zig> 0.16.0 of hoger en <tools>wasm-tools</tools> in je <code>PATH</code> nodig.",
+          "fetch": "Haal het pakket <api>pumpkin-api-zig</api> op en voeg het toe als afhankelijkheid:",
+          "buildFile": "Maak een bestand <code>build.zig</code> aan in de hoofdmap van je project:",
+          "source": "Plaats de broncode van je plugin in <code>src/main.zig</code>:",
+          "build": "Compileer de plugin naar een WebAssembly-component:",
+          "output": "Dit produceert <code>zig-out/my-zig-plugin.wasm</code>, klaar om in Pumpkin te worden geladen."
+        }
+      },
+      "typescript": {
+        "docsLabel": "de pumpkin-api-ts-repository",
+        "intro": "Er is nog geen geschreven snelstartgids voor TypeScript. De API en installatie-instructies staan in de <repo>pumpkin-api-ts-repository</repo>."
+      }
+    }
+  },
+  "sponsor": {
+    "title": "Sponsoren",
+    "description": "Word partner van Pumpkin. Kies een sponsorpakket voor vermelding in de credits, communityvoordelen of zakelijke merkvermelding.",
+    "manage": "Sponsorschap beheren →",
+    "community": {
+      "title": "Community-supporterniveaus",
+      "description": "Maandelijks lidmaatschap met digitale voordelen en vermelding in het overzicht."
+    },
+    "perMonth": "per maand",
+    "monthlyPrice": "{amount} / maand",
+    "selectTier": "Kies niveau",
+    "selectTierLabel": "Kies het niveau {tier} voor {amount} per maand",
+    "tiers": {
+      "bronze": "Brons",
+      "silver": "Zilver",
+      "gold": "Goud",
+      "platinum": "Platina",
+      "titanium": "Titanium",
+      "diamond": "Diamant",
+      "corporateBronze": "Zakelijk Brons",
+      "corporateSilver": "Zakelijk Zilver",
+      "corporateGold": "Zakelijk Goud",
+      "corporatePlatinum": "Zakelijk Platina"
+    },
+    "monthlyPerks": {
+      "bronze": "Vermelding in credits & Discord-rol",
+      "silver": "Vermelding in credits, link & Discord-rol",
+      "gold": "Gouden credits, link & Discord-rol",
+      "platinum": "Prioriteit in credits, avatar & link",
+      "titanium": "Uitgelichte credits, avatar & link",
+      "diamond": "Topniveau credits, avatar & link"
+    },
+    "corporate": {
+      "title": "Zakelijke sponsoring",
+      "description": "Promoot je bedrijf, hostingdienst of ontwikkelaarstools met logoplaatsing en uitgaande links in onze credits.",
+      "select": "Kies pakket",
+      "selectLabel": "Kies het pakket {tier} voor {amount} per maand"
+    },
+    "corporatePerks": {
+      "corporateBronze": "Logo & link in credits",
+      "corporateSilver": "Prioriteitslogo & link in credits",
+      "corporateGold": "Uitgelicht logo & link in credits",
+      "corporatePlatinum": "Topniveau logo & link in credits"
+    },
+    "partners": {
+      "title": "Partners & Sponsors",
+      "description": "Deze bedrijven en communityleden ondersteunen actief de ontwikkeling van Pumpkin.",
+      "list": "Sponsorlijst",
+      "active": "Actief",
+      "past": "Voormalige sponsors",
+      "private": "Privésponsor",
+      "loadError": "Kan momenteel geen sponsors van de server laden. Probeer het later opnieuw.",
+      "loading": "Sponsors laden...",
+      "noCurrent": "Nog geen huidige sponsors. Jij kunt de eerste zijn.",
+      "noPast": "Geen voormalige sponsors."
+    },
+    "terms": {
+      "title": "Verkoopvoorwaarden, facturering & leveringsbeleid",
+      "digital": "<b>Digitale levering:</b> Digitale voordelen—waaronder Discord-supporterrollen, vermeldingen op de website en plaatsingen van bedrijfslogo's en links—worden digitaal toegekend na een geslaagde betaling. Als je digitale voordelen handmatige instelling of Discord-synchronisatie vereisen, wordt de toegang binnen 24 uur bevestigd.",
+      "corporate": "<b>Richtlijnen voor zakelijke sponsoring:</b> Zakelijke sponsorpakketten omvatten logoplaatsing en uitgaande links in de credits op pumpkinmc.org. Alle merkmaterialen en links worden gecontroleerd op onze communityrichtlijnen. Pumpkin behoudt zich het recht voor om materiaal te weigeren of aanpassing te vragen als het deze normen schendt.",
+      "billing": "<b>Facturering & opzegging:</b> Maandelijkse sponsorschappen worden periodiek gefactureerd en kunnen op elk moment worden gewijzigd of opgezegd via het <portal>Stripe-klantenportaal</portal>. Opzeggingen gaan in aan het einde van de lopende factureringsperiode.",
+      "refund": "<b>Restitutiebeleid:</b> Vanwege de directe levering van digitale voordelen, communityrollen en vermeldingen zijn betalingen na activering niet restitueerbaar, behalve waar wettelijk verplicht.",
+      "signing": "<b>Code-ondertekening:</b> Gratis code-ondertekening aangeboden door <signpath>SignPath.io</signpath>, certificaat door <foundation>SignPath Foundation</foundation>. Pumpkin-releases worden digitaal ondertekend met SignPath."
+    }
+  },
+  "contributors": {
+    "title": "Gebouwd door zijn bijdragers",
+    "description": "Pumpkin wordt gebouwd door een geweldige community van open-sourcebijdragers. Elke commit hieronder is iemands vrije tijd.",
+    "contributors": "bijdragers",
+    "commits": "commits",
+    "contributorLabel": "{name}, {count} commits",
+    "mostCommits": "Meeste commits",
+    "everyoneElse": "Alle anderen",
+    "people": "{count} personen",
+    "loading": "Bijdragers laden...",
+    "loadError": "Kan bijdragers niet laden. Probeer het later opnieuw.",
+    "rateLimitReset": "Limiet van de GitHub API bereikt. Reset om {time}. Probeer het later opnieuw.",
+    "rateLimitSoon": "Limiet van de GitHub API bereikt. Reset binnenkort. Probeer het later opnieuw.",
+    "fullList": "De volledige lijst staat altijd op <github>GitHub</github>.",
+    "contributeTitle": "Wil je bijdragen?",
+    "contributeDescription": "Sluit je aan bij onze community en help mee de snelste Minecraft-server ooit te bouwen.",
+    "guide": "Bijdragegids",
+    "github": "Bekijk op GitHub",
+    "discord": "Word lid van Discord"
+  },
+  "stats": {
+    "live": "Live telemetrie",
+    "title": "Ecosysteemtelemetrie",
+    "description": "Realtime netwerktelemetrie, wereldwijde spreiding van nodes, hardware-infrastructuur en statistieken van communityservers over Pumpkin- en Vine-installaties.",
+    "timeRange": "Tijdsbereik",
+    "lastPolled": "Laatst bijgewerkt",
+    "connecting": "verbinden...",
+    "refresh": "Vernieuwen",
+    "apiDocs": "API-docs",
+    "unavailable": "Telemetrie is momenteel niet bereikbaar. De pagina probeert het elke minuut opnieuw.",
+    "loading": "Laden...",
+    "ranges": {
+      "24h": {
+        "label": "24U",
+        "long": "afgelopen 24 uur"
+      },
+      "7d": {
+        "label": "7D",
+        "long": "afgelopen 7 dagen"
+      },
+      "30d": {
+        "label": "30D",
+        "long": "afgelopen 30 dagen"
+      },
+      "90d": {
+        "label": "90D",
+        "long": "afgelopen 90 dagen"
+      },
+      "all": {
+        "label": "Alles",
+        "long": "alle tijd"
+      }
+    },
+    "kpi": {
+      "activeServers": "Actieve servers · {range}",
+      "peakPlayers": "Piek spelers · {range}",
+      "liveNow": "{count} nu live · Pumpkin {pumpkin} · Vine {vine}",
+      "onlineNow": "{count} nu online",
+      "countries": "Landen",
+      "mostServers": "Meeste servers in {country}",
+      "plugins": "Bijgehouden plugins",
+      "mostUsed": "Meest gebruikt: {plugin}"
+    },
+    "activity": {
+      "title": "Activiteit in de tijd",
+      "description": "Gelijktijdige spelers en online servers, {range}.",
+      "metric": "Metriek",
+      "noData": "Geen trendgegevens voor telemetrie beschikbaar.",
+      "showTable": "Gegevenstabel tonen",
+      "hideTable": "Gegevenstabel verbergen",
+      "time": "Tijd",
+      "chartLabel": "{series}, {range}. Gebruik de pijltoetsen om waarden te lezen.",
+      "seriesJoiner": " en "
+    },
+    "series": {
+      "onlinePlayers": "Spelers online",
+      "peakPlayers": "Piek spelers",
+      "pumpkinServers": "Pumpkin-servers",
+      "vineServers": "Vine-servers"
+    },
+    "summary": {
+      "peak": "Piek",
+      "average": "Gemiddelde",
+      "low": "Laagste",
+      "latest": "Laatste"
+    },
+    "metrics": {
+      "players": "Spelers",
+      "servers": "Servers"
+    },
+    "map": {
+      "title": "Waar servers draaien",
+      "description": "Geografische verdeling van actieve servers en spelersverkeer. Klik op een land om het in de lijst te vinden.",
+      "metric": "Kaartmetriek",
+      "fewer": "Minder",
+      "moreServers": "Meer servers",
+      "morePlayers": "Meer spelers",
+      "topLocation": "Toplocatie",
+      "regions": "Regio's",
+      "reportedPlayers": "Gerapporteerde spelers",
+      "playersPerServer": "Spelers per server",
+      "loading": "Kaart laden...",
+      "error": "De kaart kon niet worden geladen.",
+      "tooltip": "{servers} servers · {players} spelers",
+      "noReporting": "Geen rapporterende servers"
+    },
+    "geoDetail": "{servers} servers · {players} spelers",
+    "countries": {
+      "title": "Landen",
+      "description": "Servers en spelersverkeer per hostland.",
+      "sort": "Sorteer landen op",
+      "empty": "Geen geolocatiegegevens gerapporteerd."
+    },
+    "plugins": {
+      "title": "Populaire plugins",
+      "description": "Meest gebruikte plugins op rapporterende servers.",
+      "empty": "Geen plugintelemetrie gerapporteerd.",
+      "detail": "{count} servers · {percent}"
+    },
+    "players": {
+      "title": "Spelers",
+      "description": "Verhouding online-modus van servers en anonieme verdeling van spelerclients opgeteld over rapporterende servers.",
+      "breakdown": "Verdeling van spelers",
+      "edition": "Java / Bedrock",
+      "editionDescription": "Java Edition- vs. Bedrock Edition-clients opgeteld over actieve servers.",
+      "online": "Online-modus",
+      "onlineDescription": "Mojang- en Xbox Live-authenticatie vs. offline- of proxymodus op actieve servers.",
+      "view": "Zichtafstand",
+      "viewDescription": "Door verbonden spelers ingestelde chunk-renderafstanden.",
+      "empty": "Nog geen gegevens gerapporteerd.",
+      "clientBrands": "Clientmerken",
+      "clientBrandsDescription": "Minecraft-launchers en modloaders gerapporteerd door verbonden clients.",
+      "clientBrandsEmpty": "Nog geen gegevens over clientmerken gerapporteerd.",
+      "locales": "Spelertalen",
+      "localesDescription": "Voorkeurstalen ingesteld door verbonden spelers.",
+      "localesEmpty": "Nog geen gegevens over spelertalen gerapporteerd."
+    },
+    "systems": {
+      "title": "Systemen & hardware",
+      "description": "Besturingssystemen, CPU-architecturen, softwareversies en geheugengebruik gerapporteerd door serverhosts.",
+      "os": "Besturingssystemen",
+      "arch": "CPU-architectuur",
+      "software": "Softwareversies",
+      "minecraft": "Minecraft-versies",
+      "serverMemory": "Toegewezen servergeheugen",
+      "hostMemory": "Geheugen van hostmachine",
+      "pluginLanguages": "Plugintalen",
+      "pluginLanguagesDescription": "Bindingtalen gebruikt door actieve plugins op rapporterende servers.",
+      "pluginLanguagesEmpty": "Geen gegevens over plugintalen gerapporteerd.",
+      "cpus": "Server-CPU's",
+      "cpusDescription": "De meest gerapporteerde processors.",
+      "empty": "Geen gegevens gerapporteerd.",
+      "rustNative": "Rust (Native)"
+    },
+    "distribution": {
+      "showLess": "Minder tonen",
+      "showMore": "Toon nog {count}"
+    },
+    "privacy": {
+      "title": "Privacyvriendelijke open telemetrie",
+      "body": "Telemetrie van Pumpkin en Vine is volledig transparant, niet-identificerend en gericht op privacy. We verzamelen geaggregeerde systeemstatistieken (OS, CPU-architectuur, geheugenbereik, softwareversies, authenticatiemodus en anonieme spelerclientinstellingen zonder gebruikersnamen, IP-adressen of ruwe UUID's) om prestaties te benchmarken, multithreading te optimaliseren en compatibiliteit met Minecraft-versies te prioriteren. Lees onze <docs>documentatie voor de Telemetrie-API</docs> of bekijk de telemetriemodules in onze <github>GitHub-repository</github> voor meer informatie of eigen integraties."
+    }
+  },
+  "notFound": {
+    "title": "Deze pagina bestaat niet.",
+    "description": "De link is mogelijk verouderd, of de pagina is verplaatst toen de site werd vernieuwd. Dit zijn de plekken waar de meeste mensen naar zoeken.",
+    "home": "Terug naar de startpagina",
+    "download": "Download Pumpkin",
+    "docs": "Lees de documentatie"
+  },
+  "metadata": {
+    "home": {
+      "title": "Pumpkin - Razendsnelle Minecraft-server",
+      "description": "Pumpkin: de snelste, meest efficiënte Minecraft-serversoftware. Geschreven in Rust."
+    },
+    "download": {
+      "title": "Download Pumpkin - Razendsnelle Minecraft-server",
+      "description": "Download de nieuwste versie van Pumpkin, de snelste Minecraft-server."
+    },
+    "developers": {
+      "title": "Voor ontwikkelaars - Pumpkin",
+      "description": "Waarom ontwikkelaars graag op Pumpkin bouwen. Getypte commando's, aanpasbare events, Java + Bedrock-ondersteuning en meer."
+    },
+    "sponsor": {
+      "title": "Sponsoren - Pumpkin",
+      "description": "Word sponsor om de ontwikkeling van Pumpkin te ondersteunen en communityvoordelen en merkvermelding te ontvangen."
+    },
+    "contributors": {
+      "title": "Bijdragers - Pumpkin",
+      "description": "Ontmoet de geweldige mensen die bijdragen aan Pumpkin, de snelste Minecraft-server."
+    },
+    "stats": {
+      "title": "Telemetrie & Statistieken - Pumpkin",
+      "description": "Live ecosysteemtelemetrie, serverstatus, hardwareverdeling, wereldkaart en communitystatistieken voor Pumpkin en Vine."
+    },
+    "tracker": {
+      "title": "Vanilla-pariteit - Pumpkin",
+      "description": "Hoe dicht Pumpkin bij vanilla staat: welke entiteiten, blokken, voorwerpen en commando's geïmplementeerd zijn, welke gedeeltelijk zijn en welke nog op de lijst staan."
+    },
+    "notFound": {
+      "title": "Pagina niet gevonden - Pumpkin",
+      "description": "Deze pagina bestaat niet op pumpkinmc.org."
+    }
+  },
+  "footer": {
+    "description": "Een Minecraft-server geschreven in Rust. Snel te starten, licht om te draaien, vrij om aan te passen.",
+    "useIt": {
+      "heading": "Gebruik het",
+      "gettingStarted": "Aan de slag",
+      "configuration": "Configuratie",
+      "troubleshooting": "Probleemoplossing"
+    },
+    "buildOnIt": {
+      "heading": "Bouw erop verder",
+      "pluginDocs": "Plugindocumentatie",
+      "developers": "Voor ontwikkelaars",
+      "examples": "Voorbeelden",
+      "contributing": "Bijdragen"
+    },
+    "follow": {
+      "heading": "Volg",
+      "blog": "Blog",
+      "stats": "Statistieken",
+      "parity": "Vanilla-pariteit",
+      "benchmarks": "Benchmarks",
+      "sponsorship": "Sponsoren"
+    },
+    "project": {
+      "heading": "Project",
+      "releases": "Releases",
+      "reportBug": "Meld een bug",
+      "contributors": "Bijdragers",
+      "license": "Licentie",
+      "repositories": "Alle repositories"
+    },
+    "credit": "Met ❤️ gemaakt door <purdze>purdze</purdze>, <megalith>MegalithOfficial</megalith> en bijdragers · GPL-3.0",
+    "disclaimer": "Geen officieel Minecraft-product. Niet goedgekeurd door of verbonden aan Mojang of Microsoft."
+  }
+}

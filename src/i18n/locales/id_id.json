@@ -1,0 +1,988 @@
+{
+  "nav": {
+    "developers": "Pengembang",
+    "docs": "Dokumentasi",
+    "community": "Komunitas",
+    "market": "Pasar",
+    "tracker": "Pelacak",
+    "download": "Unduh",
+    "language": "Bahasa",
+    "menu": "Menu",
+    "main": "Utama",
+    "docsTranslations": "Dokumentasi juga tersedia dalam bahasa <de>Deutsch</de>, <ja>日本語</ja>, <nl>Nederlands</nl> dan <pt>Português</pt>.",
+    "panels": {
+      "developers": {
+        "writePlugins": "Tulis plugin",
+        "pickLanguage": "Pilih bahasa",
+        "hackServer": "Kembangkan server",
+        "howPluginsWork": {
+          "label": "Cara kerja plugin",
+          "hint": "API, runtime, dan pengemasan."
+        },
+        "fromBukkit": {
+          "label": "Beralih dari Bukkit",
+          "hint": "Pemetaan event, perintah, dan inventaris."
+        },
+        "examples": {
+          "label": "Contoh plugin",
+          "hint": "Ringkas, lengkap, siap disalin."
+        },
+        "contributing": {
+          "label": "Berkontribusi",
+          "hint": "Penyiapan, gaya kode, cara PR ditinjau."
+        },
+        "architecture": {
+          "label": "Arsitektur",
+          "hint": "Bagaimana server ini dibangun."
+        },
+        "networking": {
+          "label": "Jaringan",
+          "hint": "Paket, autentikasi, MSMP."
+        },
+        "source": {
+          "label": "Kode sumber di GitHub",
+          "hint": "Issue, PR, rilis."
+        }
+      },
+      "docs": {
+        "runServer": "Jalankan server",
+        "configure": "Konfigurasi",
+        "about": "Tentang",
+        "gettingStarted": {
+          "label": "Memulai",
+          "hint": "Unduh, jalankan pertama kali, pemain pertama."
+        },
+        "migration": {
+          "label": "Pindah dari Paper atau Spigot",
+          "hint": "Apa yang terbawa dan apa yang tidak."
+        },
+        "patchBukkit": {
+          "label": "PatchBukkit",
+          "hint": "Tetap jalankan plugin Bukkit dan Paper Anda."
+        },
+        "troubleshooting": {
+          "label": "Pemecahan masalah",
+          "hint": "Masalah umum dan artinya."
+        },
+        "basicSettings": {
+          "label": "Pengaturan dasar",
+          "hint": "Port, MOTD, jarak pandang, whitelist."
+        },
+        "world": {
+          "label": "Dunia",
+          "hint": "Generasi, penyimpanan, spawn."
+        },
+        "bedrock": {
+          "label": "Pemain Bedrock",
+          "hint": "Izinkan klien Bedrock bergabung."
+        },
+        "proxy": {
+          "label": "Di balik proxy",
+          "hint": "Penerusan Velocity dan BungeeCord."
+        },
+        "configReference": {
+          "label": "Semua kunci konfigurasi",
+          "hint": "Referensi lengkap."
+        },
+        "benchmarks": {
+          "label": "Tolok ukur",
+          "hint": "Bagaimana angka-angka ini diukur."
+        },
+        "helping": {
+          "label": "Membantu",
+          "hint": "Cara berkontribusi tanpa menulis kode."
+        }
+      },
+      "community": {
+        "talk": "Diskusi",
+        "follow": "Ikuti perkembangan",
+        "discord": {
+          "label": "Discord",
+          "hint": "Bantuan, obrolan pengembang, pengumuman."
+        },
+        "x": {
+          "label": "X",
+          "hint": "Pembaruan singkat."
+        },
+        "youtube": {
+          "label": "YouTube",
+          "hint": "Demo dan presentasi."
+        },
+        "blog": {
+          "label": "Blog",
+          "hint": "Catatan rilis dan artikel mendalam."
+        },
+        "stats": {
+          "label": "Statistik",
+          "hint": "Server yang menjalankan Pumpkin saat ini."
+        },
+        "parity": {
+          "label": "Paritas Vanilla",
+          "hint": "Apa yang sudah diimplementasikan, sebagian, atau direncanakan."
+        },
+        "contributors": {
+          "label": "Kontributor",
+          "hint": "Orang-orang yang membangun Pumpkin."
+        },
+        "sponsor": {
+          "label": "Sponsor",
+          "hint": "Tingkatan sponsor dan keuntungan komunitas."
+        }
+      }
+    }
+  },
+  "hero": {
+    "title": "Server Minecraft yang menyala dalam <hl>5 ms.</hl>",
+    "benchTitle": "Waktu mulai",
+    "benchNote": "Dunia yang sama, mesin yang sama, diukur dari peluncuran hingga \"pemain dapat bergabung\".",
+    "runAgain": "Jalankan lagi",
+    "loading": "memuat",
+    "ready": "siap",
+    "lede": "Pumpkin adalah server Minecraft yang ditulis dalam Rust. Tanpa Java untuk dipasang, cukup satu berkas untuk dijalankan, pemain Java dan Bedrock di dunia yang sama.",
+    "download": "Unduh",
+    "docs": "Baca dokumentasi",
+    "secondsUnit": "d"
+  },
+  "facts": {
+    "title": "Apa itu Pumpkin <hl>saat ini</hl>",
+    "items": [
+      {
+        "big": "Tanpa JVM",
+        "lead": "Satu berkas eksekusi native. Tidak ada yang perlu dipasang, tanpa flag untuk disetel, tanpa skrip mulai.",
+        "rest": "Letakkan di dalam folder lalu jalankan."
+      },
+      {
+        "big": "~100 MB",
+        "lead": "Memori saat siaga dengan satu dunia dimuat.",
+        "rest": "Vanilla membutuhkan hampir 1,8 GB bahkan sebelum ada pemain yang bergabung."
+      },
+      {
+        "big": "Semua core",
+        "lead": "Ditulis untuk kerja paralel sejak commit pertama,",
+        "rest": "bukan satu thread utama dengan pembantu yang ditempel belakangan."
+      },
+      {
+        "big": "Java + Bedrock",
+        "lead": "Kedua edisi bergabung di dunia yang sama.",
+        "rest": "Bawaan langsung, tanpa proxy di depan, tanpa plugin yang perlu dipasang."
+      },
+      {
+        "big": "9 bahasa",
+        "lead": "Tulis plugin dalam Rust, Kotlin, Python, Go, C#, C, D, Zig atau TypeScript.",
+        "rest": "Satu API di baliknya, pilih bahasa yang sudah Anda kuasai."
+      },
+      {
+        "big": "GPL-3.0",
+        "lead": "Seluruh server, bukan inti dengan paket berbayar.",
+        "rest": "Baca, fork, dan distribusikan."
+      }
+    ],
+    "earlyTag": "Pengembangan awal",
+    "earlyBody": "<b>Pumpkin belum selesai.</b> Belum semua mekanik vanilla tersedia, dunia bisa rusak antar versi, dan kunci konfigurasi masih dapat berubah. Jalankan di server uji coba terlebih dahulu, simpan cadangan, dan <report>laporkan apa yang bermasalah</report>. <docs>Dokumentasi</docs> menjelaskan apa saja yang sudah berfungsi saat ini."
+  },
+  "checklist": {
+    "title": "Daftar <hl>fitur</hl>",
+    "description": "Pumpkin dibandingkan dengan Vanilla, Paper, dan Folia sebagaimana dirilis saat ini. Tanda dengan titik memiliki catatan.",
+    "feature": "Fitur",
+    "support": {
+      "yes": "Ya",
+      "partial": "Sebagian",
+      "no": "Tidak"
+    },
+    "noteLabel": "{status}, memiliki catatan",
+    "items": {
+      "startup": {
+        "feature": "Menyala kurang dari satu detik",
+        "detail": "Siap sebelum JVM selesai memanas.",
+        "notes": {
+          "1": "Vanilla menunggu inisialisasi JVM dan pemuatan dunia.",
+          "3": "Sering lebih lambat dari Paper karena lebih banyak yang harus diinisialisasi."
+        }
+      },
+      "idleCpu": {
+        "feature": "CPU rendah saat siaga",
+        "detail": "Hampir nol saat tidak ada yang daring.",
+        "notes": {}
+      },
+      "memory": {
+        "feature": "Memori rendah",
+        "detail": "Sekitar 100 MB dengan satu dunia dimuat.",
+        "notes": {}
+      },
+      "parallel": {
+        "feature": "Menggunakan semua core",
+        "detail": "Paralel sejak awal, bukan satu thread utama.",
+        "notes": {
+          "0": "Logika permainan dan tugas latar belakang berjalan di berbagai thread, bukan hanya pemuatan chunk.",
+          "3": "Hanya ticking yang paralel."
+        }
+      },
+      "bukkitPlugins": {
+        "feature": "Plugin Bukkit dan Paper",
+        "detail": "Tahap awal, melalui PatchBukkit. Harapkan keterbatasan.",
+        "notes": {
+          "0": "Pumpkin memiliki API sendiri. Plugin Bukkit dan Paper dapat berjalan melalui PatchBukkit yang masih dalam tahap awal.",
+          "2": "Bawaan.",
+          "3": "Bervariasi. Banyak plugin perlu diperbarui untuk threading Folia."
+        }
+      },
+      "editions": {
+        "feature": "Pemain Java dan Bedrock",
+        "detail": "Kedua edisi dalam satu dunia, tanpa proxy.",
+        "notes": {
+          "0": "Bawaan.",
+          "2": "Melalui plugin eksternal seperti Geyser.",
+          "3": "Melalui plugin eksternal, dan threading Folia membuat penyiapan lebih sulit."
+        }
+      },
+      "pluginLanguages": {
+        "feature": "API plugin dalam 9 bahasa",
+        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "notes": {}
+      },
+      "configuration": {
+        "feature": "Konfigurasi mendetail",
+        "detail": "Setiap subsistem memiliki berkas konfigurasinya sendiri.",
+        "notes": {}
+      },
+      "openSource": {
+        "feature": "Sumber terbuka",
+        "detail": "GPL-3.0, seluruh server.",
+        "notes": {
+          "2": "Hanya patch-nya yang bersumber terbuka.",
+          "3": "Hanya patch-nya yang bersumber terbuka."
+        }
+      },
+      "worldFormats": {
+        "feature": "Berbagai format dunia",
+        "detail": "Anvil dan alternatif yang lebih efisien.",
+        "notes": {
+          "3": "Hanya Anvil."
+        }
+      },
+      "executable": {
+        "feature": "Satu berkas eksekusi, tanpa Java",
+        "detail": "Unduh, jalankan, selesai.",
+        "notes": {}
+      }
+    }
+  },
+  "pluginLanguages": {
+    "title": "Tulis plugin dalam",
+    "market": "Atau pasang satu dari Pasar"
+  },
+  "tryIt": {
+    "title": "Coba di mesin cadangan.",
+    "body": "Hanya satu berkas. Jalankan berdampingan dengan server Anda saat ini, arahkan klien ke sana, dan lihat apa yang bekerja untuk dunia Anda sebelum beralih sepenuhnya.",
+    "github": "Beri bintang di GitHub",
+    "contributors": "Kenali para kontributor"
+  },
+  "tracker": {
+    "title": "Paritas <hl>Vanilla</hl>",
+    "description": "Apa yang sudah dilakukan Pumpkin seperti vanilla, apa yang setengah jalan, dan apa yang masih dalam daftar.",
+    "overallProgress": "Progres keseluruhan",
+    "summary": "{count} entri dibaca dari Pumpkin {commit} untuk Minecraft {version}, {updated}",
+    "status": {
+      "done": "Diimplementasikan",
+      "partial": "Sebagian",
+      "planned": "Direncanakan"
+    },
+    "progressLabel": "Proporsi entri yang diimplementasikan, sebagian, dan direncanakan",
+    "issueState": {
+      "open": "terbuka",
+      "closed": "ditutup",
+      "merged": "digabungkan"
+    },
+    "source": "Sumber",
+    "issuesAndPrs": "Issue dan PR",
+    "issues": "Issue",
+    "registered": "Terdaftar",
+    "browseTitle": "Bagian demi <hl>bagian</hl>",
+    "browseDescription": "Pilih kategori, lalu saring berdasarkan status atau pencarian.",
+    "category": "Kategori",
+    "statusLabel": "Status",
+    "any": "Semua",
+    "searchPlaceholder": "Cari entri, target, kata kunci...",
+    "searchLabel": "Cari entri",
+    "showing": "Menampilkan {visible} dari {total} {unit}",
+    "trackingIssue": "Issue pelacakan #{number}",
+    "collapseAll": "Ciutkan semua",
+    "expandAll": "Bentangkan semua",
+    "empty": "Tidak ada yang cocok dengan filter ini.",
+    "other": "Lainnya",
+    "sourceTag": "Dari kode sumber",
+    "sourceBody": "<b>Dari mana status ini berasal.</b> Entitas, redstone, pertarungan, dan dunia diperiksa secara manual terhadap issue pelacakan para pengelola. Blok, item, dan perintah diambil dari pohon kode sumber: jika Pumpkin memiliki berkas untuk itu, dihitung sebagai diimplementasikan, dan adanya TODO di dalam berkas tersebut menurunkannya menjadi sebagian. Tidak ada yang membandingkan perilaku terhadap vanilla baris demi baris, jadi hijau berarti kodenya ada, bukan berarti setiap kasus tepi cocok. Seluruh daftar berada dalam satu berkas. Perbaiki <data>data.json</data> dan buka pull request.",
+    "categories": {
+      "all": {
+        "label": "Semua",
+        "unit": "entri",
+        "description": "Setiap entri yang dilacak di semua kategori."
+      },
+      "entities": {
+        "label": "Entitas",
+        "unit": "entitas",
+        "description": "Semua 160 jenis entitas dalam registri 26.3-26.51, dengan tinjauan kode sumber jika tersedia. Keberadaan di registri saja tidak menjamin paritas perilaku."
+      },
+      "blocks": {
+        "label": "Blok",
+        "unit": "perilaku blok",
+        "description": "Berkas perilaku blok yang ditemukan di kode sumber server, ditambah celah yang dilacak secara eksplisit. Penemuan berkas bukan audit blok vanilla yang lengkap."
+      },
+      "items": {
+        "label": "Item",
+        "unit": "perilaku item",
+        "description": "Berkas perilaku item yang ditemukan di kode sumber server, ditambah mekanik bersama tertentu. Penemuan berkas bukan audit item vanilla yang lengkap."
+      },
+      "commands": {
+        "label": "Perintah",
+        "unit": "perintah",
+        "description": "Inventaris perintah Java pilihan dan tambahan Pumpkin. Nama berkas yang cocok tidak menjamin paritas perintah atau alias."
+      },
+      "redstone": {
+        "label": "Redstone",
+        "unit": "komponen",
+        "description": "Inventaris komponen dan mekanik redstone; penilaian memerlukan tinjauan kode sumber."
+      },
+      "combat": {
+        "label": "Pertarungan",
+        "unit": "mekanik",
+        "description": "Inventaris mekanik jarak dekat, jarak jauh, dan kerusakan; penilaian memerlukan tinjauan kode sumber."
+      },
+      "world": {
+        "label": "Dunia",
+        "unit": "sistem",
+        "description": "Inventaris sistem persistensi, fisika, dan dunia; penilaian memerlukan tinjauan kode sumber."
+      }
+    },
+    "groups": {
+      "hostile": "Bermusuhan",
+      "boss": "Bos",
+      "passive": "Pasif",
+      "villager": "Penduduk desa",
+      "projectile": "Proyektil",
+      "vehicle": "Kendaraan",
+      "decoration": "Dekorasi",
+      "misc": "Lain-lain",
+      "blocks": "Blok",
+      "fireSculk": "Api & Sculk",
+      "pistons": "Piston",
+      "plantsCrops": "Tanaman & Panen",
+      "redstone": "Redstone",
+      "toolsWeapons": "Alat & Senjata",
+      "throwables": "Benda Lempar",
+      "placeables": "Benda Pasang",
+      "utility": "Utilitas",
+      "vanilla": "Vanilla",
+      "pumpkin": "Pumpkin",
+      "core": "Inti",
+      "powerSensors": "Daya & Sensor",
+      "logicTiming": "Logika & Pewaktuan",
+      "mechanisms": "Mekanisme",
+      "interactive": "Interaktif",
+      "equipment": "Perlengkapan",
+      "mechanics": "Mekanik",
+      "persistence": "Persistensi",
+      "logicPhysics": "Logika & Fisika"
+    }
+  },
+  "download": {
+    "title": "Unduh Pumpkin",
+    "lede": "Berkas eksekusi mandiri. Tanpa perlu Java. Cukup unduh, jalankan, dan mainkan.",
+    "pluginManager": "Mencari manajer plugin?",
+    "installPpm": "Pasang ppm (Pumpkin Package Manager) ↓",
+    "channel": "Saluran rilis",
+    "channels": {
+      "stable": "Stabil",
+      "nightly": "Nightly"
+    },
+    "nightlyWarning": "Build nightly dibuat langsung dari commit terbaru dan melewati proses rilis. Harapkan bug dan cadangkan dunia Anda terlebih dahulu.",
+    "generated": "Dibuat pada {date}.",
+    "detected": "Terdeteksi di perangkat ini",
+    "mostCommon": "Unduhan paling umum",
+    "downloadFor": "Unduh untuk {system}",
+    "downloadNightlyFor": "Unduh nightly untuk {system}",
+    "allFiles": "Semua berkas",
+    "releaseNotes": "Catatan rilis",
+    "nightlyRelease": "Halaman rilis nightly",
+    "olderVersions": "Versi lama",
+    "allReleases": "Semua rilis",
+    "releaseFiles": "Berkas rilis",
+    "system": "Sistem",
+    "architecture": "Arsitektur",
+    "file": "Berkas",
+    "download": "Unduh",
+    "thisDevice": "Perangkat ini",
+    "downloadFile": "Unduh {file}",
+    "downloadNightlyFile": "Unduh nightly {file}",
+    "signing": "Rilis ditandatangani secara digital menggunakan SignPath. Penandatanganan kode gratis disediakan oleh <signpath>SignPath.io</signpath>, sertifikat oleh <foundation>SignPath Foundation</foundation>.",
+    "copy": "Salin",
+    "copied": "Disalin",
+    "copyInstall": "Salin perintah pemasangan",
+    "copiedInstall": "Perintah pemasangan disalin",
+    "copyPpmInstall": "Salin perintah pemasangan ppm",
+    "copiedPpmInstall": "Perintah pemasangan ppm disalin",
+    "installHint": "Untuk macOS, Linux, dan sistem mirip Unix lainnya. Memasang ke <code>./pumpkin-server</code>.",
+    "ppmInstallHint": "Menjalankan <code>ppm self-install</code> untuk memasang biner secara otomatis ke <code>~/.local/bin</code> (atau <code>/usr/local/bin</code>).",
+    "ppm": {
+      "eyebrow": "Manajer Paket Resmi",
+      "title": "Pumpkin Package Manager (ppm)",
+      "github": "Repositori GitHub",
+      "marketplace": "Pasar",
+      "description": "<ppm>ppm</ppm> adalah alat CLI dan manajer paket resmi untuk plugin server Minecraft Pumpkin. Cari dan pasang plugin WebAssembly dari pasar, jaga agar tetap mutakhir, atau buat kerangka proyek plugin baru dengan panduan interaktif.",
+      "search": "Cari plugin pasar berdasarkan kata kunci atau kategori",
+      "install": "Unduh & pasang plugin .wasm ke dalam server",
+      "new": "Buat kerangka plugin baru dalam Rust, Python, Go, dll.",
+      "standalone": "Biner mandiri:",
+      "allReleases": "Semua rilis ppm →"
+    },
+    "afterDownloading": "Setelah mengunduh",
+    "steps": [
+      {
+        "title": "Unduh berkasnya",
+        "body": "Ambil berkas untuk sistem Anda di atas, atau gunakan skrip pemasangan di macOS dan Linux. Ini satu berkas eksekusi, tidak ada pemasang dan tidak ada Java yang perlu disiapkan."
+      },
+      {
+        "title": "Jalankan",
+        "body": "Klik dua kali berkas eksekusi, atau jalankan dari terminal. Server Anda akan aktif beberapa milidetik kemudian."
+      },
+      {
+        "title": "Hubungkan",
+        "body": "Pemain Java Edition bergabung melalui port <code>25565</code>, pemain Bedrock Edition melalui port <code>19132</code>. Keduanya bisa berada di dunia yang sama."
+      },
+      {
+        "title": "Konfigurasi",
+        "body": "Periksa <docs>dokumentasi konfigurasi</docs> untuk setiap opsi, atau tanyakan di <discord>Discord</discord> jika ada sesuatu yang tidak mau berjalan."
+      },
+      {
+        "title": "Tambahkan plugin",
+        "body": "Kelola plugin WebAssembly menggunakan manajer paket resmi. Pasang dengan <ppm>ppm</ppm> atau jelajahi karya komunitas di <market>Pasar</market>."
+      }
+    ],
+    "quickStart": "Panduan mulai cepat",
+    "discordHelp": "Dapatkan bantuan di Discord",
+    "terminal": {
+      "label": "Demo animasi startup Pumpkin",
+      "running": "berjalan",
+      "idle": "siaga"
+    }
+  },
+  "developers": {
+    "hero": {
+      "overline": "Tanpa NMS. Tanpa refleksi. Tanpa peretasan khusus versi.",
+      "title": "Bangun plugin tanpa repot",
+      "description": "Cukup API yang bersih dan aman tipe. Tulis dalam bahasa yang sudah Anda gunakan, dan Pumpkin memuat hasilnya sebagai plugin WebAssembly.",
+      "docs": "Dokumentasi plugin",
+      "source": "Kode sumber di GitHub"
+    },
+    "picker": {
+      "title": "Pilih bahasa Anda",
+      "language": "Bahasa plugin",
+      "firstStep": "Langkah pertama dari {count} dalam panduan {language}.",
+      "noGuide": "{language} belum memiliki panduan tertulis.",
+      "open": "Buka panduan"
+    },
+    "comparison": {
+      "title": "Fitur sama, <hl>dua API</hl>",
+      "description": "Kirim pesan selamat datang, lalu minta konfirmasi dengan dialog Java atau formulir Bedrock. Di Spigot, itu berarti refleksi ke NMS dan plugin kedua. Di Pumpkin, cukup satu percabangan.",
+      "api": "Pilih API",
+      "reflectionCalls": "{count} panggilan refleksi",
+      "spigot": {
+        "badge": "Spigot + Reflection NMS + Geyser API (Java)",
+        "facts": [
+          "Membutuhkan Geyser API",
+          "Rusak saat pembaruan versi"
+        ]
+      },
+      "pumpkin": {
+        "badge": "Pumpkin Native API (Rust)",
+        "facts": [
+          "Tanpa dependensi tambahan",
+          "Diperiksa saat kompilasi"
+        ]
+      }
+    },
+    "featuresTitle": "Apa yang diberikan API",
+    "features": [
+      {
+        "title": "Setiap pemain, satu plugin",
+        "body": "Dukungan Java + Bedrock bawaan. Multi-versi langsung tersedia.",
+        "rest": "Tulis sekali, jangkau semua orang."
+      },
+      {
+        "title": "Perintah dan event bertipe",
+        "body": "Daftarkan perintah dan kaitkan event plugin bertipe",
+        "rest": "tanpa refleksi, NMS, atau peretasan khusus versi."
+      },
+      {
+        "title": "Asinkron secara default",
+        "body": "Dibangun di atas Tokio. Tanpa hambatan thread utama.",
+        "rest": "Tugas berat tidak membekukan server."
+      },
+      {
+        "title": "Aman memori",
+        "body": "Jaminan Rust.",
+        "rest": "Tanpa null pointer, tanpa kebocoran memori, tanpa data race."
+      }
+    ],
+    "quickStart": {
+      "title": "Mulai <hl>cepat</hl>",
+      "description": "Pilih bahasa. Setiap panduan membawa Anda dari folder kosong hingga berkas plugin yang dapat dimuat Pumpkin.",
+      "walkthrough": "Panduan lengkap tersedia di <docs>{documentation}</docs>."
+    },
+    "ready": {
+      "title": "Siap membangun?",
+      "description": "Dokumentasi mencakup event, perintah, dan bagian API lainnya. Discord adalah tempat bertanya saat dokumentasi belum menjawabnya.",
+      "getStarted": "Mulai",
+      "discord": "Tanya di Discord"
+    },
+    "guides": {
+      "terminal": "Terminal",
+      "projectLayout": "Struktur proyek",
+      "copy": "Salin",
+      "copied": "Disalin",
+      "copyCommand": "Salin perintah",
+      "copiedCommand": "Perintah disalin",
+      "copyLabel": "Salin {label}",
+      "copiedLabel": "{label} disalin",
+      "firstSteps": {
+        "c": "Mulai dengan mengunduh <sdk>wasi-sdk</sdk>, lalu kompilasi menggunakan clang di dalamnya.",
+        "d": "Pasang <ldc>LDC</ldc> 1.43 atau lebih baru dengan paket addon-wasi, ditambah <dub>DUB</dub>.",
+        "typescript": "Belum ada panduan tertulis. API berada di <api>pumpkin-api-ts</api>."
+      },
+      "rust": {
+        "docsLabel": "dokumentasi Rust",
+        "steps": {
+          "create": "Membuat proyek baru",
+          "toolchain": "Memasang toolchain",
+          "crate": "Menginisialisasi crate baru",
+          "configure": "Mengonfigurasi crate"
+        },
+        "text": {
+          "build": "Plugin Pumpkin menggunakan sistem build Cargo.",
+          "template": "Kode lengkap untuk plugin ini dapat ditemukan sebagai <template>templat di GitHub</template>.",
+          "target": "Sebelum dapat mengompilasi plugin, kita harus memasang target <code>wasm32-wasip2</code>. Anda dapat memasang target tersebut dengan menjalankan:",
+          "folder": "Pertama kita perlu membuat folder proyek baru. Anda dapat melakukannya dengan menjalankan perintah ini di dalam folder yang Anda buat:",
+          "cargo": "Setelah menambahkan ini, buat direktori baru bernama <code>.cargo</code> dan tambahkan berkas <code>config.toml</code> dengan isi berikut:",
+          "tree": "Secara keseluruhan struktur folder baru Anda akan terlihat seperti ini:",
+          "cdylib": "Karena plugin Pumpkin dimuat saat runtime sebagai pustaka dinamis, kita perlu memberi tahu Cargo untuk membangun crate ini sebagai pustaka dinamis.",
+          "deps": "Selanjutnya kita perlu menambahkan beberapa dependensi dasar. Karena Pumpkin masih dalam pengembangan awal, crate internal belum dipublikasikan ke crates.io, sehingga kita perlu memberi tahu Cargo untuk mengunduh dependensi langsung dari GitHub."
+        }
+      },
+      "python": {
+        "docsLabel": "dokumentasi Python",
+        "steps": {
+          "install": "Pemasangan",
+          "create": "Membuat plugin pertama Anda",
+          "build": "Membangun plugin"
+        },
+        "text": {
+          "install": "Pertama, Anda perlu memasang pustaka <code>pumpkin-api-py</code>:",
+          "file": "Buat berkas bernama <code>main.py</code> dan tambahkan isi berikut:",
+          "build": "Bangun plugin Anda menjadi komponen WebAssembly menggunakan alat build yang disediakan:",
+          "output": "Ini akan menghasilkan berkas <code>my_plugin.wasm</code> yang dapat Anda letakkan di folder plugins server Pumpkin Anda."
+        }
+      },
+      "csharp": {
+        "docsLabel": "dokumentasi C#",
+        "steps": {
+          "install": "Pemasangan",
+          "create": "Membuat plugin pertama Anda",
+          "build": "Membangun plugin"
+        },
+        "text": {
+          "sdk": "Anda akan memerlukan <code>.NET SDK</code> dan workload WASI untuk mengompilasi plugin C# untuk Pumpkin.",
+          "library": "Buat pustaka kelas baru dan tambahkan kode berikut:",
+          "build": "Kompilasi plugin ke WebAssembly menggunakan pengidentifikasi runtime WASI:",
+          "output": "Ini akan menghasilkan berkas <code>.wasm</code> di direktori keluaran Anda yang dapat dimuat oleh Pumpkin."
+        }
+      },
+      "c": {
+        "docsLabel": "repositori GitHub",
+        "steps": {
+          "install": "Pemasangan",
+          "create": "Membuat plugin pertama Anda",
+          "build": "Membangun plugin"
+        },
+        "text": {
+          "sdk": "Anda akan memerlukan <code>wasi-sdk</code> untuk mengompilasi plugin C/C++ untuk Pumpkin. Unduh rilis terbaru dari <sdk>repositori wasi-sdk</sdk>.",
+          "repo": "Kode lengkap untuk plugin ini dapat ditemukan di <repo>repositori pumpkin-api-c</repo>.",
+          "file": "Buat berkas bernama <code>main.c</code> dan tambahkan isi berikut:",
+          "clang": "Untuk mengompilasi plugin ini menjadi komponen WebAssembly, gunakan <code>clang</code> dari <code>wasi-sdk</code>:",
+          "output": "Ini akan menghasilkan berkas <code>my_plugin.wasm</code> yang dapat dimuat oleh Pumpkin."
+        }
+      },
+      "go": {
+        "docsLabel": "dokumentasi Go",
+        "steps": {
+          "install": "Pemasangan",
+          "create": "Membuat plugin pertama Anda",
+          "build": "Membangun plugin"
+        },
+        "text": {
+          "tools": "Anda akan memerlukan <go>Go 1.23 atau lebih baru</go> dan <code>tinygo</code> untuk mengompilasi plugin Go untuk Pumpkin.",
+          "file": "Buat berkas bernama <code>main.go</code> dan tambahkan isi berikut:",
+          "build": "Kompilasi plugin ke WebAssembly menggunakan <code>tinygo</code>:",
+          "output": "Ini akan menghasilkan berkas <code>my_plugin.wasm</code> yang dapat dimuat oleh Pumpkin."
+        }
+      },
+      "kotlin": {
+        "docsLabel": "dokumentasi Kotlin",
+        "steps": {
+          "install": "Pemasangan",
+          "create": "Membuat plugin pertama Anda",
+          "build": "Membangun plugin"
+        },
+        "text": {
+          "needs": "Anda perlu memasang beberapa hal terlebih dahulu.",
+          "rust": "Rust (hanya toolchain default/host)",
+          "wasmTools": "wasm-tools",
+          "make": "<code>make</code> (mis. <make>GNU Make</make>)",
+          "template": "Berbeda dengan sebagian besar API lainnya, API ini berupa templat. Kloning lalu ubah namanya.",
+          "rename": "Kemudian ubah <code>rootProject.name</code> di <code>settings.gradle.kts</code>, dan <code>PROJECT_NAME</code> di <code>Makefile</code>. Keduanya harus cocok. Nama proyek yang Anda pilih akan menjadi nama berkas Wasm yang dihasilkan.",
+          "prepared": "Templat sudah memiliki beberapa kode yang disiapkan. <code>src/wasmWasiMain/kotlin/plugin/Plugin.kt</code> berisi:",
+          "makeCommand": "Kompilasi plugin ke WebAssembly dengan menjalankan <code>Makefile</code>:",
+          "slow": "Ini akan memakan waktu cukup lama pada pertama kali karena membangun beberapa dependensi Rust dari kode sumber.",
+          "output": "Setelah selesai, <code>my_kotlin_plugin.wasm</code> (atau apa pun nama proyek Gradle Anda) akan muncul di <code>build</code>, siap dimuat ke Pumpkin."
+        }
+      },
+      "d": {
+        "docsLabel": "dokumentasi D",
+        "steps": {
+          "install": "Pemasangan",
+          "create": "Membuat plugin pertama Anda",
+          "build": "Membangun plugin"
+        },
+        "text": {
+          "needs": "Anda akan memerlukan <ldc>LDC</ldc> 1.43 atau lebih baru dengan paket <code>addon-wasi</code> terpasang, serta <dub>DUB</dub>.",
+          "package": "Binding berasal dari paket <api>pumpkin-api-d</api>. Deklarasikan di berkas <code>dub.json</code> di sebelah plugin Anda:",
+          "source": "Lalu letakkan plugin itu sendiri di <code>source/app.d</code>:",
+          "dub": "Kompilasi plugin menjadi komponen WebAssembly dengan target <code>wasm32-wasip2</code> menggunakan DUB:",
+          "output": "<code>my-d-plugin.wasm</code> akan muncul di akar proyek, siap dimuat ke Pumpkin."
+        }
+      },
+      "zig": {
+        "docsLabel": "dokumentasi Zig",
+        "steps": {
+          "install": "Menyiapkan proyek",
+          "create": "Membuat plugin pertama Anda",
+          "build": "Membangun plugin"
+        },
+        "text": {
+          "needs": "Anda akan memerlukan <zig>Zig</zig> 0.16.0 atau lebih baru dan <tools>wasm-tools</tools> di dalam <code>PATH</code> Anda.",
+          "fetch": "Ambil dan tambahkan paket <api>pumpkin-api-zig</api> sebagai dependensi:",
+          "buildFile": "Buat berkas <code>build.zig</code> di akar proyek Anda:",
+          "source": "Buat kode sumber plugin Anda di <code>src/main.zig</code>:",
+          "build": "Kompilasi plugin menjadi komponen WebAssembly:",
+          "output": "Ini akan menghasilkan <code>zig-out/my-zig-plugin.wasm</code> yang siap dimuat ke Pumpkin."
+        }
+      },
+      "typescript": {
+        "docsLabel": "repositori pumpkin-api-ts",
+        "intro": "Belum ada panduan mulai cepat tertulis untuk TypeScript. API dan petunjuk penyiapannya berada di <repo>repositori pumpkin-api-ts</repo>."
+      }
+    }
+  },
+  "sponsor": {
+    "title": "Sponsorship",
+    "description": "Bermitra dengan Pumpkin. Pilih paket sponsor untuk pencantuman kredit proyek, keuntungan komunitas, atau penempatan merek perusahaan.",
+    "manage": "Kelola sponsorship →",
+    "community": {
+      "title": "Tingkatan Pendukung Komunitas",
+      "description": "Keanggotaan bulanan dengan keuntungan digital dan pengakuan di direktori."
+    },
+    "perMonth": "per bulan",
+    "monthlyPrice": "{amount} / bulan",
+    "selectTier": "Pilih tingkatan",
+    "selectTierLabel": "Pilih tingkatan {tier} seharga {amount} per bulan",
+    "tiers": {
+      "bronze": "Perunggu",
+      "silver": "Perak",
+      "gold": "Emas",
+      "platinum": "Platinum",
+      "titanium": "Titanium",
+      "diamond": "Berlian",
+      "corporateBronze": "Perunggu Korporat",
+      "corporateSilver": "Perak Korporat",
+      "corporateGold": "Emas Korporat",
+      "corporatePlatinum": "Platinum Korporat"
+    },
+    "monthlyPerks": {
+      "bronze": "Daftar kredit & peran Discord",
+      "silver": "Daftar kredit, tautan & peran Discord",
+      "gold": "Kredit emas, tautan & peran Discord",
+      "platinum": "Kredit prioritas, avatar & tautan",
+      "titanium": "Kredit unggulan, avatar & tautan",
+      "diamond": "Kredit tingkat teratas, avatar & tautan"
+    },
+    "corporate": {
+      "title": "Sponsorship Korporat",
+      "description": "Promosikan perusahaan, layanan hosting, atau alat pengembang Anda dengan penempatan logo dan tautan keluar di kredit kami.",
+      "select": "Pilih paket",
+      "selectLabel": "Pilih paket {tier} seharga {amount} per bulan"
+    },
+    "corporatePerks": {
+      "corporateBronze": "Logo & tautan di kredit",
+      "corporateSilver": "Logo & tautan prioritas di kredit",
+      "corporateGold": "Logo & tautan unggulan di kredit",
+      "corporatePlatinum": "Logo & tautan tingkat teratas di kredit"
+    },
+    "partners": {
+      "title": "Mitra & Sponsor",
+      "description": "Perusahaan dan anggota komunitas ini secara aktif mendukung pengembangan Pumpkin.",
+      "list": "Daftar sponsor",
+      "active": "Aktif",
+      "past": "Sponsor Terdahulu",
+      "private": "Sponsor pribadi",
+      "loadError": "Tidak dapat memuat sponsor dari server saat ini. Silakan coba lagi nanti.",
+      "loading": "Memuat sponsor...",
+      "noCurrent": "Belum ada sponsor saat ini. Anda bisa menjadi yang pertama.",
+      "noPast": "Tidak ada sponsor terdahulu."
+    },
+    "terms": {
+      "title": "Ketentuan Penjualan, Penagihan & Kebijakan Pemenuhan",
+      "digital": "<b>Pemenuhan Digital:</b> Keuntungan digital—termasuk peran pendukung komunitas Discord, pencantuman kredit situs web, dan penempatan logo/tautan perusahaan—disediakan secara digital setelah pembayaran berhasil diselesaikan. Jika keuntungan digital Anda memerlukan penyiapan manual atau sinkronisasi Discord, akses akan dikonfirmasi dalam 24 jam.",
+      "corporate": "<b>Pedoman Sponsorship Korporat:</b> Tingkatan sponsorship korporat mencakup penempatan logo dan kredit tautan keluar di pumpkinmc.org. Semua aset merek dan tautan tunduk pada peninjauan pedoman komunitas. Pumpkin berhak menolak atau meminta modifikasi aset yang melanggar standar ini.",
+      "billing": "<b>Penagihan & Pembatalan:</b> Sponsorship bulanan ditagih secara berkala dan dapat diubah atau dibatalkan kapan saja melalui <portal>Stripe Customer Portal</portal>. Pembatalan berlaku pada akhir periode penagihan yang aktif.",
+      "refund": "<b>Kebijakan Pengembalian Dana:</b> Karena pengiriman langsung keuntungan digital, peran komunitas, dan penempatan direktori, pembayaran tidak dapat dikembalikan setelah diaktifkan, kecuali diwajibkan oleh hukum yang berlaku.",
+      "signing": "<b>Penandatanganan kode:</b> Penandatanganan kode gratis disediakan oleh <signpath>SignPath.io</signpath>, sertifikat oleh <foundation>SignPath Foundation</foundation>. Rilis Pumpkin ditandatangani secara digital menggunakan SignPath."
+    }
+  },
+  "contributors": {
+    "title": "Dibangun oleh para kontributornya",
+    "description": "Pumpkin dibangun oleh komunitas kontributor sumber terbuka yang luar biasa. Setiap commit di bawah ini adalah waktu luang seseorang.",
+    "contributors": "kontributor",
+    "commits": "commit",
+    "contributorLabel": "{name}, {count} commit",
+    "mostCommits": "Commit terbanyak",
+    "everyoneElse": "Kontributor lainnya",
+    "people": "{count} orang",
+    "loading": "Memuat kontributor...",
+    "loadError": "Gagal memuat kontributor. Silakan coba lagi nanti.",
+    "rateLimitReset": "Batas laju API GitHub tercapai. Direset pada {time}. Silakan coba lagi nanti.",
+    "rateLimitSoon": "Batas laju API GitHub tercapai. Segera direset. Silakan coba lagi nanti.",
+    "fullList": "Daftar lengkap selalu tersedia di <github>GitHub</github>.",
+    "contributeTitle": "Ingin berkontribusi?",
+    "contributeDescription": "Bergabunglah dengan komunitas kami dan bantu membangun server Minecraft tercepat yang pernah ada.",
+    "guide": "Panduan berkontribusi",
+    "github": "Lihat di GitHub",
+    "discord": "Gabung Discord"
+  },
+  "stats": {
+    "live": "Telemetri langsung",
+    "title": "Telemetri ekosistem",
+    "description": "Telemetri jaringan waktu nyata, distribusi node global, infrastruktur perangkat keras, dan analitik server komunitas di seluruh penerapan Pumpkin dan Vine.",
+    "timeRange": "Rentang waktu",
+    "lastPolled": "Terakhir diperbarui",
+    "connecting": "menghubungkan...",
+    "refresh": "Segarkan",
+    "apiDocs": "Dokumentasi API",
+    "unavailable": "Telemetri tidak dapat dijangkau saat ini. Halaman mencoba lagi setiap menit.",
+    "loading": "Memuat...",
+    "ranges": {
+      "24h": {
+        "label": "24J",
+        "long": "24 jam terakhir"
+      },
+      "7d": {
+        "label": "7H",
+        "long": "7 hari terakhir"
+      },
+      "30d": {
+        "label": "30H",
+        "long": "30 hari terakhir"
+      },
+      "90d": {
+        "label": "90H",
+        "long": "90 hari terakhir"
+      },
+      "all": {
+        "label": "Semua",
+        "long": "sepanjang waktu"
+      }
+    },
+    "kpi": {
+      "activeServers": "Server aktif · {range}",
+      "peakPlayers": "Puncak pemain · {range}",
+      "liveNow": "{count} aktif sekarang · Pumpkin {pumpkin} · Vine {vine}",
+      "onlineNow": "{count} daring sekarang",
+      "countries": "Negara",
+      "mostServers": "Server terbanyak di {country}",
+      "plugins": "Plugin terlacak",
+      "mostUsed": "Paling banyak digunakan: {plugin}"
+    },
+    "activity": {
+      "title": "Aktivitas dari waktu ke waktu",
+      "description": "Pemain bersamaan dan server daring, {range}.",
+      "metric": "Metrik",
+      "noData": "Tidak ada data tren telemetri yang tersedia.",
+      "showTable": "Tampilkan tabel data",
+      "hideTable": "Sembunyikan tabel data",
+      "time": "Waktu",
+      "chartLabel": "{series}, {range}. Gunakan tombol panah untuk membaca nilai.",
+      "seriesJoiner": " dan "
+    },
+    "series": {
+      "onlinePlayers": "Pemain daring",
+      "peakPlayers": "Puncak pemain",
+      "pumpkinServers": "Server Pumpkin",
+      "vineServers": "Server Vine"
+    },
+    "summary": {
+      "peak": "Puncak",
+      "average": "Rata-rata",
+      "low": "Terendah",
+      "latest": "Terbaru"
+    },
+    "metrics": {
+      "players": "Pemain",
+      "servers": "Server"
+    },
+    "map": {
+      "title": "Lokasi server berjalan",
+      "description": "Distribusi geografis server aktif dan lalu lintas pemain. Klik negara untuk menemukannya di daftar.",
+      "metric": "Metrik peta",
+      "fewer": "Lebih sedikit",
+      "moreServers": "Lebih banyak server",
+      "morePlayers": "Lebih banyak pemain",
+      "topLocation": "Lokasi teratas",
+      "regions": "Wilayah",
+      "reportedPlayers": "Pemain terlapor",
+      "playersPerServer": "Pemain per server",
+      "loading": "Memuat peta...",
+      "error": "Peta tidak dapat dimuat.",
+      "tooltip": "{servers} server · {players} pemain",
+      "noReporting": "Tidak ada server yang melapor"
+    },
+    "geoDetail": "{servers} server · {players} pemain",
+    "countries": {
+      "title": "Negara",
+      "description": "Server dan lalu lintas pemain menurut negara host.",
+      "sort": "Urutkan negara menurut",
+      "empty": "Tidak ada data geolokasi yang dilaporkan."
+    },
+    "plugins": {
+      "title": "Plugin populer",
+      "description": "Plugin yang paling banyak digunakan di seluruh server yang melapor.",
+      "empty": "Tidak ada telemetri plugin yang dilaporkan.",
+      "detail": "{count} server · {percent}"
+    },
+    "players": {
+      "title": "Pemain",
+      "description": "Rasio mode daring server dan rincian klien pemain anonim yang dijumlahkan di seluruh server yang melapor.",
+      "breakdown": "Rincian pemain",
+      "edition": "Java / Bedrock",
+      "editionDescription": "Klien Java Edition vs. Bedrock Edition yang dijumlahkan di seluruh server aktif.",
+      "online": "Mode daring",
+      "onlineDescription": "Autentikasi Mojang dan Xbox Live vs. mode luring atau proxy di seluruh server aktif.",
+      "view": "Jarak pandang",
+      "viewDescription": "Jarak render chunk klien yang dikonfigurasi oleh pemain yang terhubung.",
+      "empty": "Belum ada data yang dilaporkan.",
+      "clientBrands": "Merek klien",
+      "clientBrandsDescription": "Peluncur Minecraft dan mod loader yang dilaporkan oleh klien yang terhubung.",
+      "clientBrandsEmpty": "Belum ada data merek klien yang dilaporkan.",
+      "locales": "Bahasa pemain",
+      "localesDescription": "Pengaturan bahasa pilihan yang dikonfigurasi oleh pemain yang terhubung.",
+      "localesEmpty": "Belum ada data bahasa pemain yang dilaporkan."
+    },
+    "systems": {
+      "title": "Sistem & perangkat keras",
+      "description": "Sistem operasi, arsitektur CPU, versi perangkat lunak, dan penggunaan memori yang dilaporkan oleh host server.",
+      "os": "Sistem operasi",
+      "arch": "Arsitektur CPU",
+      "software": "Versi perangkat lunak",
+      "minecraft": "Versi Minecraft",
+      "serverMemory": "Memori server teralokasi",
+      "hostMemory": "Memori mesin host",
+      "pluginLanguages": "Bahasa plugin",
+      "pluginLanguagesDescription": "Bahasa binding yang digunakan oleh plugin aktif di seluruh server yang melapor.",
+      "pluginLanguagesEmpty": "Tidak ada data bahasa plugin yang dilaporkan.",
+      "cpus": "CPU server",
+      "cpusDescription": "Prosesor yang paling sering dilaporkan.",
+      "empty": "Tidak ada data yang dilaporkan.",
+      "rustNative": "Rust (Native)"
+    },
+    "distribution": {
+      "showLess": "Tampilkan lebih sedikit",
+      "showMore": "Tampilkan {count} lainnya"
+    },
+    "privacy": {
+      "title": "Telemetri terbuka yang menjaga privasi",
+      "body": "Telemetri Pumpkin dan Vine sepenuhnya transparan, tidak mengidentifikasi, dan mengutamakan privasi. Kami mengumpulkan metrik sistem agregat (OS, arsitektur CPU, rentang memori, versi perangkat lunak, mode autentikasi, dan pengaturan klien pemain anonim tanpa nama pengguna, IP, atau UUID mentah) untuk membantu mengukur kinerja, mengoptimalkan multi-threading, dan memprioritaskan kompatibilitas versi Minecraft. Untuk mempelajari lebih lanjut atau mengintegrasikan alat Anda sendiri, kunjungi <docs>dokumentasi API Telemetri</docs> kami atau periksa modul telemetri di <github>repositori GitHub</github> kami."
+    }
+  },
+  "notFound": {
+    "title": "Halaman ini tidak ada.",
+    "description": "Tautannya mungkin sudah lama, atau halamannya berpindah saat situs dibangun ulang. Berikut adalah tempat yang paling sering dicari orang.",
+    "home": "Kembali ke beranda",
+    "download": "Unduh Pumpkin",
+    "docs": "Baca dokumentasi"
+  },
+  "metadata": {
+    "home": {
+      "title": "Pumpkin - Server Minecraft Super Cepat",
+      "description": "Pumpkin: Perangkat lunak server Minecraft tercepat dan paling efisien. Ditulis dalam Rust."
+    },
+    "download": {
+      "title": "Unduh Pumpkin - Server Minecraft Super Cepat",
+      "description": "Unduh rilis terbaru Pumpkin, server Minecraft tercepat."
+    },
+    "developers": {
+      "title": "Untuk Pengembang - Pumpkin",
+      "description": "Mengapa pengembang suka membangun di atas Pumpkin. Perintah bertipe, event yang dapat diubah, dukungan Java + Bedrock, dan lainnya."
+    },
+    "sponsor": {
+      "title": "Sponsorship - Pumpkin",
+      "description": "Jadilah sponsor untuk mendukung pengembangan Pumpkin serta dapatkan keuntungan komunitas dan penempatan merek."
+    },
+    "contributors": {
+      "title": "Kontributor - Pumpkin",
+      "description": "Kenali orang-orang luar biasa yang berkontribusi pada Pumpkin, server Minecraft tercepat."
+    },
+    "stats": {
+      "title": "Telemetri & Statistik - Pumpkin",
+      "description": "Telemetri ekosistem langsung, kesehatan server, distribusi perangkat keras, peta dunia global, dan statistik komunitas untuk Pumpkin dan Vine."
+    },
+    "tracker": {
+      "title": "Paritas Vanilla - Pumpkin",
+      "description": "Seberapa dekat Pumpkin dengan vanilla: entitas, blok, item, dan perintah mana yang sudah diimplementasikan, sebagian, dan masih dalam daftar."
+    },
+    "notFound": {
+      "title": "Halaman tidak ditemukan - Pumpkin",
+      "description": "Halaman ini tidak ada di pumpkinmc.org."
+    }
+  },
+  "footer": {
+    "description": "Server Minecraft yang ditulis dalam Rust. Cepat menyala, ringan dijalankan, bebas diubah.",
+    "useIt": {
+      "heading": "Gunakan",
+      "gettingStarted": "Memulai",
+      "configuration": "Konfigurasi",
+      "troubleshooting": "Pemecahan masalah"
+    },
+    "buildOnIt": {
+      "heading": "Bangun di atasnya",
+      "pluginDocs": "Dokumentasi plugin",
+      "developers": "Untuk pengembang",
+      "examples": "Contoh",
+      "contributing": "Berkontribusi"
+    },
+    "follow": {
+      "heading": "Ikuti",
+      "blog": "Blog",
+      "stats": "Statistik",
+      "parity": "Paritas Vanilla",
+      "benchmarks": "Tolok ukur",
+      "sponsorship": "Sponsorship"
+    },
+    "project": {
+      "heading": "Proyek",
+      "releases": "Rilis",
+      "reportBug": "Laporkan bug",
+      "contributors": "Kontributor",
+      "license": "Lisensi",
+      "repositories": "Semua repositori"
+    },
+    "credit": "Dibuat dengan ❤️ oleh <purdze>purdze</purdze>, <megalith>MegalithOfficial</megalith> dan para kontributor · GPL-3.0",
+    "disclaimer": "Bukan produk resmi Minecraft. Tidak disetujui oleh atau berafiliasi dengan Mojang atau Microsoft."
+  }
+}
