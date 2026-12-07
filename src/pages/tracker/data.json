@@ -1,6 +1,6 @@
 {
   "version": "26.3-26.63",
-  "commit": "62916a138e8d278d110d65410e736facd26f1016",
+  "commit": "3a28fa8dbdbc385ddad91bbf01ff70ab75f4d2ec",
   "updated": "2026-12-06",
   "categories": [
     {
@@ -3114,7 +3114,7 @@
             {
               "number": 3581,
               "title": "Players cannot use beds occupied by sleeping villagers",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3521,
@@ -4324,7 +4324,7 @@
             {
               "number": 4128,
               "title": "Jukebox music disc duplication",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3643,
@@ -5618,7 +5618,7 @@
             {
               "number": 4281,
               "title": "Issues with pistons",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3900,
@@ -7205,7 +7205,7 @@
             {
               "number": 3489,
               "title": "Arrows dont hurt",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3388,
@@ -7293,7 +7293,7 @@
             {
               "number": 3844,
               "title": "Crossbow Loading results in client kick",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -7332,7 +7332,7 @@
             {
               "number": 3522,
               "title": "Successful fishing yields no item, experience, or rod durability cost",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3051,
@@ -7707,7 +7707,7 @@
             {
               "number": 1551,
               "title": "Elytra State & Using Fireworks with (and without) one equipped.",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -7863,7 +7863,7 @@
             {
               "number": 3061,
               "title": "Incorrect boat placement. Boats do not drop boat item after breaking.",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -7922,7 +7922,7 @@
             {
               "number": 3933,
               "title": "Catching a fish, axolotl or tadpole with a water bucket does not give the mob bucket",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -7990,7 +7990,7 @@
             {
               "number": 3103,
               "title": "Cant place paintings or itemframes",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -8235,7 +8235,7 @@
             {
               "number": 3899,
               "title": "Flying in creative while flying with a elytra you move strangly",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3648,
@@ -8260,7 +8260,7 @@
             {
               "number": 1551,
               "title": "Elytra State & Using Fireworks with (and without) one equipped.",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
@@ -8482,7 +8482,7 @@
             {
               "number": 4135,
               "title": "Evokers do not drop totems",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 4134,
