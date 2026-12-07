@@ -271,6 +271,16 @@
     "title": "지원하는 플러그인 언어",
     "market": "또는 마켓에서 바로 설치하세요"
   },
+  "homeSponsors": {
+    "eyebrow": "오픈 소스 · GPL-3.0",
+    "title": "커뮤니티의 후원으로 만들어집니다.",
+    "body": "Pumpkin은 유료 플랜 없이 영원히 무료입니다. 후원은 핵심 개발, CI 빌드, 마켓플레이스 호스팅에 사용됩니다.",
+    "cta": "Pumpkin 후원하기",
+    "more": "+{count}명 더보기",
+    "count": "활성 후원자 {count}명",
+    "infraLabel": "코드 서명",
+    "becomeCorporate": "첫 번째 기업 후원사 되기"
+  },
   "tryIt": {
     "title": "여유 머신에서 직접 시험해 보세요.",
     "body": "단일 파일입니다. 현재 서버 옆에서 실행하고 클라이언트로 접속해, 전환을 결정하기 전에 내 월드에서 무엇이 잘 작동하는지 확인해 보세요.",
@@ -460,6 +470,9 @@
     ],
     "quickStart": "빠른 시작 가이드",
     "discordHelp": "Discord에서 도움 받기",
+    "sponsorTitle": "Pumpkin은 100% 무료 & GPL-3.0입니다.",
+    "sponsorBody": "더 빠른 바닐라 호환성, CI 빌드, 마켓플레이스 호스팅을 후원해 주세요.",
+    "sponsorCta": "개발 후원하기",
     "terminal": {
       "label": "Pumpkin 시작 애니메이션 데모",
       "running": "실행 중",
@@ -683,12 +696,33 @@
     }
   },
   "sponsor": {
-    "title": "후원",
-    "description": "Pumpkin과 함께하세요. 프로젝트 크레딧, 커뮤니티 혜택 또는 기업 브랜드 노출이 포함된 후원 패키지를 선택할 수 있습니다.",
+    "title": "Pumpkin 후원하기",
+    "description": "Pumpkin은 100% 무료, GPL-3.0 오픈 소스 프로젝트입니다. 후원금은 핵심 개발 시간, CI 및 마켓플레이스 인프라, 더 빠른 바닐라 패리티 달성에 사용됩니다.",
     "manage": "후원 관리 →",
+    "activeCount": "활성 후원자 {count}명",
+    "popular": "인기",
+    "impact": [
+      {
+        "title": "더 빠른 바닐라 패리티",
+        "body": "<tracker>패리티 트래커</tracker>에서 추적 중인 레드스톤, 엔티티, 월드 생성, 프로토콜 업데이트 개발을 지원합니다."
+      },
+      {
+        "title": "인프라 & Market",
+        "body": "멀티플랫폼 CI 러너, market.pumpkinmc.org, ppm 패키지 호스팅, 오픈 텔레메트리 서버를 운영합니다."
+      },
+      {
+        "title": "100% 무료 & GPL-3.0",
+        "body": "오픈코어 유료 장벽이나 독점 엔터프라이즈 버전 없이 Pumpkin의 독립성과 커뮤니티 중심을 지킵니다."
+      }
+    ],
     "community": {
       "title": "커뮤니티 서포터 등급",
       "description": "디지털 혜택과 목록 등재가 포함된 월간 멤버십입니다."
+    },
+    "oneTime": {
+      "title": "일회성 후원을 원하시나요?",
+      "description": "정기 결제 없이 원하는 금액으로 한 번만 Pumpkin을 후원할 수 있습니다.",
+      "cta": "일회성 기부하기"
     },
     "perMonth": "매월",
     "monthlyPrice": "{amount} / 월",
@@ -716,15 +750,27 @@
     },
     "corporate": {
       "title": "기업 후원",
-      "description": "크레딧에 로고와 외부 링크를 게재해 귀사의 브랜드, 호스팅 서비스 또는 개발자 도구를 홍보하세요.",
+      "description": "Minecraft 호스팅 업체, 게임 스튜디오, Rust/Wasm 도구 팀을 위한 후원입니다. 서버 관리자와 개발자에게 브랜드를 알리세요.",
       "select": "패키지 선택",
-      "selectLabel": "매월 {amount}에 {tier} 패키지 선택"
+      "selectLabel": "매월 {amount}에 {tier} 패키지 선택",
+      "invoiceNote": "인보이스 발행, 연간 결제 또는 맞춤형 파트너십이 필요하신가요?",
+      "contact": "Discord에서 팀과 논의하기 →"
     },
     "corporatePerks": {
-      "corporateBronze": "크레딧에 로고 및 링크 게재",
-      "corporateSilver": "크레딧에 우선 로고 및 링크 게재",
-      "corporateGold": "크레딧에 주요 로고 및 링크 게재",
-      "corporatePlatinum": "크레딧에 최상위 로고 및 링크 게재"
+      "corporateBronze": "후원 페이지 및 GitHub README에 로고와 링크 게재",
+      "corporateSilver": "홈페이지, 후원 페이지 및 GitHub README에 게재",
+      "corporateGold": "홈페이지, 문서, 후원 페이지 및 README 주요 배치",
+      "corporatePlatinum": "홈페이지, 문서, 다운로드 페이지 및 README 최상단 배치"
+    },
+    "founding": {
+      "eyebrow": "창립 기업 후원사",
+      "title": "Pumpkin을 후원하는 첫 번째 기업이 되어 보세요.",
+      "body": "창립 기업 후원사는 pumpkinmc.org, 공식 문서 및 GitHub 저장소에서 최우선 노출 혜택을 받습니다.",
+      "cta": "기업 패키지 보기"
+    },
+    "infra": {
+      "title": "인프라 및 현물 파트너",
+      "signpath": "공식 Pumpkin 릴리스를 위한 무료 디지털 코드 서명 및 인증서 제공."
     },
     "partners": {
       "title": "파트너 및 스폰서",

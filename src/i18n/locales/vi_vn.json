@@ -271,6 +271,16 @@
     "title": "Viết plugin bằng",
     "market": "Hoặc cài đặt sẵn từ Chợ"
   },
+  "homeSponsors": {
+    "eyebrow": "Mã nguồn mở · GPL-3.0",
+    "title": "Được cộng đồng đồng hành.",
+    "body": "Pumpkin miễn phí mãi mãi, không có gói trả phí. Tài trợ giúp duy trì phát triển cốt lõi, hệ thống build CI và hạ tầng Marketplace.",
+    "cta": "Tài trợ Pumpkin",
+    "more": "+{count} nữa",
+    "count": "{count} nhà tài trợ đang hoạt động",
+    "infraLabel": "Ký mã số",
+    "becomeCorporate": "Trở thành nhà tài trợ doanh nghiệp sáng lập"
+  },
   "tryIt": {
     "title": "Thử trên một máy dự phòng.",
     "body": "Chỉ là một tệp duy nhất. Chạy song song với máy chủ hiện tại của bạn, trỏ client vào đó và xem những gì hoạt động với thế giới của bạn trước khi chuyển hẳn.",
@@ -460,6 +470,9 @@
     ],
     "quickStart": "Hướng dẫn bắt đầu nhanh",
     "discordHelp": "Nhận trợ giúp trên Discord",
+    "sponsorTitle": "Pumpkin miễn phí 100% & GPL-3.0.",
+    "sponsorBody": "Chung tay tài trợ để đẩy nhanh tương thích vanilla, build CI và hạ tầng Marketplace.",
+    "sponsorCta": "Tài trợ phát triển",
     "terminal": {
       "label": "Minh họa khởi động Pumpkin",
       "running": "đang chạy",
@@ -683,12 +696,33 @@
     }
   },
   "sponsor": {
-    "title": "Tài trợ",
-    "description": "Đồng hành cùng Pumpkin. Chọn một gói tài trợ để được ghi danh trong dự án, nhận đặc quyền cộng đồng hoặc đặt thương hiệu doanh nghiệp.",
+    "title": "Tài trợ Pumpkin",
+    "description": "Pumpkin miễn phí 100%, giấy phép GPL-3.0 và phát triển công khai. Khoản tài trợ của bạn hỗ trợ thời gian phát triển cốt lõi, hạ tầng CI & Marketplace và rút ngắn tiến độ tương thích vanilla.",
     "manage": "Quản lý tài trợ →",
+    "activeCount": "{count} nhà tài trợ đang hoạt động",
+    "popular": "Phổ biến",
+    "impact": [
+      {
+        "title": "Tương thích vanilla nhanh hơn",
+        "body": "Tài trợ công sức tập trung vào redstone, thực thể, tạo thế giới và cập nhật giao thức trên <tracker>bảng theo dõi tương thích</tracker>."
+      },
+      {
+        "title": "Hạ tầng & Market",
+        "body": "Chi trả cho CI đa nền tảng, market.pumpkinmc.org, lưu trữ gói ppm và máy chủ thống kê mở."
+      },
+      {
+        "title": "Miễn phí 100% & GPL-3.0",
+        "body": "Giữ Pumpkin độc lập và thuộc về cộng đồng — không khóa tính năng trả phí, không có bản doanh nghiệp đóng."
+      }
+    ],
     "community": {
       "title": "Các gói ủng hộ cộng đồng",
       "description": "Tư cách thành viên hàng tháng kèm đặc quyền số và ghi danh trên danh bạ."
+    },
+    "oneTime": {
+      "title": "Muốn đóng góp một lần?",
+      "description": "Không đăng ký định kỳ — ủng hộ Pumpkin bằng một lần thanh toán với bất kỳ số tiền nào.",
+      "cta": "Ủng hộ một lần"
     },
     "perMonth": "mỗi tháng",
     "monthlyPrice": "{amount} / tháng",
@@ -716,15 +750,27 @@
     },
     "corporate": {
       "title": "Tài trợ doanh nghiệp",
-      "description": "Quảng bá công ty, dịch vụ lưu trữ hoặc công cụ lập trình của bạn với vị trí đặt logo và liên kết ngoài trong mục ghi danh của chúng tôi.",
+      "description": "Dành cho nhà cung cấp hosting Minecraft, studio game và đội ngũ công cụ Rust/Wasm. Đưa thương hiệu của bạn đến trước quản trị viên máy chủ và lập trình viên.",
       "select": "Chọn gói",
-      "selectLabel": "Chọn gói {tier} với mức {amount} mỗi tháng"
+      "selectLabel": "Chọn gói {tier} với mức {amount} mỗi tháng",
+      "invoiceNote": "Cần hóa đơn, thanh toán theo năm hoặc gói hợp tác riêng?",
+      "contact": "Trao đổi với nhóm trên Discord →"
     },
     "corporatePerks": {
-      "corporateBronze": "Logo & liên kết trong mục ghi danh",
-      "corporateSilver": "Logo & liên kết ưu tiên trong mục ghi danh",
-      "corporateGold": "Logo & liên kết nổi bật trong mục ghi danh",
-      "corporatePlatinum": "Logo & liên kết hạng cao nhất trong mục ghi danh"
+      "corporateBronze": "Logo & liên kết trên trang Tài trợ và GitHub README",
+      "corporateSilver": "Hiển thị trên Trang chủ, trang Tài trợ & GitHub README",
+      "corporateGold": "Nổi bật trên Trang chủ, Tài liệu, trang Tài trợ & README",
+      "corporatePlatinum": "Vị trí hàng đầu trên Trang chủ, Tài liệu, Tải xuống & README"
+    },
+    "founding": {
+      "eyebrow": "Nhà tài trợ doanh nghiệp sáng lập",
+      "title": "Hãy là doanh nghiệp đầu tiên đồng hành cùng Pumpkin.",
+      "body": "Nhà tài trợ doanh nghiệp sáng lập nhận được vị trí hiển thị ưu tiên trên pumpkinmc.org, tài liệu và kho GitHub.",
+      "cta": "Xem các gói doanh nghiệp"
+    },
+    "infra": {
+      "title": "Đối tác Hạ tầng & Hỗ trợ hiện vật",
+      "signpath": "Cung cấp ký mã số và chứng chỉ miễn phí cho các bản phát hành chính thức của Pumpkin."
     },
     "partners": {
       "title": "Đối tác & Nhà tài trợ",

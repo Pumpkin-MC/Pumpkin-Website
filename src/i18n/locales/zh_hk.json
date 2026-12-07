@@ -271,6 +271,16 @@
     "title": "使用這些語言編寫插件",
     "market": "或從插件市場安裝現成插件"
   },
+  "homeSponsors": {
+    "eyebrow": "開源 · GPL-3.0",
+    "title": "由社群共同支持。",
+    "body": "Pumpkin 永久免費且無付費版。贊助用於支持核心開發、CI 建置及插件市場託管。",
+    "cta": "贊助 Pumpkin",
+    "more": "仲有 +{count} 位",
+    "count": "{count} 位活躍贊助者",
+    "infraLabel": "程式碼簽署",
+    "becomeCorporate": "成為創始企業贊助商"
+  },
   "tryIt": {
     "title": "找台備用機器試試。",
     "body": "只需一個檔案。讓它與你現有的伺服器並行執行，用客戶端連線，在正式採用前看看它能否滿足你的世界所需。",
@@ -1021,6 +1031,9 @@
     ],
     "quickStart": "快速開始指南",
     "discordHelp": "在 Discord 取得幫助",
+    "sponsorTitle": "Pumpkin 100% 免費且採用 GPL-3.0。",
+    "sponsorBody": "協助我們加快原版特性追平、維護 CI 建置與插件市場託管。",
+    "sponsorCta": "贊助開發",
     "terminal": {
       "label": "Pumpkin 啟動動畫演示",
       "running": "執行中",
@@ -1244,12 +1257,33 @@
     }
   },
   "sponsor": {
-    "title": "贊助",
-    "description": "與 Pumpkin 合作。選擇贊助套餐，獲得專案致謝、社群特權或企業品牌展示。",
+    "title": "贊助 Pumpkin",
+    "description": "Pumpkin 100% 免費、採用 GPL-3.0 並公開開發。你的贊助會用於核心研發時間、CI 與插件市場基礎設施，以及更快的原版特性追平。",
     "manage": "管理贊助 →",
+    "activeCount": "{count} 位活躍贊助者",
+    "popular": "熱門",
+    "impact": [
+      {
+        "title": "更快追平原版特性",
+        "body": "資助紅石、實體、世界生成與協議更新的專注研發，進度可在<tracker>原版對照表</tracker>實時查看。"
+      },
+      {
+        "title": "基礎設施與 Market",
+        "body": "涵蓋多平台 CI 建置節點、market.pumpkinmc.org、ppm 套件託管與開放遙測伺服器。"
+      },
+      {
+        "title": "100% 免費 · GPL-3.0",
+        "body": "保持 Pumpkin 獨立與社群驅動——無開源核心付費牆，亦無閉源企業版。"
+      }
+    ],
     "community": {
       "title": "社群支持者檔位",
       "description": "按月訂閱，享有數碼特權和名單展示。"
+    },
+    "oneTime": {
+      "title": "較傾向一次性支持？",
+      "description": "無需循環訂閱——以任意金額的單次付款支持 Pumpkin。",
+      "cta": "進行一次性捐助"
     },
     "perMonth": "每月",
     "monthlyPrice": "{amount} / 月",
@@ -1277,15 +1311,27 @@
     },
     "corporate": {
       "title": "企業贊助",
-      "description": "透過致謝名單中的標誌展示和外部連結，推廣你的公司、主機服務或開發工具。",
+      "description": "面向 Minecraft 託管服務商、遊戲工作室與 Rust/Wasm 工具團隊，讓你的品牌直達服主與開發者。",
       "select": "選擇套餐",
-      "selectLabel": "選擇每月 {amount} 的{tier}套餐"
+      "selectLabel": "選擇每月 {amount} 的{tier}套餐",
+      "invoiceNote": "需要發票、按年結算或訂製合作方案？",
+      "contact": "在 Discord 聯絡團隊 →"
     },
     "corporatePerks": {
-      "corporateBronze": "致謝名單中的標誌與連結",
-      "corporateSilver": "優先展示的標誌與連結",
-      "corporateGold": "精選展示的標誌與連結",
-      "corporatePlatinum": "頂級展示的標誌與連結"
+      "corporateBronze": "贊助頁與 GitHub README 展示標誌與連結",
+      "corporateSilver": "首頁展示、贊助頁與 GitHub README 標誌與連結",
+      "corporateGold": "首頁、文件、贊助頁與 README 重點展示",
+      "corporatePlatinum": "首頁、文件、下載頁與 README 頂級展示位"
+    },
+    "founding": {
+      "eyebrow": "創始企業贊助商",
+      "title": "成為首間支持 Pumpkin 的企業。",
+      "body": "創始企業贊助商會在 pumpkinmc.org、官方文件與 GitHub 倉庫獲得優先曝光。",
+      "cta": "查看企業方案"
+    },
+    "infra": {
+      "title": "基礎設施與實物合作夥伴",
+      "signpath": "為 Pumpkin 官方發行版提供免費數碼程式碼簽署與證書。"
     },
     "partners": {
       "title": "合作夥伴與贊助者",

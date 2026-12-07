@@ -271,6 +271,16 @@
     "title": "プラグインの開発言語",
     "market": "またはマーケットからインストール"
   },
+  "homeSponsors": {
+    "eyebrow": "オープンソース · GPL-3.0",
+    "title": "コミュニティに支えられています。",
+    "body": "Pumpkinは有料プランなしで永久に無料です。スポンサーシップはコア開発、CIビルド、マーケットプレイスの運用を支えています。",
+    "cta": "Pumpkinを支援する",
+    "more": "他 {count} 名",
+    "count": "{count} 名のアクティブスポンサー",
+    "infraLabel": "コード署名",
+    "becomeCorporate": "初代法人スポンサーになる"
+  },
   "tryIt": {
     "title": "予備のマシンで試してみてください。",
     "body": "ファイルは 1 つだけです。今のサーバーの隣で起動してクライアントから接続し、移行前に自分のワールドでどこまで動くか確かめられます。",
@@ -460,6 +470,9 @@
     ],
     "quickStart": "クイックスタートガイド",
     "discordHelp": "Discord で質問する",
+    "sponsorTitle": "Pumpkinは完全無料 & GPL-3.0です。",
+    "sponsorBody": "バニラ互換性の加速、CIビルド、マーケットプレイス運用の支援にご協力ください。",
+    "sponsorCta": "開発を支援する",
     "terminal": {
       "label": "Pumpkin 起動アニメーションデモ",
       "running": "実行中",
@@ -683,12 +696,33 @@
     }
   },
   "sponsor": {
-    "title": "スポンサー",
-    "description": "Pumpkin のパートナーになりませんか。プロジェクトクレジット、コミュニティ特典、または企業ブランドの掲載が選べるスポンサーパッケージを用意しています。",
+    "title": "Pumpkinを支援する",
+    "description": "Pumpkinは完全無料・GPL-3.0でオープンに開発されています。スポンサーシップはコア開発時間、CI・マーケットプレイスのインフラ、より速いバニラ互換性実現に充てられます。",
     "manage": "スポンサー契約を管理 →",
+    "activeCount": "{count} 名のアクティブスポンサー",
+    "popular": "人気",
+    "impact": [
+      {
+        "title": "バニラ互換性の加速",
+        "body": "<tracker>パリティトラッカー</tracker>で追跡しているレッドストーン、エンティティ、ワールド生成、プロトコル更新の開発を支援します。"
+      },
+      {
+        "title": "インフラとMarket",
+        "body": "マルチプラットフォームCIランナー、market.pumpkinmc.org、ppmパッケージホスティング、公開テレメトリサーバーを維持します。"
+      },
+      {
+        "title": "完全無料 & GPL-3.0",
+        "body": "オープンコアの課金壁や独自エンタープライズ版なしで、Pumpkinの独立性とコミュニティ主導を維持します。"
+      }
+    ],
     "community": {
       "title": "コミュニティサポータープラン",
       "description": "デジタル特典とディレクトリ掲載が付く月額メンバーシップ。"
+    },
+    "oneTime": {
+      "title": "1回限りの寄付をご希望ですか？",
+      "description": "定期購読なしで、お好きな金額で1回だけPumpkinを支援できます。",
+      "cta": "1回限りの寄付をする"
     },
     "perMonth": "月額",
     "monthlyPrice": "{amount} / 月",
@@ -716,15 +750,27 @@
     },
     "corporate": {
       "title": "法人スポンサーシップ",
-      "description": "クレジット欄へのロゴ掲載と外部リンクを通じて、貴社やホスティングサービス、開発者向けツールをアピールできます。",
+      "description": "Minecraftホスティング事業者、ゲームスタジオ、Rust/Wasmツール開発チーム向け。サーバー管理者や開発者にブランドを届けます。",
       "select": "パッケージを選択",
-      "selectLabel": "月額 {amount} の {tier} パッケージを選択"
+      "selectLabel": "月額 {amount} の {tier} パッケージを選択",
+      "invoiceNote": "請求書払い、年額契約、またはカスタムパートナーシップをご希望ですか？",
+      "contact": "Discordでチームに相談する →"
     },
     "corporatePerks": {
-      "corporateBronze": "クレジットにロゴとリンクを掲載",
-      "corporateSilver": "クレジットに優先ロゴとリンクを掲載",
-      "corporateGold": "クレジットに注目ロゴとリンクを掲載",
-      "corporatePlatinum": "クレジットに最上位ロゴとリンクを掲載"
+      "corporateBronze": "スポンサーページとGitHub READMEへのロゴ・リンク掲載",
+      "corporateSilver": "トップページ、スポンサーページ、GitHub READMEへの掲載",
+      "corporateGold": "トップページ、ドキュメント、スポンサーページ、READMEでの注目掲載",
+      "corporatePlatinum": "トップページ、ドキュメント、ダウンロードページ、READMEの最上位掲載"
+    },
+    "founding": {
+      "eyebrow": "創設法人スポンサー",
+      "title": "Pumpkinを支援する最初の企業になりませんか。",
+      "body": "創設法人スポンサーはpumpkinmc.org、ドキュメント、GitHubリポジトリで最優先の露出を得られます。",
+      "cta": "法人プランを見る"
+    },
+    "infra": {
+      "title": "インフラ・現物支援パートナー",
+      "signpath": "公式Pumpkinリリース向けの無料デジタルコード署名および証明書提供。"
     },
     "partners": {
       "title": "パートナー & スポンサー",

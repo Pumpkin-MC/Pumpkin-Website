@@ -271,6 +271,16 @@
     "title": "Twórz wtyczki w",
     "market": "Lub zainstaluj jedną z Marketu"
   },
+  "homeSponsors": {
+    "eyebrow": "Open source · GPL-3.0",
+    "title": "Wspierany przez społeczność.",
+    "body": "Pumpkin jest darmowy na zawsze, bez płatnej wersji. Sponsoring finansuje rozwój rdzenia, buildy CI oraz hosting Marketplace.",
+    "cta": "Wesprzyj Pumpkin",
+    "more": "+{count} więcej",
+    "count": "{count} aktywnych sponsorów",
+    "infraLabel": "Podpisywanie kodu",
+    "becomeCorporate": "Zostań pierwszym sponsorem firmowym"
+  },
   "tryIt": {
     "title": "Wypróbuj na zapasowej maszynie.",
     "body": "To tylko jeden plik. Uruchom go obok obecnego serwera, połącz się klientem i sprawdź, co działa w Twoim świecie, zanim podejmiesz decyzję.",
@@ -460,6 +470,9 @@
     ],
     "quickStart": "Przewodnik szybkiego startu",
     "discordHelp": "Uzyskaj pomoc na Discord",
+    "sponsorTitle": "Pumpkin jest w 100% darmowy i na licencji GPL-3.0.",
+    "sponsorBody": "Pomóż sfinansować szybszą zgodność z vanilla, buildy CI i hosting Marketplace.",
+    "sponsorCta": "Wesprzyj rozwój",
     "terminal": {
       "label": "Animowane demo uruchamiania Pumpkin",
       "running": "uruchomiony",
@@ -683,12 +696,33 @@
     }
   },
   "sponsor": {
-    "title": "Sponsoring",
-    "description": "Zostań partnerem Pumpkin. Wybierz pakiet sponsorski, aby otrzymać wzmiankę w podziękowaniach, przywileje społecznościowe lub ekspozycję marki firmowej.",
+    "title": "Wesprzyj Pumpkin",
+    "description": "Pumpkin jest w 100% darmowy, na licencji GPL-3.0 i rozwijany otwarcie. Twój sponsoring finansuje czas programistów, infrastrukturę CI i Marketplace oraz szybszą zgodność z vanilla.",
     "manage": "Zarządzaj sponsoringiem →",
+    "activeCount": "{count} aktywnych sponsorów",
+    "popular": "Popularny",
+    "impact": [
+      {
+        "title": "Szybsza zgodność z vanilla",
+        "body": "Finansuje prace nad redstone, bytami, generowaniem świata i aktualizacjami protokołu śledzonymi w naszym <tracker>trackerze zgodności</tracker>."
+      },
+      {
+        "title": "Infrastruktura i Market",
+        "body": "Pokrywa koszty wieloplatformowych runnerów CI, market.pumpkinmc.org, hostingu pakietów ppm i serwerów otwartej telemetrii."
+      },
+      {
+        "title": "100% darmowy i GPL-3.0",
+        "body": "Utrzymuje niezależność Pumpkin w rękach społeczności — bez paywalli open-core i bez płatnej wersji enterprise."
+      }
+    ],
     "community": {
       "title": "Progi wsparcia społeczności",
       "description": "Miesięczne członkostwo z cyfrowymi przywilejami i wyróżnieniem na liście."
+    },
+    "oneTime": {
+      "title": "Wolisz jednorazowe wsparcie?",
+      "description": "Bez cyklicznej subskrypcji — wesprzyj Pumpkin jednorazową wpłatą dowolnej kwoty.",
+      "cta": "Przekaż jednorazową darowiznę"
     },
     "perMonth": "miesięcznie",
     "monthlyPrice": "{amount} / mies.",
@@ -716,15 +750,27 @@
     },
     "corporate": {
       "title": "Sponsoring firmowy",
-      "description": "Promuj swoją firmę, hosting lub narzędzia deweloperskie poprzez ekspozycję logo i linki wychodzące w naszych podziękowaniach.",
+      "description": "Dla firm hostingowych Minecraft, studiów gier i zespołów narzędzi Rust/Wasm. Pokaż swoją markę administratorom serwerów i programistom.",
       "select": "Wybierz pakiet",
-      "selectLabel": "Wybierz pakiet {tier} za {amount} miesięcznie"
+      "selectLabel": "Wybierz pakiet {tier} za {amount} miesięcznie",
+      "invoiceNote": "Potrzebujesz faktury, rozliczenia rocznego lub indywidualnego pakietu partnerskiego?",
+      "contact": "Porozmawiaj z zespołem na Discordzie →"
     },
     "corporatePerks": {
-      "corporateBronze": "Logo i link w podziękowaniach",
-      "corporateSilver": "Priorytetowe logo i link w podziękowaniach",
-      "corporateGold": "Wyróżnione logo i link w podziękowaniach",
-      "corporatePlatinum": "Najwyższe logo i link w podziękowaniach"
+      "corporateBronze": "Logo i link na stronie sponsorów oraz w GitHub README",
+      "corporateSilver": "Prezentacja na stronie głównej, stronie sponsorów i w GitHub README",
+      "corporateGold": "Wyróżnienie na stronie głównej, w dokumentacji, na stronie sponsorów i w README",
+      "corporatePlatinum": "Najwyższa pozycja na stronie głównej, w dokumentacji, na stronie pobierania i w README"
+    },
+    "founding": {
+      "eyebrow": "Założycielski sponsor firmowy",
+      "title": "Bądź pierwszą firmą, która wesprze Pumpkin.",
+      "body": "Założycielscy sponsorzy firmowi otrzymują priorytetową widoczność na pumpkinmc.org, w dokumentacji oraz w repozytorium GitHub.",
+      "cta": "Zobacz pakiety firmowe"
+    },
+    "infra": {
+      "title": "Partnerzy infrastrukturalni i rzeczowi",
+      "signpath": "Darmowe cyfrowe podpisywanie kodu i certyfikat dla oficjalnych wydań Pumpkin."
     },
     "partners": {
       "title": "Partnerzy i sponsorzy",

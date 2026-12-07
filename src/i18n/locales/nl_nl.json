@@ -271,6 +271,16 @@
     "title": "Schrijf plugins in",
     "market": "Of installeer er een via de Marktplaats"
   },
+  "homeSponsors": {
+    "eyebrow": "Open source · GPL-3.0",
+    "title": "Gesteund door de community.",
+    "body": "Pumpkin is voor altijd gratis zonder betaalde versie. Sponsoring financiert kernontwikkeling, CI-builds en hosting van de Marketplace.",
+    "cta": "Sponsor Pumpkin",
+    "more": "+{count} meer",
+    "count": "{count} actieve sponsors",
+    "infraLabel": "Code signing",
+    "becomeCorporate": "Word onze eerste zakelijke sponsor"
+  },
   "tryIt": {
     "title": "Probeer het op een reservemachine.",
     "body": "Het is één bestand. Draai het naast je huidige server, verbind er met een client mee en kijk wat werkt voor jouw wereld voordat je overstapt.",
@@ -460,6 +470,9 @@
     ],
     "quickStart": "Snelstartgids",
     "discordHelp": "Vraag hulp op Discord",
+    "sponsorTitle": "Pumpkin is 100% gratis & GPL-3.0.",
+    "sponsorBody": "Help mee om snellere vanilla-pariteit, CI-builds en Marketplace-hosting te financieren.",
+    "sponsorCta": "Steun de ontwikkeling",
     "terminal": {
       "label": "Geanimeerde opstartdemo van Pumpkin",
       "running": "actief",
@@ -683,12 +696,33 @@
     }
   },
   "sponsor": {
-    "title": "Sponsoren",
-    "description": "Word partner van Pumpkin. Kies een sponsorpakket voor vermelding in de credits, communityvoordelen of zakelijke merkvermelding.",
+    "title": "Steun Pumpkin",
+    "description": "Pumpkin is 100% gratis, GPL-3.0 en open ontwikkeld. Jouw sponsoring financiert ontwikkeltijd, CI- en Marketplace-infrastructuur en snellere vanilla-pariteit.",
     "manage": "Sponsorschap beheren →",
+    "activeCount": "{count} actieve sponsors",
+    "popular": "Populair",
+    "impact": [
+      {
+        "title": "Snellere vanilla-pariteit",
+        "body": "Financiert gerichte ontwikkeling aan redstone, entiteiten, wereldgeneratie en protocol-updates op onze <tracker>pariteitstracker</tracker>."
+      },
+      {
+        "title": "Infrastructuur & Market",
+        "body": "Dekt multi-platform CI-runners, market.pumpkinmc.org, ppm-pakkethosting en open telemetrieservers."
+      },
+      {
+        "title": "100% gratis & GPL-3.0",
+        "body": "Houdt Pumpkin onafhankelijk en van de community—geen open-core betaalmuur, geen gesloten enterprise-versie."
+      }
+    ],
     "community": {
       "title": "Community-supporterniveaus",
       "description": "Maandelijks lidmaatschap met digitale voordelen en vermelding in het overzicht."
+    },
+    "oneTime": {
+      "title": "Liever een eenmalige bijdrage?",
+      "description": "Geen doorlopend abonnement—steun Pumpkin met een eenmalige betaling naar keuze.",
+      "cta": "Eenmalig doneren"
     },
     "perMonth": "per maand",
     "monthlyPrice": "{amount} / maand",
@@ -716,15 +750,27 @@
     },
     "corporate": {
       "title": "Zakelijke sponsoring",
-      "description": "Promoot je bedrijf, hostingdienst of ontwikkelaarstools met logoplaatsing en uitgaande links in onze credits.",
+      "description": "Voor Minecraft-hostingproviders, gamestudio's en Rust/Wasm-toolingteams. Zet je merk in beeld bij serverbeheerders en ontwikkelaars.",
       "select": "Kies pakket",
-      "selectLabel": "Kies het pakket {tier} voor {amount} per maand"
+      "selectLabel": "Kies het pakket {tier} voor {amount} per maand",
+      "invoiceNote": "Factuur, jaarlijkse betaling of een maatwerk-partnerschap nodig?",
+      "contact": "Praat met het team op Discord →"
     },
     "corporatePerks": {
-      "corporateBronze": "Logo & link in credits",
-      "corporateSilver": "Prioriteitslogo & link in credits",
-      "corporateGold": "Uitgelicht logo & link in credits",
-      "corporatePlatinum": "Topniveau logo & link in credits"
+      "corporateBronze": "Logo & link op de sponsorpagina en GitHub-README",
+      "corporateSilver": "Startpagina-vermelding, sponsorpagina & GitHub-README",
+      "corporateGold": "Uitgelicht op startpagina, documentatie, sponsorpagina & README",
+      "corporatePlatinum": "Topplaatsing op startpagina, documentatie, downloadpagina & README"
+    },
+    "founding": {
+      "eyebrow": "Eerste zakelijke sponsor",
+      "title": "Word het eerste bedrijf dat Pumpkin steunt.",
+      "body": "Eerste zakelijke sponsors krijgen prominente zichtbaarheid op pumpkinmc.org, onze documentatie en de GitHub-repository.",
+      "cta": "Bekijk zakelijke pakketten"
+    },
+    "infra": {
+      "title": "Infrastructuur- & in-kind partners",
+      "signpath": "Gratis digitale code signing en certificaat voor officiële Pumpkin-releases."
     },
     "partners": {
       "title": "Partners & Sponsors",

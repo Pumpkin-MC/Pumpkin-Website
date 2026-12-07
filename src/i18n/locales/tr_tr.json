@@ -271,6 +271,16 @@
     "title": "Eklenti yazabileceğin diller",
     "market": "Hazır eklentiler için eklenti pazarına göz at"
   },
+  "homeSponsors": {
+    "eyebrow": "Açık kaynak · GPL-3.0",
+    "title": "Topluluk tarafından destekleniyor.",
+    "body": "Pumpkin ücretli sürümü olmadan sonsuza dek ücretsizdir. Sponsorluklar çekirdek geliştirmeyi, CI derlemelerini ve Marketplace barındırmasını finanse eder.",
+    "cta": "Pumpkin'e sponsor ol",
+    "more": "+{count} daha",
+    "count": "{count} aktif sponsor",
+    "infraLabel": "Kod imzalama",
+    "becomeCorporate": "Kurucu kurumsal sponsor olun"
+  },
   "tryIt": {
     "title": "Boştaki bir bilgisayarda dene.",
     "body": "Tek bir dosyayla çalışır. Mevcut sunucunu kullanmaya devam ederken Pumpkin'i de çalıştırıp oyundan bağlanabilirsin. Geçiş yapmadan önce kendi dünyanda hangi özelliklerin çalıştığını dene.",
@@ -1021,6 +1031,9 @@
     ],
     "quickStart": "Hızlı başlangıç rehberi",
     "discordHelp": "Discord'dan yardım al",
+    "sponsorTitle": "Pumpkin %100 ücretsiz ve GPL-3.0 lisanslıdır.",
+    "sponsorBody": "Daha hızlı vanilla uyumluluğu, CI derlemeleri ve Marketplace barındırmasına destek olun.",
+    "sponsorCta": "Geliştirmeyi destekle",
     "terminal": {
       "label": "Pumpkin sunucusunun başlatılmasını gösteren animasyon",
       "running": "çalışıyor",
@@ -1244,12 +1257,33 @@
     }
   },
   "sponsor": {
-    "title": "Sponsorluk",
-    "description": "Pumpkin'e destek olun. Destekçi listesinde yer almak, topluluk ayrıcalıklarından yararlanmak veya markanızı tanıtmak için bir sponsorluk paketi seçin.",
+    "title": "Pumpkin'i Destekle",
+    "description": "Pumpkin %100 ücretsiz, GPL-3.0 lisanslı ve açık olarak geliştirilir. Sponsorluğunuz çekirdek mühendislik zamanını, CI ve Marketplace altyapısını ve daha hızlı vanilla uyumluluğunu finanse eder.",
     "manage": "Sponsorluğu yönet →",
+    "activeCount": "{count} aktif sponsor",
+    "popular": "Popüler",
+    "impact": [
+      {
+        "title": "Daha hızlı vanilla uyumluluğu",
+        "body": "<tracker>Uyumluluk takipçimizde</tracker> izlenen kızıltaş, varlıklar, dünya üretimi ve protokol güncellemeleri için odaklanmış geliştirmeyi finanse eder."
+      },
+      {
+        "title": "Altyapı ve Market",
+        "body": "Çok platformlu CI sunucularını, market.pumpkinmc.org'u, ppm paket barındırmasını ve açık telemetri sunucularını karşılar."
+      },
+      {
+        "title": "%100 ücretsiz ve GPL-3.0",
+        "body": "Pumpkin'i bağımsız ve topluluğa ait tutar — ücretli özellik kilidi yok, kapalı kurumsal sürüm yok."
+      }
+    ],
     "community": {
       "title": "Topluluk destek paketleri",
       "description": "Dijital ayrıcalıklar sunan ve destekçi listesinde yer almanızı sağlayan aylık üyelik."
+    },
+    "oneTime": {
+      "title": "Tek seferlik katkıyı mı tercih edersiniz?",
+      "description": "Yinelenen abonelik olmadan — dilediğiniz tutarda tek seferlik ödemeyle Pumpkin'i destekleyin.",
+      "cta": "Tek seferlik bağış yap"
     },
     "perMonth": "aylık",
     "monthlyPrice": "{amount} / ay",
@@ -1277,15 +1311,27 @@
     },
     "corporate": {
       "title": "Kurumsal sponsorluk",
-      "description": "Destekçi listemizde logonuz ve sitenize yönlendiren bağlantılarla şirketinizi, barındırma hizmetinizi veya geliştirici araçlarınızı tanıtın.",
+      "description": "Minecraft sunucu sağlayıcıları, oyun stüdyoları ve Rust/Wasm araç ekipleri için. Markanızı sunucu yöneticileri ve geliştiricilerin önüne çıkarın.",
       "select": "Paketi seç",
-      "selectLabel": "Aylık {amount} karşılığında {tier} paketini seç"
+      "selectLabel": "Aylık {amount} karşılığında {tier} paketini seç",
+      "invoiceNote": "Fatura, yıllık ödeme veya özel bir ortaklık paketi mi gerekiyor?",
+      "contact": "Discord'da ekiple konuşun →"
     },
     "corporatePerks": {
-      "corporateBronze": "Destekçi listesinde logo ve bağlantı",
-      "corporateSilver": "Destekçi listesinde öncelikli konumda logo ve bağlantı",
-      "corporateGold": "Destekçi listesinde öne çıkarılan logo ve bağlantı",
-      "corporatePlatinum": "Destekçi listesinin en üst kademesinde logo ve bağlantı"
+      "corporateBronze": "Sponsor sayfasında ve GitHub README'de logo ve bağlantı",
+      "corporateSilver": "Ana sayfa vitrini, Sponsor sayfası ve GitHub README",
+      "corporateGold": "Ana sayfa, Dokümanlar, Sponsor sayfası ve README'de öne çıkarma",
+      "corporatePlatinum": "Ana sayfa, Dokümanlar, İndirme sayfası ve README'de en üst yerleşim"
+    },
+    "founding": {
+      "eyebrow": "Kurucu kurumsal sponsor",
+      "title": "Pumpkin'i destekleyen ilk şirket olun.",
+      "body": "Kurucu kurumsal sponsorlar pumpkinmc.org, dokümantasyon ve GitHub deposunda öncelikli görünürlük elde eder.",
+      "cta": "Kurumsal paketleri gör"
+    },
+    "infra": {
+      "title": "Altyapı ve Ayni Destek Ortakları",
+      "signpath": "Resmî Pumpkin sürümleri için ücretsiz dijital kod imzalama ve sertifika."
     },
     "partners": {
       "title": "İş ortakları ve sponsorlar",

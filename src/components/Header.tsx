@@ -4,7 +4,7 @@ import { rich } from "../i18n/rich";
 import { GITHUB_URL, MARKET_URL } from "../links";
 import { withBase } from "../lib/url";
 import { getMenuPanels, type MenuPanel } from "./menu";
-import { ChevronDownIcon, CloseIcon, ExternalIcon, GitHubIcon, GlobeIcon, MenuIcon } from "./icons";
+import { ChevronDownIcon, CloseIcon, ExternalIcon, GitHubIcon, GlobeIcon, HeartIcon, MenuIcon } from "./icons";
 
 const DESKTOP_QUERY = "(min-width: 60rem)";
 const CLOSE_DELAY_MS = 120;
@@ -257,6 +257,15 @@ export function Header() {
 
           <div className="flex w-full flex-wrap items-center justify-center gap-2 pt-4 pb-1 nav:ml-auto nav:w-auto nav:p-0">
             <LanguageSwitcher />
+            <a
+              href={withBase("/sponsor/")}
+              aria-label={t.nav.panels.community.sponsor.label}
+              title={t.nav.panels.community.sponsor.label}
+              className={`${squareButton} gap-1.5 px-3 text-[0.85rem] font-bold hover:text-pumpkin`}
+            >
+              <HeartIcon className="size-4 text-pumpkin" />
+              <span>{t.nav.panels.community.sponsor.label}</span>
+            </a>
             <a href={GITHUB_URL} aria-label="GitHub" className={`${squareButton} w-10.5`}>
               <GitHubIcon className="size-5" />
             </a>

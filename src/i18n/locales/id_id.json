@@ -271,6 +271,16 @@
     "title": "Tulis plugin dalam",
     "market": "Atau pasang satu dari Pasar"
   },
+  "homeSponsors": {
+    "eyebrow": "Open source · GPL-3.0",
+    "title": "Didukung oleh komunitas.",
+    "body": "Pumpkin gratis selamanya tanpa paket berbayar. Sponsor mendanai pengembangan inti, build CI, dan hosting Marketplace.",
+    "cta": "Sponsori Pumpkin",
+    "more": "+{count} lainnya",
+    "count": "{count} sponsor aktif",
+    "infraLabel": "Penandatanganan kode",
+    "becomeCorporate": "Jadilah sponsor perusahaan pendiri"
+  },
   "tryIt": {
     "title": "Coba di mesin cadangan.",
     "body": "Hanya satu berkas. Jalankan berdampingan dengan server Anda saat ini, arahkan klien ke sana, dan lihat apa yang bekerja untuk dunia Anda sebelum beralih sepenuhnya.",
@@ -460,6 +470,9 @@
     ],
     "quickStart": "Panduan mulai cepat",
     "discordHelp": "Dapatkan bantuan di Discord",
+    "sponsorTitle": "Pumpkin 100% gratis & GPL-3.0.",
+    "sponsorBody": "Bantu danai paritas vanilla lebih cepat, build CI, dan hosting Marketplace.",
+    "sponsorCta": "Sponsori pengembangan",
     "terminal": {
       "label": "Demo animasi startup Pumpkin",
       "running": "berjalan",
@@ -683,12 +696,33 @@
     }
   },
   "sponsor": {
-    "title": "Sponsorship",
-    "description": "Bermitra dengan Pumpkin. Pilih paket sponsor untuk pencantuman kredit proyek, keuntungan komunitas, atau penempatan merek perusahaan.",
+    "title": "Danai Pumpkin",
+    "description": "Pumpkin 100% gratis, berlisensi GPL-3.0, dan dibangun secara terbuka. Sponsor Anda mendanai waktu pengembangan inti, infrastruktur CI & Marketplace, serta paritas vanilla yang lebih cepat.",
     "manage": "Kelola sponsorship →",
+    "activeCount": "{count} sponsor aktif",
+    "popular": "Populer",
+    "impact": [
+      {
+        "title": "Paritas vanilla lebih cepat",
+        "body": "Mendanai pengembangan fokus pada redstone, entitas, generasi dunia, dan pembaruan protokol di <tracker>pelacak paritas</tracker> kami."
+      },
+      {
+        "title": "Infrastruktur & Market",
+        "body": "Menanggung runner CI lintas platform, market.pumpkinmc.org, hosting paket ppm, dan server telemetri terbuka."
+      },
+      {
+        "title": "100% gratis & GPL-3.0",
+        "body": "Menjaga Pumpkin tetap independen dan milik komunitas—tanpa paywall open-core, tanpa paket enterprise berbayar."
+      }
+    ],
     "community": {
       "title": "Tingkatan Pendukung Komunitas",
       "description": "Keanggotaan bulanan dengan keuntungan digital dan pengakuan di direktori."
+    },
+    "oneTime": {
+      "title": "Lebih suka kontribusi satu kali?",
+      "description": "Tanpa langganan berulang—dukung Pumpkin dengan satu kali pembayaran berapa pun jumlahnya.",
+      "cta": "Berikan donasi satu kali"
     },
     "perMonth": "per bulan",
     "monthlyPrice": "{amount} / bulan",
@@ -716,15 +750,27 @@
     },
     "corporate": {
       "title": "Sponsorship Korporat",
-      "description": "Promosikan perusahaan, layanan hosting, atau alat pengembang Anda dengan penempatan logo dan tautan keluar di kredit kami.",
+      "description": "Dirancang untuk penyedia hosting Minecraft, studio game, dan tim alat Rust/Wasm. Tampilkan merek Anda di hadapan admin server dan pengembang.",
       "select": "Pilih paket",
-      "selectLabel": "Pilih paket {tier} seharga {amount} per bulan"
+      "selectLabel": "Pilih paket {tier} seharga {amount} per bulan",
+      "invoiceNote": "Butuh faktur, penagihan tahunan, atau paket kemitraan khusus?",
+      "contact": "Hubungi tim di Discord →"
     },
     "corporatePerks": {
-      "corporateBronze": "Logo & tautan di kredit",
-      "corporateSilver": "Logo & tautan prioritas di kredit",
-      "corporateGold": "Logo & tautan unggulan di kredit",
-      "corporatePlatinum": "Logo & tautan tingkat teratas di kredit"
+      "corporateBronze": "Logo & tautan di halaman Sponsor dan README GitHub",
+      "corporateSilver": "Tampil di Beranda, halaman Sponsor & README GitHub",
+      "corporateGold": "Unggulan di Beranda, Dokumentasi, halaman Sponsor & README",
+      "corporatePlatinum": "Penempatan teratas di Beranda, Dokumentasi, Unduhan & README"
+    },
+    "founding": {
+      "eyebrow": "Sponsor perusahaan pendiri",
+      "title": "Jadilah perusahaan pertama yang mendukung Pumpkin.",
+      "body": "Sponsor perusahaan pendiri mendapatkan visibilitas utama di pumpkinmc.org, dokumentasi kami, dan repositori GitHub.",
+      "cta": "Lihat paket perusahaan"
+    },
+    "infra": {
+      "title": "Mitra Infrastruktur & In-Kind",
+      "signpath": "Penandatanganan kode digital dan sertifikat gratis untuk rilis resmi Pumpkin."
     },
     "partners": {
       "title": "Mitra & Sponsor",

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ButtonLink } from "../../components/Button";
-import { DownloadIcon } from "../../components/icons";
+import { DownloadIcon, HeartIcon } from "../../components/icons";
+import { withBase } from "../../lib/url";
 import { languageTag, useI18n } from "../../i18n";
 import { formatMessage, formatTimestamp } from "../../i18n/format";
 import { rich, type RichTags } from "../../i18n/rich";
@@ -487,6 +488,20 @@ export default function Download() {
           </div>
 
           <InstallCommand channel={channel} />
+        </div>
+
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-2 border-white/15 bg-surface px-5 py-3.5">
+          <p className="text-sm text-muted">
+            <strong className="font-bold text-fg">{t.download.sponsorTitle}</strong>{" "}
+            {t.download.sponsorBody}
+          </p>
+          <a
+            href={withBase("/sponsor/")}
+            className="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-pumpkin hover:text-fg"
+          >
+            <HeartIcon className="size-4" />
+            {t.download.sponsorCta}
+          </a>
         </div>
       </section>
 

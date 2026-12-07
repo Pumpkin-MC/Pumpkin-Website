@@ -271,6 +271,16 @@
     "title": "Write plugins in",
     "market": "Or install one from the Market"
   },
+  "homeSponsors": {
+    "eyebrow": "Open source · GPL-3.0",
+    "title": "Backed by the community.",
+    "body": "Pumpkin is free forever with no paid tier. Sponsorships fund core development, CI builds, and marketplace hosting.",
+    "cta": "Sponsor Pumpkin",
+    "more": "+{count} more",
+    "count": "{count} active sponsors",
+    "infraLabel": "Code signing",
+    "becomeCorporate": "Become a founding corporate sponsor"
+  },
   "tryIt": {
     "title": "Try it on a spare machine.",
     "body": "It's one file. Run it next to your current server, point a client at it, and see what works for your world before you commit.",
@@ -1021,6 +1031,9 @@
     ],
     "quickStart": "Quick start guide",
     "discordHelp": "Get help on Discord",
+    "sponsorTitle": "Pumpkin is 100% free & GPL-3.0.",
+    "sponsorBody": "Help fund faster vanilla parity, CI builds, and marketplace hosting.",
+    "sponsorCta": "Sponsor development",
     "terminal": {
       "label": "Animated Pumpkin startup demo",
       "running": "running",
@@ -1244,12 +1257,33 @@
     }
   },
   "sponsor": {
-    "title": "Sponsorship",
-    "description": "Partner with Pumpkin. Select a sponsorship package for project credits, community perks, or corporate brand placement.",
+    "title": "Fund Pumpkin",
+    "description": "Pumpkin is 100% free, GPL-3.0, and built in the open. Your sponsorship funds core engineering time, CI & marketplace infrastructure, and faster vanilla parity.",
     "manage": "Manage sponsorship →",
+    "activeCount": "{count} active sponsors",
+    "popular": "Popular",
+    "impact": [
+      {
+        "title": "Faster vanilla parity",
+        "body": "Funds focused engineering on redstone, entities, world generation, and protocol updates tracked on our <tracker>parity tracker</tracker>."
+      },
+      {
+        "title": "Infrastructure & Market",
+        "body": "Covers multi-platform CI runners, market.pumpkinmc.org, ppm package hosting, and open telemetry servers."
+      },
+      {
+        "title": "100% free & GPL-3.0",
+        "body": "Keeps Pumpkin independent and community-owned—no open-core paywalls, no proprietary enterprise tier."
+      }
+    ],
     "community": {
       "title": "Community Supporter Tiers",
       "description": "Monthly membership with digital perks and directory recognition."
+    },
+    "oneTime": {
+      "title": "Prefer a one-time contribution?",
+      "description": "No recurring subscription—support Pumpkin with a single payment of any amount.",
+      "cta": "Make a one-time donation"
     },
     "perMonth": "per month",
     "monthlyPrice": "{amount} / month",
@@ -1277,15 +1311,27 @@
     },
     "corporate": {
       "title": "Corporate Sponsorship",
-      "description": "Promote your company, hosting service, or developer tools with logo placement and outbound links in our credits.",
+      "description": "Built for Minecraft hosting providers, game studios, and Rust/Wasm tooling teams. Put your brand in front of server admins and developers.",
       "select": "Select package",
-      "selectLabel": "Select {tier} package for {amount} per month"
+      "selectLabel": "Select {tier} package for {amount} per month",
+      "invoiceNote": "Need an invoice, annual billing, or a custom partnership package?",
+      "contact": "Talk to the team on Discord →"
     },
     "corporatePerks": {
-      "corporateBronze": "Logo & link in credits",
-      "corporateSilver": "Priority logo & link in credits",
-      "corporateGold": "Featured logo & link in credits",
-      "corporatePlatinum": "Top-tier logo & link in credits"
+      "corporateBronze": "Logo & link on Sponsor page and GitHub README",
+      "corporateSilver": "Homepage showcase, Sponsor page & GitHub README",
+      "corporateGold": "Featured on Homepage, Docs, Sponsor page & README",
+      "corporatePlatinum": "Top-tier placement across Homepage, Docs, Download & README"
+    },
+    "founding": {
+      "eyebrow": "Founding corporate sponsor",
+      "title": "Be the first company to back Pumpkin.",
+      "body": "Founding corporate sponsors receive prime visibility across pumpkinmc.org, our docs, and the GitHub repository.",
+      "cta": "View corporate tiers"
+    },
+    "infra": {
+      "title": "Infrastructure & In-Kind Partners",
+      "signpath": "Free digital code signing and certificate for official Pumpkin releases."
     },
     "partners": {
       "title": "Partners & Sponsors",
