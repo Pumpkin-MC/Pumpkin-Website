@@ -5556,7 +5556,7 @@
             {
               "number": 3548,
               "title": "Jukebox playback state never resumes after chunk or server reload",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implements disc playback, ejection, redstone/comparator output, statistics, and BlockChange game events on insertion and stop.",
@@ -6616,7 +6616,7 @@
             {
               "number": 3567,
               "title": "Waxing copper trapdoors resets their orientation and open state",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -8124,7 +8124,7 @@
             {
               "number": 3133,
               "title": "Lever: on_state_replaced ignores the piston `moved` flag, and normal_use returns Consume instead of Success",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -8525,7 +8525,7 @@
             {
               "number": 3567,
               "title": "Waxing copper trapdoors resets their orientation and open state",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3039,
@@ -9008,7 +9008,7 @@
             {
               "number": 4089,
               "title": "Firework Rockets All being Power 1",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 1551,
