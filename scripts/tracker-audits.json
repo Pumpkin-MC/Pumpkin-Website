@@ -88,11 +88,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/cave_spider.rs",
-          "sha256": "8676a5e9dc0d5e2b0f9c3f7828a7bdffd97529063eb0b920a3b67e355cfdfcf8"
+          "sha256": "8676a5e9dc0d5e2b0f9c3f7828a7bdffd97529063eb0b920a3b67e355cfdfcf8",
+          "codeSha256": "0a9dd440ee88ebb6078fab00fc5c5fbb9d2fe0c7c7520b05c11a4fbaf9a44aae"
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/spider.rs",
-          "sha256": "65eb9857e5984e4a7b6d3b4e59738c37e56f5d59fb35d064c59ac242b862b0c8"
+          "sha256": "65eb9857e5984e4a7b6d3b4e59738c37e56f5d59fb35d064c59ac242b862b0c8",
+          "codeSha256": "e0046f166cd040331f6feb0e3e212eec5870820d3459c3bd3074f3d39cfe69bc"
         }
       ],
       "evidence": [
@@ -633,7 +635,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/parrot.rs",
-          "sha256": "ed3c32c4c8962cbbf15527092a3a79e0f69390419b3b6794b6f9247de76dd468"
+          "sha256": "ed3c32c4c8962cbbf15527092a3a79e0f69390419b3b6794b6f9247de76dd468",
+          "codeSha256": "8df38de09a616cc4d9ebee3b72b60b4c00b54fa64d706e8548ccb0589886dfdd"
         }
       ],
       "evidence": [
@@ -668,15 +671,18 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/wolf.rs",
-          "sha256": "52ffff7ceebc13e277ef73479c355aa1fb333d334f156f1a9bebe5976fc9ee3c"
+          "sha256": "52ffff7ceebc13e277ef73479c355aa1fb333d334f156f1a9bebe5976fc9ee3c",
+          "codeSha256": "a7629c9955e0307b25cc338cd32d03e0bc5165e8d969e7b16cfce28d10c6b4c8"
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/goal/sit_when_ordered_to.rs",
-          "sha256": "36cbb018071b48d945b97112171dd3564267672d52f454f76db5eb5bf407f3fe"
+          "sha256": "36cbb018071b48d945b97112171dd3564267672d52f454f76db5eb5bf407f3fe",
+          "codeSha256": "5b304fd36d02eda26bf01affa71b73580988027bb74041489b495e3aeb7c7e9b"
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/behavior/neutral.rs",
-          "sha256": "3b3f5a42c12dafeaa4936eb793589de8ab466e6eb0ceacff84a07505c1b4e57f"
+          "sha256": "3b3f5a42c12dafeaa4936eb793589de8ab466e6eb0ceacff84a07505c1b4e57f",
+          "codeSha256": "bd8781225b5ce06dd436b652e9029b6753d6f25621ad241aee6eb9b8774c9050"
         }
       ],
       "evidence": [
@@ -1103,7 +1109,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/evoker.rs",
-          "sha256": "a93417627c19aabece9fc81ec2a333d96ddc3f73f4f503d3a7bd53f6adf5d737"
+          "sha256": "a93417627c19aabece9fc81ec2a333d96ddc3f73f4f503d3a7bd53f6adf5d737",
+          "codeSha256": "a2853029f2de053e0c835fcb1bdd045c65bcc8571fb6b75c939646f7f2a584fa"
         }
       ],
       "evidence": [
@@ -1138,7 +1145,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/witch.rs",
-          "sha256": "e9ab7b82f77db34fb94b270ee524a2ac44017a3ce97b2de5794f19a54790eb89"
+          "sha256": "e9ab7b82f77db34fb94b270ee524a2ac44017a3ce97b2de5794f19a54790eb89",
+          "codeSha256": "d038e4118b2b514d70f7f700ca318dd769810180e46f6aa8acdf0441a3dfc452"
         }
       ],
       "evidence": [
@@ -1208,7 +1216,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/horse.rs",
-          "sha256": "ae4504626ae9f001272869b570b0d8886d1f0b2f9310f7f31aae317661d5d85f"
+          "sha256": "ae4504626ae9f001272869b570b0d8886d1f0b2f9310f7f31aae317661d5d85f",
+          "codeSha256": "295f5d98ac647004946e3ecaf3a33fba47caff5f5885399917fe517261494d06"
         }
       ],
       "evidence": [
@@ -1243,7 +1252,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/donkey.rs",
-          "sha256": "4ec084f56098fb9afb9b256266bf00110814205241e52a16372d71db0e71d481"
+          "sha256": "4ec084f56098fb9afb9b256266bf00110814205241e52a16372d71db0e71d481",
+          "codeSha256": "7161ddc81966755e15a5f70fdb1e1fe8c2907db9810ce745eb163885aecb7907"
         }
       ],
       "evidence": [
@@ -1278,7 +1288,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/mule.rs",
-          "sha256": "06b57020ccee9d329390805e94de795f3033158a6d39cd9be2bb941565bc69d7"
+          "sha256": "06b57020ccee9d329390805e94de795f3033158a6d39cd9be2bb941565bc69d7",
+          "codeSha256": "f2315f40c08f58c02bbf754c9299886894005142990f3695b69ed19c082a81e8"
         }
       ],
       "evidence": [
@@ -1313,7 +1324,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/skeleton_horse.rs",
-          "sha256": "1fa1b87e0261d8dabb07ea77ae83ec4bf3e3017550499d8fb639f9c34bca43b8"
+          "sha256": "1fa1b87e0261d8dabb07ea77ae83ec4bf3e3017550499d8fb639f9c34bca43b8",
+          "codeSha256": "84ecfcfa416f049c43b29a785ad80cf2e068dcf4b4bedcd5659bbb9ac38b7c5c"
         }
       ],
       "evidence": [
@@ -1348,7 +1360,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/zombie_horse.rs",
-          "sha256": "d8fa039d03a637444e743f0ed5442a0c99427ba479f6e01ae39b705e258ecd0e"
+          "sha256": "d8fa039d03a637444e743f0ed5442a0c99427ba479f6e01ae39b705e258ecd0e",
+          "codeSha256": "a6d9405ba664e0d5d37eb304944b8861afbdb59504f5cafc551d776e58b9ed65"
         }
       ],
       "evidence": [
@@ -1549,14 +1562,14 @@
       ],
       "files": [
         {
-          "source": "crates/pumpkin-core/src/entity/passive/goat.rs",
+          "source": "crates/pumpkin-core/src/entity/passive/goat/mod.rs",
           "sha256": "8cb3540b173b6176687e5d25b297f71ba78a4856e26cf099d4f7aafc01c62ff9"
         }
       ],
       "evidence": [
         {
           "label": "Reviewed behaviour and runtime hooks",
-          "source": "crates/pumpkin-core/src/entity/passive/goat.rs",
+          "source": "crates/pumpkin-core/src/entity/passive/goat/mod.rs",
           "line": 37
         }
       ],
@@ -1620,7 +1633,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/copper_golem.rs",
-          "sha256": "9c3136ddf2bc266b94ee4ef8a271c554dc5572cec7a93ceec99eb116ef150e48"
+          "sha256": "9c3136ddf2bc266b94ee4ef8a271c554dc5572cec7a93ceec99eb116ef150e48",
+          "codeSha256": "565cab722773ee9e392a3adfa6b85e2adf0bbf9da42303eef1ade1039dba5e59"
         }
       ],
       "evidence": [
@@ -1803,7 +1817,7 @@
       ],
       "files": [
         {
-          "source": "crates/pumpkin-core/src/entity/passive/nautilus.rs",
+          "source": "crates/pumpkin-core/src/entity/passive/nautilus/mod.rs",
           "sha256": "1310ba901d2e90544acb99def99bc749e6e5577bab6d0377ab337e5e3d916be5"
         },
         {
@@ -1814,7 +1828,7 @@
       "evidence": [
         {
           "label": "Reviewed behaviour and runtime hooks",
-          "source": "crates/pumpkin-core/src/entity/passive/nautilus.rs",
+          "source": "crates/pumpkin-core/src/entity/passive/nautilus/mod.rs",
           "line": 38
         },
         {
@@ -2200,7 +2214,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/item.rs",
-          "sha256": "29b8dd910df77e282b7721ea6a03256de75b6dd1bc993407ee48a989d79d4ab0"
+          "sha256": "29b8dd910df77e282b7721ea6a03256de75b6dd1bc993407ee48a989d79d4ab0",
+          "codeSha256": "bd613019fd9dbc3752a9b3a177df01fe5543371d955d3247849871b22724a758"
         }
       ],
       "evidence": [
@@ -2239,7 +2254,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/note.rs",
-          "sha256": "5c4cbdb6666f7f5380cf052cca4660352097371a655debb50ed285e7401d6ca0"
+          "sha256": "5c4cbdb6666f7f5380cf052cca4660352097371a655debb50ed285e7401d6ca0",
+          "codeSha256": "28c305938eb7f46b110efec9259705c48b9502a7be74e1cce31aea252989fc83"
         }
       ],
       "evidence": [
@@ -2273,11 +2289,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/dragon_egg.rs",
-          "sha256": "8693a3bc4e255c05f76201508e54b3225bcd4c46c4c38ba60252844b7c5236e0"
+          "sha256": "8693a3bc4e255c05f76201508e54b3225bcd4c46c4c38ba60252844b7c5236e0",
+          "codeSha256": "6929a78a4e2d12fdc44187d399745473b4dc83ed087698454db44f432ce64c47"
         },
         {
           "source": "crates/pumpkin-core/src/block/blocks/falling.rs",
-          "sha256": "8997ede001eb718c64ebbe46589e9b3a737ff5f3f94e4e521f81d9df6c617ad7"
+          "sha256": "8997ede001eb718c64ebbe46589e9b3a737ff5f3f94e4e521f81d9df6c617ad7",
+          "codeSha256": "64c94eae1b647a2e0f91a49e46386138810b6dfa523d6a26692ea310ab8b92b8"
         }
       ],
       "evidence": [
@@ -2386,11 +2404,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/zoglin.rs",
-          "sha256": "c0bca5d9c4e7bc5f6d4dd5273cf20e4feba176799d5811bd2b2c306e1bbb5151"
+          "sha256": "c0bca5d9c4e7bc5f6d4dd5273cf20e4feba176799d5811bd2b2c306e1bbb5151",
+          "codeSha256": "24d213c917c8b9d1e27bd81b6a715b257c66b86e278131cb8a14c2f1479618c3"
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/goal/active_target.rs",
-          "sha256": "cc1c5494f6bb8f04fc201723996f2a35ffe5355a2b180808e8badb832ff34202"
+          "sha256": "cc1c5494f6bb8f04fc201723996f2a35ffe5355a2b180808e8badb832ff34202",
+          "codeSha256": "a822d2034952d2c15fbf5dfc852970bf93ccfbe6dbf896fa5fc92e53612b48c2"
         }
       ],
       "evidence": [
@@ -2509,7 +2529,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/chests.rs",
-          "sha256": "c0e8e16a57df5f28b1d3d848cde7ddafe2028cbf4107259fcd79e1c7eeff5a6c"
+          "sha256": "c0e8e16a57df5f28b1d3d848cde7ddafe2028cbf4107259fcd79e1c7eeff5a6c",
+          "codeSha256": "97969b60a2483f4a9124ea3479166de74647ddcbc07fd9f0307dbe8e097021b4"
         }
       ],
       "evidence": [
@@ -2544,7 +2565,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/chiseled_bookshelf.rs",
-          "sha256": "829bd53a0709a69580dda67ae94ce422793264efa13acdf55735497da316e4ff"
+          "sha256": "829bd53a0709a69580dda67ae94ce422793264efa13acdf55735497da316e4ff",
+          "codeSha256": "06428baf03f91932b1878081701a061eb0776fbfff5a09699873a021b6bad923"
         }
       ],
       "evidence": [
@@ -2579,11 +2601,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/conduit.rs",
-          "sha256": "e4af890e97d0ad38700a11906f15061b3c39cb4c319853a41e08243a9b17e3ad"
+          "sha256": "e4af890e97d0ad38700a11906f15061b3c39cb4c319853a41e08243a9b17e3ad",
+          "codeSha256": "bded89901d7d76403fe9776d955ae8b02a729236f6ccd1d27304442c8523c8f1"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/conduit.rs",
-          "sha256": "24f008032f981a1983f1d155f60b318a813363f0b00edd4925a83a9f9d63dbab"
+          "sha256": "24f008032f981a1983f1d155f60b318a813363f0b00edd4925a83a9f9d63dbab",
+          "codeSha256": "2ccd7a5c735b9e20df9cdf94f4e4086adcf314f6773ca3c6a1246e344594638f"
         }
       ],
       "evidence": [
@@ -2623,7 +2647,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/dirt_path.rs",
-          "sha256": "474f84f1dad9fa8301c30e902c8d8061ebb417eed1927cbeb963a00f31c8067d"
+          "sha256": "474f84f1dad9fa8301c30e902c8d8061ebb417eed1927cbeb963a00f31c8067d",
+          "codeSha256": "33a397a5f001c910f3f6dbd3002c9d5f7984c6e0d8de630d3ddc68a2a126af25"
         }
       ],
       "evidence": [
@@ -2658,7 +2683,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/ender_chest.rs",
-          "sha256": "2373bd317a97cbd6da918b34a94bdfd6e0e2b28d902979a6466cc5836cf19621"
+          "sha256": "2373bd317a97cbd6da918b34a94bdfd6e0e2b28d902979a6466cc5836cf19621",
+          "codeSha256": "2f1533db54d3fec8c3d7e62051a3fce360f75b7154b4c1cbf3f9aa11230fe514"
         }
       ],
       "evidence": [
@@ -2693,7 +2719,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/infested.rs",
-          "sha256": "8c7ddc4b962f7f8b6eedcd46059aabb1739df63494843466fb170ba115e81480"
+          "sha256": "8c7ddc4b962f7f8b6eedcd46059aabb1739df63494843466fb170ba115e81480",
+          "codeSha256": "6de23384bf3d1539dc11c26b199d73d7b10db48553a5bc7998313934a62985ae"
         }
       ],
       "evidence": [
@@ -2728,11 +2755,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/jukebox.rs",
-          "sha256": "058eae08ea5c1f1e1c0feec3460b9ff7867c93d441243991f8cc7ead9f9bd2b1"
+          "sha256": "058eae08ea5c1f1e1c0feec3460b9ff7867c93d441243991f8cc7ead9f9bd2b1",
+          "codeSha256": "bfc3b45db04ca768332e4052ec4a0afab9b96c850a06333d95660ca12aa6b031"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/jukebox.rs",
-          "sha256": "98c33ba58426630777d7906692a9b041cab7c4831d0c283431d54b6e4a284bfa"
+          "sha256": "98c33ba58426630777d7906692a9b041cab7c4831d0c283431d54b6e4a284bfa",
+          "codeSha256": "bfcca7226bb98ef06540350ad3d04a71bc7dacc3813759d686055ebc3afa94fa"
         }
       ],
       "evidence": [
@@ -2772,11 +2801,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/shulker_box.rs",
-          "sha256": "81d139b5e20d0831a0166a9379d5f26cf4748be3bef81c78e170c50beb63a38c"
+          "sha256": "81d139b5e20d0831a0166a9379d5f26cf4748be3bef81c78e170c50beb63a38c",
+          "codeSha256": "2787135e9e2583ffb87507f77cf86f4223c08393c8fee81d48107faa6bc8f0bf"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/shulker_box.rs",
-          "sha256": "224f23ab1f9c73e84970746c7d2fecb544cf94511d2df3663c31286c2318bed3"
+          "sha256": "224f23ab1f9c73e84970746c7d2fecb544cf94511d2df3663c31286c2318bed3",
+          "codeSha256": "0ec5f872f145bcf45301f2144050ba78dd72d22ad9b2d42d51df0190de7fbc60"
         }
       ],
       "evidence": [
@@ -2816,11 +2847,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/structure_block.rs",
-          "sha256": "b07a7da70448de96889961aa09323d9627d1661c3b8fbf6ebeeb81e9030ec827"
+          "sha256": "b07a7da70448de96889961aa09323d9627d1661c3b8fbf6ebeeb81e9030ec827",
+          "codeSha256": "94d6558da8f6e527c06a82bbce12dc527d5130a6ca4d577be3edb227ea138a84"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/structure_block.rs",
-          "sha256": "b9b8cc5fbbfa2788bb491bca130136b762631b4ed2eab2cd92829be84bfa36e0"
+          "sha256": "b9b8cc5fbbfa2788bb491bca130136b762631b4ed2eab2cd92829be84bfa36e0",
+          "codeSha256": "6c75a4e4d39584e7c98dcd2156415b30c011b38ee5cfaa4c0358ef3db08c843d"
         }
       ],
       "evidence": [
@@ -2860,7 +2893,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/fire/fire.rs",
-          "sha256": "5c0595c1fc8c553e350d25d95b9caed6f9a90297fea6f0ae3a72f5c0c528d9da"
+          "sha256": "5c0595c1fc8c553e350d25d95b9caed6f9a90297fea6f0ae3a72f5c0c528d9da",
+          "codeSha256": "2b0b9402417392887648a4fa2adb17f8472f7d93674ce4be4fca456000359b9f"
         }
       ],
       "evidence": [
@@ -2895,7 +2929,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/sculk/sculk_catalyst.rs",
-          "sha256": "d694072a762376b8d37d39796a50524aaa4ef47fddaf93185e6c774a5f1c449c"
+          "sha256": "d694072a762376b8d37d39796a50524aaa4ef47fddaf93185e6c774a5f1c449c",
+          "codeSha256": "3a2d6841780c888211eb8f94355ec2e3e3b7244e6d67319b04a391bf9083d2f3"
         }
       ],
       "evidence": [
@@ -2930,7 +2965,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/piston/piston_extension.rs",
-          "sha256": "5e3969cdc1c7d1ea284404cc43f17ca90ae7acc8b9b158eb7c3175b6548226b8"
+          "sha256": "5e3969cdc1c7d1ea284404cc43f17ca90ae7acc8b9b158eb7c3175b6548226b8",
+          "codeSha256": "fab75a2939f5db469e4a3186cbb5342e01a45558f87fa74ab42482bc90c72c2c"
         }
       ],
       "evidence": [
@@ -2965,7 +3001,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/piston/piston_head.rs",
-          "sha256": "10f2e2f220c48c664e0d9bee82405c459cec5311a6f7b6ad34e0a24034860ef0"
+          "sha256": "10f2e2f220c48c664e0d9bee82405c459cec5311a6f7b6ad34e0a24034860ef0",
+          "codeSha256": "eddb9f4953c7f41a1042ee453ce8cefecc58ce74c97ebba41739ef4cb7ef5648"
         }
       ],
       "evidence": [
@@ -3000,11 +3037,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/piston/piston.rs",
-          "sha256": "748d0fb61029b2a0101b7f2e514fbb20c324c61b0a6e92bad0001127345b662f"
+          "sha256": "748d0fb61029b2a0101b7f2e514fbb20c324c61b0a6e92bad0001127345b662f",
+          "codeSha256": "0305cb7af1c10dfe8357cf87377d52d5bff84ed266457e7dd7ec89467f4e2624"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/piston.rs",
-          "sha256": "2ac1e7c17fa41617963f575b8bbeaa056917f510b05daec307b5834bfdfadc06"
+          "sha256": "2ac1e7c17fa41617963f575b8bbeaa056917f510b05daec307b5834bfdfadc06",
+          "codeSha256": "29391c338cb6f614405ce3449a923f53514523fcd7cf32cac469fc6c48c3cb71"
         }
       ],
       "evidence": [
@@ -3044,7 +3083,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/plant/big_dripleaf.rs",
-          "sha256": "65bdc508f779fa29f32f3eddb4b06ac80e75a9e4b322d85d8476d6a4698f8a22"
+          "sha256": "65bdc508f779fa29f32f3eddb4b06ac80e75a9e4b322d85d8476d6a4698f8a22",
+          "codeSha256": "ace937059997ed304731342de13dd58eb0daca8448b76a6edfb58fbd8c8b9859"
         }
       ],
       "evidence": [
@@ -3079,7 +3119,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/plant/lily_pad.rs",
-          "sha256": "9ff2ce62f9a912c5bff04f5fac71603236c86da4b04839bd92faa58b04398391"
+          "sha256": "9ff2ce62f9a912c5bff04f5fac71603236c86da4b04839bd92faa58b04398391",
+          "codeSha256": "83d8c6ba763563bc329735169b32e18e2198c75daabfafcba147bb27f6e09d6a"
         }
       ],
       "evidence": [
@@ -3114,7 +3155,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/plant/crop/gourds/stem.rs",
-          "sha256": "882ff9405d494924e1ded04aab6b823973bc04498f3a192e387056d68da0aa7d"
+          "sha256": "882ff9405d494924e1ded04aab6b823973bc04498f3a192e387056d68da0aa7d",
+          "codeSha256": "298c3b193f6bad690a8742adbe7c84a90790ac96e634f5dd20bcf2324f8600fd"
         }
       ],
       "evidence": [
@@ -3149,7 +3191,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/plant/sea_pickles.rs",
-          "sha256": "3e64b600e0d92c3006b091b52dd5705f2550d00bfd6e75826189c3ad3eeaa19d"
+          "sha256": "3e64b600e0d92c3006b091b52dd5705f2550d00bfd6e75826189c3ad3eeaa19d",
+          "codeSha256": "10f187c7a53351ac0b6fb20f387121b26c235aa2281b0f0ebc18c85c4193bf3d"
         }
       ],
       "evidence": [
@@ -3184,7 +3227,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/plant/sugar_cane.rs",
-          "sha256": "809feff47845cdc2eb76152a64fc6222d96ac8686779748ff11303949d0a322c"
+          "sha256": "809feff47845cdc2eb76152a64fc6222d96ac8686779748ff11303949d0a322c",
+          "codeSha256": "32560d4728bdc8e8eec798e9a7058f44b8ff533054726cac6e3edf4596d1b0cd"
         }
       ],
       "evidence": [
@@ -3219,7 +3263,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/activator_rail.rs",
-          "sha256": "87ca97ee06c7517157376290cd79a6cedc0922cfb5fc22432cc9c6a644650390"
+          "sha256": "87ca97ee06c7517157376290cd79a6cedc0922cfb5fc22432cc9c6a644650390",
+          "codeSha256": "a36326c801db9e2acb77425c41d0c4cc849df1bd959a095f93a25f58b102f73d"
         }
       ],
       "evidence": [
@@ -3254,7 +3299,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/powered_rail.rs",
-          "sha256": "2a3f1f7d1c9d552b8703aae58d77b10865c066427358e3437eca2bde5d0ed88d"
+          "sha256": "2a3f1f7d1c9d552b8703aae58d77b10865c066427358e3437eca2bde5d0ed88d",
+          "codeSha256": "d712b34f6669dffcc3aaa196e872a6be13cded366d1eac6dc704f1ef4f56e3e6"
         }
       ],
       "evidence": [
@@ -3382,7 +3428,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/tripwire.rs",
-          "sha256": "f5b7115d3d705614164881cd406b6d12b1a908b74ec36fe17153cdad32dd891e"
+          "sha256": "f5b7115d3d705614164881cd406b6d12b1a908b74ec36fe17153cdad32dd891e",
+          "codeSha256": "65e8d71ad9e9adae0a78f51191646cbbd816d95d108c3d92f8046fb25a358faf"
         }
       ],
       "evidence": [
@@ -3417,7 +3464,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/tripwire_hook.rs",
-          "sha256": "33e2e0b796f55d98dc97d576996bac9033882a7e24b155acd1bd77dce1238cb0"
+          "sha256": "33e2e0b796f55d98dc97d576996bac9033882a7e24b155acd1bd77dce1238cb0",
+          "codeSha256": "f99454015d214d4fb359ca8d1119f7741e482d11046f510abba2f48af9912f6a"
         }
       ],
       "evidence": [
@@ -3654,7 +3702,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/piglin.rs",
-          "sha256": "e376faa07dcd0a529d14949d214a7e30a7392cb9f58a9e87d639244b5660c2d8"
+          "sha256": "e376faa07dcd0a529d14949d214a7e30a7392cb9f58a9e87d639244b5660c2d8",
+          "codeSha256": "4bc1a1826e47b0d8bd8f9e07c4eb2a83340ea7ab7152d8328d009ce5f424845c"
         }
       ],
       "evidence": [
@@ -3689,7 +3738,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/piglin_brute.rs",
-          "sha256": "449e86304b4e742427008f528487f499ff7289f593b70fa0f2b18867054b5c36"
+          "sha256": "449e86304b4e742427008f528487f499ff7289f593b70fa0f2b18867054b5c36",
+          "codeSha256": "08898348603bbca85a0d2fa956ece713bf22fa0d1d3cce92ee2ee99c255c1c2e"
         }
       ],
       "evidence": [
@@ -4079,7 +4129,7 @@
       ],
       "files": [
         {
-          "source": "crates/pumpkin-core/src/entity/passive/happy_ghast.rs",
+          "source": "crates/pumpkin-core/src/entity/passive/happy_ghast/mod.rs",
           "sha256": "f9e008747d443b34c8bba09e3149fee451a5e7f66f5a747485d9e97e154e952c"
         },
         {
@@ -4090,7 +4140,7 @@
       "evidence": [
         {
           "label": "Reviewed behaviour and runtime hooks",
-          "source": "crates/pumpkin-core/src/entity/passive/happy_ghast.rs",
+          "source": "crates/pumpkin-core/src/entity/passive/happy_ghast/mod.rs",
           "line": 40
         },
         {
@@ -4124,7 +4174,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/rabbit.rs",
-          "sha256": "1d40e8111fea50bf215d44bbbd289b3aab5e95277527446e4df074d4ab9b4cef"
+          "sha256": "1d40e8111fea50bf215d44bbbd289b3aab5e95277527446e4df074d4ab9b4cef",
+          "codeSha256": "b1f5c99346b67916f83cfb3a0290216ee7f2b1825e212bc39bd625d9100a3346"
         }
       ],
       "evidence": [
@@ -4335,11 +4386,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/projectile/experience_bottle.rs",
-          "sha256": "51252671dcacef516c91618de152d85765953d10665d7bbfa081939fddf54643"
+          "sha256": "51252671dcacef516c91618de152d85765953d10665d7bbfa081939fddf54643",
+          "codeSha256": "090787da9351c18f5820f671a4b60fbadd531a050ae9c2075de4200df229f793"
         },
         {
           "source": "crates/pumpkin-core/src/item/items/experience_bottle.rs",
-          "sha256": "3593f482c6c62e4d1ab4e770d9e3b2aa4afa7d27c25262096c456317841b8028"
+          "sha256": "3593f482c6c62e4d1ab4e770d9e3b2aa4afa7d27c25262096c456317841b8028",
+          "codeSha256": "3473683f55c0138a662b84cba3bd42a37ab3eaccb96ecf415080bf671cc67235"
         }
       ],
       "evidence": [
@@ -4379,11 +4432,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/projectile/fishing_bobber.rs",
-          "sha256": "65b35f72a8b37a7349fbc33c7d5a79e395b64a6baf31b374fbfd5f607557fc3d"
+          "sha256": "65b35f72a8b37a7349fbc33c7d5a79e395b64a6baf31b374fbfd5f607557fc3d",
+          "codeSha256": "0c96d55402b0f9dc296e5331a456923869fc8a806a7128241c9d8e0f2e15b4e4"
         },
         {
           "source": "crates/pumpkin-core/src/item/items/fishing_rod.rs",
-          "sha256": "0fd7eea371bb15fdc6d804336cb550b68293560582381fb5a8988c0fc193d33e"
+          "sha256": "0fd7eea371bb15fdc6d804336cb550b68293560582381fb5a8988c0fc193d33e",
+          "codeSha256": "139a6d50d00aee2a351c3902d2ac1bcfc90cb54d01a5ccd95f03ad4174b7a060"
         }
       ],
       "evidence": [
@@ -4423,11 +4478,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/item/items/fishing_rod.rs",
-          "sha256": "0fd7eea371bb15fdc6d804336cb550b68293560582381fb5a8988c0fc193d33e"
+          "sha256": "0fd7eea371bb15fdc6d804336cb550b68293560582381fb5a8988c0fc193d33e",
+          "codeSha256": "139a6d50d00aee2a351c3902d2ac1bcfc90cb54d01a5ccd95f03ad4174b7a060"
         },
         {
           "source": "crates/pumpkin-core/src/entity/projectile/fishing_bobber.rs",
-          "sha256": "65b35f72a8b37a7349fbc33c7d5a79e395b64a6baf31b374fbfd5f607557fc3d"
+          "sha256": "65b35f72a8b37a7349fbc33c7d5a79e395b64a6baf31b374fbfd5f607557fc3d",
+          "codeSha256": "0c96d55402b0f9dc296e5331a456923869fc8a806a7128241c9d8e0f2e15b4e4"
         }
       ],
       "evidence": [
@@ -5567,7 +5624,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/decoration/armor_stand.rs",
-          "sha256": "5a65f88b5be4dc924d7061065e4b9a8d55f6f612acb0ffde735e2235b3a3fd3c"
+          "sha256": "5a65f88b5be4dc924d7061065e4b9a8d55f6f612acb0ffde735e2235b3a3fd3c",
+          "codeSha256": "1e06cf8bd3b4a0cb1acf04928ed7d2e24314511ac2f21c9955c27a26331d3263"
         }
       ],
       "evidence": [
@@ -5836,7 +5894,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/frogspawn.rs",
-          "sha256": "cfc31d0c7cfa9ccacccde9f774945b723daccd91f8e9acb81534c692d7715901"
+          "sha256": "cfc31d0c7cfa9ccacccde9f774945b723daccd91f8e9acb81534c692d7715901",
+          "codeSha256": "c2219d7b89cd36284b3cfc7c9217dda7cb7b9f9120740eaa2e7e9fcd728fa6c5"
         }
       ],
       "evidence": [
@@ -5861,7 +5920,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/bonemealable_feature_placer.rs",
-          "sha256": "df8a6c673f5c316038ee8403f392ae1d1059a7b5a4b729b91a49cc01471dbadd"
+          "sha256": "df8a6c673f5c316038ee8403f392ae1d1059a7b5a4b729b91a49cc01471dbadd",
+          "codeSha256": "a2d4a3234cac4b19457980353baaef031e816bab9cbe9e743e1e0e82a8b8a8f8"
         }
       ],
       "evidence": [
@@ -5886,7 +5946,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/dried_ghast.rs",
-          "sha256": "8960a6722f76dcb5e6d0c58481c5c589896727a3b824b9795aab880a2aeee6be"
+          "sha256": "8960a6722f76dcb5e6d0c58481c5c589896727a3b824b9795aab880a2aeee6be",
+          "codeSha256": "69f118b37aa5f067e66a855cc63109a841211988f8b7fa1dbe56c9584dc938b2"
         }
       ],
       "evidence": [
@@ -5911,7 +5972,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/huge_mushroom.rs",
-          "sha256": "779c0a94fbe648c357cad02c3d2f42531479a0b346565f24ac6979643fc15ae7"
+          "sha256": "779c0a94fbe648c357cad02c3d2f42531479a0b346565f24ac6979643fc15ae7",
+          "codeSha256": "b9c99e995a7a6a7e8a6451c7e1133057891f48b63b2c4a0cc791f2767774ce81"
         }
       ],
       "evidence": [
@@ -5936,7 +5998,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/potent_sulfur.rs",
-          "sha256": "2f74dfc6c5d6ab1b47570a043a7e2ae059cf9080482ddcd2f63f31ea2d2b66b0"
+          "sha256": "2f74dfc6c5d6ab1b47570a043a7e2ae059cf9080482ddcd2f63f31ea2d2b66b0",
+          "codeSha256": "52fb48c22e4d2e6790b25319911eb9be1ffbf009c12207f33a4e1a4808e10780"
         }
       ],
       "evidence": [
@@ -5961,7 +6024,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/plant/pale_hanging_moss.rs",
-          "sha256": "44fbce3f2973126ac882d74e0ebe8ab868bf8340792ebf23c78732fe488ecd9d"
+          "sha256": "44fbce3f2973126ac882d74e0ebe8ab868bf8340792ebf23c78732fe488ecd9d",
+          "codeSha256": "a6647b642727b0c8c435aa182b042cfa04f1a759a7cd8fab25b054508d44c877"
         }
       ],
       "evidence": [
@@ -6028,11 +6092,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/creaking_heart.rs",
-          "sha256": "3ba1b2cd569d3ce7f9f3d490593fdde61f8ada9a1955fbe2154dcf3525bf2092"
+          "sha256": "3ba1b2cd569d3ce7f9f3d490593fdde61f8ada9a1955fbe2154dcf3525bf2092",
+          "codeSha256": "c56ad9f89e4b01a658d8fcba5558a4ff8897df1297b2a096c1cf54d8391e4e3e"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/creaking_heart.rs",
-          "sha256": "c66599570ed6c732ee852ab164da7d94f27c408fffa30fe86972bfbddbad5525"
+          "sha256": "c66599570ed6c732ee852ab164da7d94f27c408fffa30fe86972bfbddbad5525",
+          "codeSha256": "6b86b3de1789574f32a4b3637e13fc4128fff0601d0eadc786530ba1f69a3c16"
         }
       ],
       "evidence": [
@@ -6066,11 +6132,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/beacon.rs",
-          "sha256": "9b081c6fd19f0df5822ef25877e12067cfac18cb36de1c2fab2e069dbd395db5"
+          "sha256": "9b081c6fd19f0df5822ef25877e12067cfac18cb36de1c2fab2e069dbd395db5",
+          "codeSha256": "328403d2ee1cf2f2ca38caa4435209faea8e1a9bc2a025ad791fe079cb325d48"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/beacon.rs",
-          "sha256": "4bb1fdb79c65ac7ce564c1efa41283826209ac4ba106f4b634593ec86abf68b6"
+          "sha256": "4bb1fdb79c65ac7ce564c1efa41283826209ac4ba106f4b634593ec86abf68b6",
+          "codeSha256": "039bd0ecfd085ee30cd99aa5f285379f44c7aa8e4940b67a18133b26297b0f7b"
         }
       ],
       "evidence": [
@@ -6104,11 +6172,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
-          "sha256": "4bdcbb6bc62777cfcd1c3b535a6c5f4cb1b07b19dbfee57202372a760f0a49bd"
+          "sha256": "4bdcbb6bc62777cfcd1c3b535a6c5f4cb1b07b19dbfee57202372a760f0a49bd",
+          "codeSha256": "ade1ac44966be71a364b09488ac748dad5e52b3e237bb9622f10c302636f69a3"
         },
         {
           "source": "crates/pumpkin-core/src/world/game_event.rs",
-          "sha256": "dc4f24411519a919e030ff8d2b2fd5a1201d12c505e030548619c4e93e4ea452"
+          "sha256": "dc4f24411519a919e030ff8d2b2fd5a1201d12c505e030548619c4e93e4ea452",
+          "codeSha256": "04825beb093e4affeb7bc0ceeefc1ea6f262f05dc57786e4ebc86bdc96758e9a"
         }
       ],
       "evidence": [
@@ -6176,7 +6246,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/item/items/compass.rs",
-          "sha256": "94195c197458fc614c3548d53958bd2ecf1f95746f515e9f4c09e491ba2b3982"
+          "sha256": "94195c197458fc614c3548d53958bd2ecf1f95746f515e9f4c09e491ba2b3982",
+          "codeSha256": "244213635c1220c42ad7145e28d59bb1203bf7e5ff196688b25a6e1346891555"
         }
       ],
       "evidence": [
@@ -6243,7 +6314,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/item/items/goat_horn.rs",
-          "sha256": "de43417f2c2da73e42b94eec14c68c6b414b6383e89bf7ec849e02a52ac1b471"
+          "sha256": "de43417f2c2da73e42b94eec14c68c6b414b6383e89bf7ec849e02a52ac1b471",
+          "codeSha256": "325a487ea9d10d133aaf03b4570fd6eac686ae7a589cacedb9868f24c79f6930"
         }
       ],
       "evidence": [
@@ -6267,7 +6339,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/command/commands/compute.rs",
-          "sha256": "d501f4830ecd556c5bd4874843bf69c7b26ef318cbbd9bc273e500b798550c71"
+          "sha256": "d501f4830ecd556c5bd4874843bf69c7b26ef318cbbd9bc273e500b798550c71",
+          "codeSha256": "cd950c319e28eb069f9cc82601674e0e938f248ffd1d11515fe3ba1ad337017a"
         }
       ],
       "evidence": [
@@ -6292,7 +6365,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/command/commands/perf.rs",
-          "sha256": "6975b35f7e2f525c633e16f011628dd74caf499e16634b43d4cb74281fc2b10f"
+          "sha256": "6975b35f7e2f525c633e16f011628dd74caf499e16634b43d4cb74281fc2b10f",
+          "codeSha256": "f274afe855a2452ba1faad0104e17d572d251572e60c27e91e3de776d3ae9496"
         }
       ],
       "evidence": [
@@ -6317,7 +6391,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/command/commands/posteffect.rs",
-          "sha256": "d52a2b7a8831e8f800aaf1a0bf064b7139a69be667364e15bff080eadccff00f"
+          "sha256": "d52a2b7a8831e8f800aaf1a0bf064b7139a69be667364e15bff080eadccff00f",
+          "codeSha256": "2c43b32f6cc4e2b0ff1fcff07e1c92c54322bce1f0ff52369f80d6ed72436a3e"
         }
       ],
       "evidence": [
@@ -6342,7 +6417,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/command/commands/swing.rs",
-          "sha256": "19d728170c12423024e07a91d1ff39bc307f24627c2281d6fe312dfb1049c2a7"
+          "sha256": "19d728170c12423024e07a91d1ff39bc307f24627c2281d6fe312dfb1049c2a7",
+          "codeSha256": "fa27c1ef8310cde02a11a3f014d37b8d28c5b480b628210b2be9d20519871fed"
         }
       ],
       "evidence": [
@@ -6371,11 +6447,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/piston/piston.rs",
-          "sha256": "748d0fb61029b2a0101b7f2e514fbb20c324c61b0a6e92bad0001127345b662f"
+          "sha256": "748d0fb61029b2a0101b7f2e514fbb20c324c61b0a6e92bad0001127345b662f",
+          "codeSha256": "0305cb7af1c10dfe8357cf87377d52d5bff84ed266457e7dd7ec89467f4e2624"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/piston.rs",
-          "sha256": "2ac1e7c17fa41617963f575b8bbeaa056917f510b05daec307b5834bfdfadc06"
+          "sha256": "2ac1e7c17fa41617963f575b8bbeaa056917f510b05daec307b5834bfdfadc06",
+          "codeSha256": "29391c338cb6f614405ce3449a923f53514523fcd7cf32cac469fc6c48c3cb71"
         }
       ],
       "evidence": [

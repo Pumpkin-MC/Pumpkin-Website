@@ -307,6 +307,12 @@
     "issuesAndPrs": "Issues and PRs",
     "issues": "Issues",
     "registered": "Registered",
+    "review": "Review",
+    "reviewState": {
+      "current": "verified",
+      "stale": "needs re-review"
+    },
+    "changedSinceReview": "changed:",
     "browseTitle": "Piece by <hl>piece</hl>",
     "browseDescription": "Pick a category, then narrow it down by status or search.",
     "category": "Category",

@@ -7,7 +7,8 @@
     "typecheck": "tsc --noEmit",
     "build": "npm run check:i18n && npm run typecheck && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
-    "check:i18n": "node scripts/check-locales.mjs"
+    "check:i18n": "node scripts/check-locales.mjs",
+    "test:tracker": "node --test scripts/tracker-*.test.mjs"
   },
   "dependencies": {
     "jsvectormap": "^1.7.0",

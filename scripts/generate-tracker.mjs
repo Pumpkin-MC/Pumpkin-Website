@@ -76,7 +76,9 @@ function entitySource(id) {
   };
   if (overrides[id]) return ensureSource(id, `${ROOT}/` + overrides[id]);
   if (/_(chest_)?(boat|raft)$/.test(id)) return ensureSource(id, `${ROOT}/entity/vehicle/boat.rs`);
-  const hit = entityFiles.find((f) => path.basename(f) === `${id}.rs`);
+  const hit =
+    entityFiles.find((f) => path.basename(f) === `${id}.rs`) ||
+    entityFiles.find((f) => path.basename(f) === "mod.rs" && path.basename(path.dirname(f)) === id);
   return hit ? rel(hit) : null;
 }
 
@@ -610,22 +612,29 @@ if (fs.existsSync(OUT)) {
   }
 }
 
+const issueCache = new Map();
+
 async function issueInfo(number) {
-  if (process.env.TRACKER_OFFLINE === "1") return knownIssues.get(number) ?? { number };
-  const headers = { accept: "application/vnd.github+json" };
-  if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  try {
-    const response = await fetch(`https://api.github.com/repos/Pumpkin-MC/Pumpkin/issues/${number}`, {
-      headers,
-      signal: AbortSignal.timeout(10_000),
-    });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const { title, state, pull_request: pr } = await response.json();
-    return { number, title, state: pr?.merged_at ? "merged" : state, ...(pr && { pr: true }) };
-  } catch (error) {
-    console.warn(`Could not look up #${number}: ${error.message}, keeping the last known details`);
-    return knownIssues.get(number) ?? { number };
-  }
+  if (issueCache.has(number)) return issueCache.get(number);
+  const lookup = (async () => {
+    if (process.env.TRACKER_OFFLINE === "1") return knownIssues.get(number) ?? { number };
+    const headers = { accept: "application/vnd.github+json" };
+    if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+    try {
+      const response = await fetch(`https://api.github.com/repos/Pumpkin-MC/Pumpkin/issues/${number}`, {
+        headers,
+        signal: AbortSignal.timeout(10_000),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const { title, state, pull_request: pr } = await response.json();
+      return { number, title, state: pr?.merged_at ? "merged" : state, ...(pr && { pr: true }) };
+    } catch (error) {
+      console.warn(`Could not look up #${number}: ${error.message}, keeping the last known details`);
+      return knownIssues.get(number) ?? { number };
+    }
+  })();
+  issueCache.set(number, lookup);
+  return lookup;
 }
 
 for (const entry of [...entityEntries, ...blockEntries, ...itemEntries]) {
