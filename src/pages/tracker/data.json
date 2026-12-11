@@ -1,14 +1,14 @@
 {
-  "version": "26.3-26.70",
-  "commit": "e908d6fa759aa9dfe9ef40b2917a9104a4c92c80",
-  "updated": "2026-12-10",
+  "version": "26.4-26.70",
+  "commit": "593f95d718f3b36c0bf60f068bcb870b182bcd22",
+  "updated": "2026-12-11",
   "categories": [
     {
       "id": "entities",
       "label": "Entities",
       "unit": "entities",
       "tracking": 3468,
-      "description": "All 160 entity types in the 26.3-26.70 registry, with source reviews where available. Registry presence alone does not establish behaviour parity.",
+      "description": "All 162 entity types in the 26.4-26.70 registry, with source reviews where available. Registry presence alone does not establish behaviour parity.",
       "entries": [
         {
           "id": "blaze",
@@ -268,7 +268,7 @@
             {
               "number": 2872,
               "title": "Enderman floating and walking in mid-air",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implements stare provocation, teleportation, water/rain damage, sunlight avoidance, and block carrying with death drops.",
@@ -464,6 +464,7 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/zombie/husk.rs",
               "crates/pumpkin-core/src/entity/mob/zombie/mod.rs"
             ]
           }
@@ -584,7 +585,7 @@
             {
               "number": 3376,
               "title": "Mobs do not aggro on player, and only sometimes do when attacked with weapon",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Hand-written activities implement real behaviour. Group anger propagation remains missing; switching to a Brain implementation is not itself a gameplay gap.",
@@ -1082,7 +1083,7 @@
             {
               "number": 1336,
               "title": "Zombie path block detection broken",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implements zombie melee, spear usage, village movement, reinforcements, door breaking, baby +50% speed modifier, and 2.5x baby XP multiplier.",
@@ -1101,6 +1102,7 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/zombie/zombie.rs",
               "crates/pumpkin-core/src/entity/mob/zombie/mod.rs"
             ]
           }
@@ -1510,15 +1512,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CopperGolemEntity constructor, weathering, and chest transport",
-              "source": "crates/pumpkin-core/src/entity/passive/copper_golem.rs",
-              "line": 107
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/copper_golem.rs"
+            ]
+          }
         },
         {
           "id": "cow",
@@ -1994,15 +1992,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/parrot.rs",
-              "line": 31
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/parrot.rs"
+            ]
+          }
         },
         {
           "id": "pig",
@@ -2505,25 +2499,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/wolf.rs",
-              "line": 51
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/sit_when_ordered_to.rs",
-              "line": 12
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/behavior/neutral.rs",
-              "line": 12
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/wolf.rs"
+            ]
+          }
         },
         {
           "id": "zombie_horse",
@@ -2604,6 +2584,7 @@
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/decoration/mannequin.rs",
               "crates/pumpkin-core/src/entity/type.rs"
             ]
           }
@@ -2732,6 +2713,7 @@
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/projectile/dragon_fireball.rs",
               "crates/pumpkin-core/src/entity/type.rs"
             ]
           }
@@ -4049,6 +4031,22 @@
           }
         },
         {
+          "id": "frostbite",
+          "name": "Frostbite",
+          "group": "Misc",
+          "status": "partial",
+          "source": "crates/pumpkin-core/src/entity/mob/zombie/frostbite.rs",
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
+        },
+        {
+          "id": "ice_ball",
+          "name": "Ice Ball",
+          "group": "Misc",
+          "status": "partial",
+          "source": "crates/pumpkin-core/src/entity/projectile/ice_ball.rs",
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
+        },
+        {
           "id": "item",
           "name": "Item",
           "group": "Misc",
@@ -4113,6 +4111,7 @@
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/ominous_item_spawner.rs",
               "crates/pumpkin-core/src/entity/type.rs"
             ]
           }
@@ -4352,6 +4351,7 @@
           "status": "done",
           "source": "crates/pumpkin-core/src/block/blocks/amethyst.rs",
           "ids": [
+            "minecraft:amethyst_block",
             "minecraft:budding_amethyst"
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -4558,15 +4558,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/chests.rs",
-              "line": 39
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/chests.rs"
+            ]
+          }
         },
         {
           "id": "chiseled_bookshelf",
@@ -4723,7 +4719,7 @@
             {
               "number": 3917,
               "title": "Crafting Table Duplication Glitch",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -4918,26 +4914,6 @@
           ]
         },
         {
-          "id": "dripstone",
-          "name": "Dripstone",
-          "group": "Blocks",
-          "status": "done",
-          "source": "crates/pumpkin-core/src/block/blocks/dripstone.rs",
-          "issues": [
-            {
-              "number": 3377,
-              "title": "Bottom dripstone does not deal damage",
-              "state": "closed"
-            }
-          ],
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
-          "review": {
-            "commit": "64eed118ff91d30ec0cb264e8f39eed68a8ded7d",
-            "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
-            "current": false
-          }
-        },
-        {
           "id": "enchanting_table",
           "name": "Enchanting Table",
           "group": "Blocks",
@@ -5060,7 +5036,7 @@
             {
               "number": 3672,
               "title": "Falling blocks don't slow with cobwebs",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 2467,
@@ -5537,6 +5513,7 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/jukebox.rs",
               "crates/pumpkin-core/src/block/entities/jukebox.rs"
             ]
           }
@@ -6231,6 +6208,14 @@
           }
         },
         {
+          "id": "speleothem",
+          "name": "Speleothem",
+          "group": "Blocks",
+          "status": "partial",
+          "source": "crates/pumpkin-core/src/block/blocks/speleothem.rs",
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
+        },
+        {
           "id": "sponge",
           "name": "Sponge",
           "group": "Blocks",
@@ -6637,15 +6622,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "EnvironmentAttribute::GameplayIncreasedFireBurnout lookup",
-              "source": "crates/pumpkin-core/src/block/blocks/fire/fire.rs",
-              "line": 121
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/fire/fire.rs"
+            ]
+          }
         },
         {
           "id": "sculk-sculk_catalyst",
@@ -8446,7 +8427,7 @@
             {
               "number": 3388,
               "title": "Arrows have glitchy particles",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Registration. Flight and damage live in the arrow entity.",
@@ -8808,7 +8789,7 @@
             {
               "number": 4456,
               "title": "riptide animation bug",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3918,
@@ -9627,6 +9608,17 @@
           }
         },
         {
+          "id": "ice_ball",
+          "name": "Ice Ball",
+          "group": "Utility",
+          "status": "partial",
+          "source": "crates/pumpkin-core/src/item/items/ice_ball.rs",
+          "ids": [
+            "minecraft:ice_ball"
+          ],
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
+        },
+        {
           "id": "ink_sac",
           "name": "Ink Sac",
           "group": "Utility",
@@ -9909,15 +9901,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "compute::register",
-              "source": "crates/pumpkin-core/src/command/commands/compute.rs",
-              "line": 1199
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/command/commands/compute.rs"
+            ]
+          }
         },
         {
           "id": "damage",
@@ -11783,8 +11771,8 @@
           "name": "Lighting",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-world/src/lighting/engine.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "64eed118ff91d30ec0cb264e8f39eed68a8ded7d",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
