@@ -96,6 +96,10 @@
       "community": {
         "talk": "Общение",
         "follow": "Следите за новостями",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
           "hint": "Помощь, чат разработчиков, анонсы."
@@ -461,7 +465,7 @@
       },
       {
         "title": "Настройте",
-        "body": "Изучите <docs>документацию по конфигурации</docs> для всех параметров или спросите в <discord>Discord</discord>, если что-то не запускается."
+        "body": "Изучите <docs>документацию по конфигурации</docs> для всех параметров или спросите в <matrix>Matrix</matrix> (<discord>Discord</discord>), если что-то не запускается."
       },
       {
         "title": "Добавьте плагины",
@@ -469,6 +473,7 @@
       }
     ],
     "quickStart": "Руководство быстрого старта",
+    "matrixHelp": "Get help on Matrix",
     "discordHelp": "Получить помощь в Discord",
     "sponsorTitle": "Pumpkin на 100% бесплатен и под лицензией GPL-3.0.",
     "sponsorBody": "Помогите ускорить ванильную совместимость, оплатить CI-сборки и хостинг Marketplace.",
@@ -546,6 +551,7 @@
       "title": "Готовы начать?",
       "description": "В документации описаны события, команды и остальной API. Если чего-то не хватает — спрашивайте в Discord.",
       "getStarted": "Начать работу",
+      "matrix": "Ask on Matrix",
       "discord": "Спросить в Discord"
     },
     "guides": {
@@ -811,6 +817,7 @@
     "contributeDescription": "Присоединяйтесь к нашему сообществу и помогите создать самый быстрый сервер Minecraft.",
     "guide": "Руководство для участников",
     "github": "Открыть на GitHub",
+    "matrix": "Join Matrix",
     "discord": "Присоединиться к Discord"
   },
   "stats": {

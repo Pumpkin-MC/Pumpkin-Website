@@ -3,7 +3,7 @@ import { ButtonLink } from "../../components/Button";
 import { useI18n } from "../../i18n";
 import { formatMessage } from "../../i18n/format";
 import { rich } from "../../i18n/rich";
-import { DISCORD_URL, DOCS_URL, GITHUB_URL } from "../../links";
+import { DISCORD_URL, DOCS_URL, GITHUB_URL, MATRIX_URL } from "../../links";
 import { useCopy } from "../../lib/useCopy";
 import { CodeBlock, TokenLine, tokensFor } from "./CodeBlock";
 import { GUIDE_IDS, getFirstSteps, getGuides, isCodeSample, type GuideId } from "./guides";
@@ -446,6 +446,9 @@ function ReadyToBuild() {
         <div className="flex flex-wrap justify-center gap-4">
           <ButtonLink href={`${DOCS_URL}/plugin-dev/introduction`} className="w-full md:w-auto">
             {t.developers.ready.getStarted}
+          </ButtonLink>
+          <ButtonLink href={MATRIX_URL} variant="ghost" className="w-full md:w-auto">
+            {t.developers.ready.matrix}
           </ButtonLink>
           <ButtonLink href={DISCORD_URL} variant="ghost" className="w-full md:w-auto">
             {t.developers.ready.discord}

@@ -96,6 +96,10 @@
       "community": {
         "talk": "Trò chuyện",
         "follow": "Theo dõi",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
           "hint": "Trợ giúp, thảo luận lập trình, thông báo."
@@ -461,7 +465,7 @@
       },
       {
         "title": "Cấu hình",
-        "body": "Xem <docs>tài liệu cấu hình</docs> để biết mọi tùy chọn, hoặc hỏi trên <discord>Discord</discord> nếu có sự cố khi khởi chạy."
+        "body": "Xem <docs>tài liệu cấu hình</docs> để biết mọi tùy chọn, hoặc hỏi trên <matrix>Matrix</matrix> (<discord>Discord</discord>) nếu có sự cố khi khởi chạy."
       },
       {
         "title": "Thêm plugin",
@@ -469,6 +473,7 @@
       }
     ],
     "quickStart": "Hướng dẫn bắt đầu nhanh",
+    "matrixHelp": "Get help on Matrix",
     "discordHelp": "Nhận trợ giúp trên Discord",
     "sponsorTitle": "Pumpkin miễn phí 100% & GPL-3.0.",
     "sponsorBody": "Chung tay tài trợ để đẩy nhanh tương thích vanilla, build CI và hạ tầng Marketplace.",
@@ -546,6 +551,7 @@
       "title": "Sẵn sàng xây dựng?",
       "description": "Tài liệu bao quát sự kiện, lệnh và phần còn lại của API. Khi tài liệu chưa giải đáp được, hãy hỏi trên Discord.",
       "getStarted": "Bắt đầu",
+      "matrix": "Ask on Matrix",
       "discord": "Hỏi trên Discord"
     },
     "guides": {
@@ -811,6 +817,7 @@
     "contributeDescription": "Tham gia cộng đồng của chúng tôi và cùng xây dựng máy chủ Minecraft nhanh nhất từ trước đến nay.",
     "guide": "Hướng dẫn đóng góp",
     "github": "Xem trên GitHub",
+    "matrix": "Join Matrix",
     "discord": "Tham gia Discord"
   },
   "stats": {

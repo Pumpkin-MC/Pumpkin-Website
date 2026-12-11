@@ -3,7 +3,7 @@ import { languageTag, useI18n } from "../../i18n";
 import { formatMessage, formatNumber, formatTime } from "../../i18n/format";
 import { rich } from "../../i18n/rich";
 import { readCache, writeCache } from "../../lib/cache";
-import { DISCORD_URL, DOCS_URL, GITHUB_URL } from "../../links";
+import { DISCORD_URL, DOCS_URL, GITHUB_URL, MATRIX_URL } from "../../links";
 
 interface Contributor {
   login: string;
@@ -296,6 +296,9 @@ export default function Contributors() {
             </a>
             <a href={GITHUB_URL} className={inlineLink}>
               {t.contributors.github}
+            </a>
+            <a href={MATRIX_URL} className={inlineLink}>
+              {t.contributors.matrix}
             </a>
             <a href={DISCORD_URL} className={inlineLink}>
               {t.contributors.discord}

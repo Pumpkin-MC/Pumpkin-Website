@@ -96,9 +96,13 @@
       "community": {
         "talk": "Talk",
         "follow": "Follow along",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
-          "hint": "Help, dev chat, announcements."
+          "hint": "Alternatively, bridged with Matrix."
         },
         "x": {
           "label": "X",
@@ -1028,7 +1032,7 @@
       },
       {
         "title": "Configure",
-        "body": "Check the <docs>configuration docs</docs> for every option, or ask on <discord>Discord</discord> if something doesn't start."
+        "body": "Check the <docs>configuration docs</docs> for every option, or ask on <matrix>Matrix</matrix> (or alternatively <discord>Discord</discord>) if something doesn't start."
       },
       {
         "title": "Add plugins",
@@ -1036,7 +1040,8 @@
       }
     ],
     "quickStart": "Quick start guide",
-    "discordHelp": "Get help on Discord",
+    "matrixHelp": "Get help on Matrix",
+    "discordHelp": "Alternatively, Discord",
     "sponsorTitle": "Pumpkin is 100% free & GPL-3.0.",
     "sponsorBody": "Help fund faster vanilla parity, CI builds, and marketplace hosting.",
     "sponsorCta": "Sponsor development",
@@ -1111,9 +1116,10 @@
     },
     "ready": {
       "title": "Ready to build?",
-      "description": "The docs cover events, commands and the rest of the API. Discord is where to ask when they don't.",
+      "description": "The docs cover events, commands and the rest of the API. Matrix (or alternatively Discord) is where to ask when they don't.",
       "getStarted": "Get started",
-      "discord": "Ask on Discord"
+      "matrix": "Ask on Matrix",
+      "discord": "Alternatively, Discord"
     },
     "guides": {
       "terminal": "Terminal",
@@ -1321,7 +1327,7 @@
       "select": "Select package",
       "selectLabel": "Select {tier} package for {amount} per month",
       "invoiceNote": "Need an invoice, annual billing, or a custom partnership package?",
-      "contact": "Talk to the team on Discord →"
+      "contact": "Talk to the team on Matrix →"
     },
     "corporatePerks": {
       "corporateBronze": "Logo & link on Sponsor page and GitHub README",
@@ -1378,7 +1384,8 @@
     "contributeDescription": "Join our community and help build the fastest Minecraft server ever.",
     "guide": "Contributing guide",
     "github": "View on GitHub",
-    "discord": "Join Discord"
+    "matrix": "Join Matrix",
+    "discord": "Alternatively, Discord"
   },
   "stats": {
     "live": "Live telemetry",

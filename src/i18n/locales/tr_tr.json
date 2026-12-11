@@ -96,6 +96,10 @@
       "community": {
         "talk": "İletişim",
         "follow": "Gelişmeler",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
           "hint": "Destek, geliştirici sohbetleri ve duyurular."
@@ -1022,7 +1026,7 @@
       },
       {
         "title": "Yapılandırma",
-        "body": "Tüm seçenekler için <docs>yapılandırma dokümantasyonuna</docs> bakabilirsin. Sunucuyu başlatırken sorun yaşarsan <discord>Discord</discord> üzerinden yardım isteyebilirsin."
+        "body": "Tüm seçenekler için <docs>yapılandırma dokümantasyonuna</docs> bakabilirsin. Sunucuyu başlatırken sorun yaşarsan <matrix>Matrix</matrix> (<discord>Discord</discord>) üzerinden yardım isteyebilirsin."
       },
       {
         "title": "Eklenti ekle",
@@ -1030,6 +1034,7 @@
       }
     ],
     "quickStart": "Hızlı başlangıç rehberi",
+    "matrixHelp": "Get help on Matrix",
     "discordHelp": "Discord'dan yardım al",
     "sponsorTitle": "Pumpkin %100 ücretsiz ve GPL-3.0 lisanslıdır.",
     "sponsorBody": "Daha hızlı vanilla uyumluluğu, CI derlemeleri ve Marketplace barındırmasına destek olun.",
@@ -1107,6 +1112,7 @@
       "title": "Geliştirmeye hazır mısın?",
       "description": "Olaylar, komutlar ve API’nin diğer bölümleri dokümantasyonda anlatılıyor. Yanıt bulamadığın soruları Discord’da sorabilirsin.",
       "getStarted": "Başla",
+      "matrix": "Ask on Matrix",
       "discord": "Discord’da sor"
     },
     "guides": {
@@ -1372,6 +1378,7 @@
     "contributeDescription": "Topluluğumuza katılın ve şimdiye kadarki en hızlı Minecraft sunucusunu geliştirmemize yardımcı olun.",
     "guide": "Katkıda bulunma rehberi",
     "github": "GitHub'da görüntüle",
+    "matrix": "Join Matrix",
     "discord": "Discord'a katıl"
   },
   "stats": {

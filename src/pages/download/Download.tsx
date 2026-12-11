@@ -7,7 +7,7 @@ import { formatMessage, formatTimestamp } from "../../i18n/format";
 import { rich, type RichTags } from "../../i18n/rich";
 import { readCache, writeCache } from "../../lib/cache";
 import { useCopy } from "../../lib/useCopy";
-import { DISCORD_URL, DOCS_URL, GITHUB_URL, MARKET_URL, PPM_GITHUB_URL } from "../../links";
+import { DISCORD_URL, DOCS_URL, GITHUB_URL, MARKET_URL, MATRIX_URL, PPM_GITHUB_URL } from "../../links";
 
 const RELEASES_URL = `${GITHUB_URL}/releases`;
 const INSTALL_COMMAND = "curl -sSfL https://pumpkinmc.org/install.sh | sh";
@@ -195,6 +195,11 @@ const stepTags: RichTags = {
   code: (text) => <code className="font-mono text-fg">{text}</code>,
   docs: (text) => (
     <a href={`${DOCS_URL}/config/introduction`} className={inlineLink}>
+      {text}
+    </a>
+  ),
+  matrix: (text) => (
+    <a href={MATRIX_URL} className={inlineLink}>
       {text}
     </a>
   ),
@@ -682,6 +687,9 @@ export default function Download() {
               <ButtonLink href={`${DOCS_URL}/`} variant="ghost" className="w-full md:w-auto">
                 {t.download.quickStart}
               </ButtonLink>
+              <a href={MATRIX_URL} className={inlineLink}>
+                {t.download.matrixHelp}
+              </a>
               <a href={DISCORD_URL} className={inlineLink}>
                 {t.download.discordHelp}
               </a>

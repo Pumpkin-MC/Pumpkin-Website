@@ -33,6 +33,7 @@ const LOGO_URL = `${SITE_URL}/assets/logos/icon_png.png`;
 
 const SAME_AS = [
   "https://github.com/Pumpkin-MC",
+  "https://matrix.to/#/#pumpkin:pumpkinmc.org",
   "https://discord.com/invite/wT8XjrjKkf",
   "https://x.com/pumpkinmcdev",
   "https://www.youtube.com/@PumpkinServer",

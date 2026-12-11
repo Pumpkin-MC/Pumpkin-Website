@@ -96,6 +96,10 @@
       "community": {
         "talk": "交流",
         "follow": "关注进展",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
           "hint": "寻求帮助、开发交流和公告。"
@@ -1022,7 +1026,7 @@
       },
       {
         "title": "配置",
-        "body": "查看<docs>配置文档</docs>了解所有选项；如果启动失败，也可以在 <discord>Discord</discord> 上提问。"
+        "body": "查看<docs>配置文档</docs>了解所有选项；如果启动失败，也可以在 <matrix>Matrix</matrix> (<discord>Discord</discord>) 上提问。"
       },
       {
         "title": "添加插件",
@@ -1030,6 +1034,7 @@
       }
     ],
     "quickStart": "快速开始指南",
+    "matrixHelp": "Get help on Matrix",
     "discordHelp": "在 Discord 获取帮助",
     "sponsorTitle": "Pumpkin 100% 免费且采用 GPL-3.0。",
     "sponsorBody": "帮助我们加快原版特性追平、维护 CI 构建与插件市场托管。",
@@ -1107,6 +1112,7 @@
       "title": "准备好开始了吗？",
       "description": "文档涵盖事件、命令以及其余 API。遇到文档解答不了的问题，就来 Discord 提问。",
       "getStarted": "开始使用",
+      "matrix": "Ask on Matrix",
       "discord": "在 Discord 提问"
     },
     "guides": {
@@ -1372,6 +1378,7 @@
     "contributeDescription": "加入我们的社区，一起打造史上最快的 Minecraft 服务器。",
     "guide": "贡献指南",
     "github": "在 GitHub 上查看",
+    "matrix": "Join Matrix",
     "discord": "加入 Discord"
   },
   "stats": {

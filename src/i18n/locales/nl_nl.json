@@ -96,6 +96,10 @@
       "community": {
         "talk": "Praat mee",
         "follow": "Volg ons",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
           "hint": "Hulp, dev-chat, aankondigingen."
@@ -461,7 +465,7 @@
       },
       {
         "title": "Configureer",
-        "body": "Bekijk de <docs>configuratiedocumentatie</docs> voor elke optie, of vraag op <discord>Discord</discord> als iets niet start."
+        "body": "Bekijk de <docs>configuratiedocumentatie</docs> voor elke optie, of vraag op <matrix>Matrix</matrix> (<discord>Discord</discord>) als iets niet start."
       },
       {
         "title": "Voeg plugins toe",
@@ -469,6 +473,7 @@
       }
     ],
     "quickStart": "Snelstartgids",
+    "matrixHelp": "Get help on Matrix",
     "discordHelp": "Vraag hulp op Discord",
     "sponsorTitle": "Pumpkin is 100% gratis & GPL-3.0.",
     "sponsorBody": "Help mee om snellere vanilla-pariteit, CI-builds en Marketplace-hosting te financieren.",
@@ -546,6 +551,7 @@
       "title": "Klaar om te bouwen?",
       "description": "De documentatie behandelt events, commando's en de rest van de API. Op Discord kun je terecht als iets er niet in staat.",
       "getStarted": "Aan de slag",
+      "matrix": "Ask on Matrix",
       "discord": "Vraag op Discord"
     },
     "guides": {
@@ -811,6 +817,7 @@
     "contributeDescription": "Sluit je aan bij onze community en help mee de snelste Minecraft-server ooit te bouwen.",
     "guide": "Bijdragegids",
     "github": "Bekijk op GitHub",
+    "matrix": "Join Matrix",
     "discord": "Word lid van Discord"
   },
   "stats": {

@@ -96,6 +96,10 @@
       "community": {
         "talk": "Converse",
         "follow": "Acompanhe",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
           "hint": "Ajuda, chat de devs e anúncios."
@@ -461,7 +465,7 @@
       },
       {
         "title": "Configure",
-        "body": "Consulte a <docs>documentação de configuração</docs> para ver todas as opções ou pergunte no <discord>Discord</discord> se algo não iniciar."
+        "body": "Consulte a <docs>documentação de configuração</docs> para ver todas as opções ou pergunte no <matrix>Matrix</matrix> (<discord>Discord</discord>) se algo não iniciar."
       },
       {
         "title": "Adicione plugins",
@@ -469,6 +473,7 @@
       }
     ],
     "quickStart": "Guia de início rápido",
+    "matrixHelp": "Get help on Matrix",
     "discordHelp": "Obter ajuda no Discord",
     "sponsorTitle": "O Pumpkin é 100% gratuito e GPL-3.0.",
     "sponsorBody": "Ajude a financiar paridade vanilla mais rápida, builds de CI e hospedagem do Marketplace.",
@@ -546,6 +551,7 @@
       "title": "Pronto para começar?",
       "description": "A documentação cobre eventos, comandos e o restante da API. O Discord é o lugar certo para perguntar quando algo não estiver lá.",
       "getStarted": "Começar agora",
+      "matrix": "Ask on Matrix",
       "discord": "Perguntar no Discord"
     },
     "guides": {
@@ -811,6 +817,7 @@
     "contributeDescription": "Junte-se à nossa comunidade e ajude a construir o servidor de Minecraft mais rápido de todos os tempos.",
     "guide": "Guia de contribuição",
     "github": "Ver no GitHub",
+    "matrix": "Join Matrix",
     "discord": "Entrar no Discord"
   },
   "stats": {

@@ -11,7 +11,7 @@ import {
   type SponsorItem,
 } from "../../lib/sponsors";
 import { withBase } from "../../lib/url";
-import { DISCORD_URL, SPONSOR_URL } from "../../links";
+import { MATRIX_URL, SPONSOR_URL } from "../../links";
 
 interface SponsorState {
   current: SponsorItem[];
@@ -321,7 +321,7 @@ export default function Sponsor() {
 
         <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-2 border-dashed border-white/15 bg-surface/60 px-5 py-4 text-sm text-muted">
           <p>{t.sponsor.corporate.invoiceNote}</p>
-          <a href={DISCORD_URL} target="_blank" rel="noopener" className={inlineLink}>
+          <a href={MATRIX_URL} target="_blank" rel="noopener" className={inlineLink}>
             {t.sponsor.corporate.contact}
           </a>
         </div>

@@ -96,6 +96,10 @@
       "community": {
         "talk": "交流する",
         "follow": "フォローする",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
           "hint": "質問、開発チャット、お知らせ。"
@@ -461,7 +465,7 @@
       },
       {
         "title": "設定する",
-        "body": "すべてのオプションは<docs>設定ドキュメント</docs>を確認してください。起動しない場合は <discord>Discord</discord> で質問できます。"
+        "body": "すべてのオプションは<docs>設定ドキュメント</docs>を確認してください。起動しない場合は <matrix>Matrix</matrix> (<discord>Discord</discord>) で質問できます。"
       },
       {
         "title": "プラグインを追加",
@@ -469,6 +473,7 @@
       }
     ],
     "quickStart": "クイックスタートガイド",
+    "matrixHelp": "Get help on Matrix",
     "discordHelp": "Discord で質問する",
     "sponsorTitle": "Pumpkinは完全無料 & GPL-3.0です。",
     "sponsorBody": "バニラ互換性の加速、CIビルド、マーケットプレイス運用の支援にご協力ください。",
@@ -546,6 +551,7 @@
       "title": "開発を始める準備はできましたか？",
       "description": "イベント、コマンド、その他の API はドキュメントで解説しています。載っていないことは Discord で質問してください。",
       "getStarted": "はじめる",
+      "matrix": "Ask on Matrix",
       "discord": "Discord で質問する"
     },
     "guides": {
@@ -811,6 +817,7 @@
     "contributeDescription": "コミュニティに参加して、史上最速の Minecraft サーバーづくりを手伝ってください。",
     "guide": "コントリビュートガイド",
     "github": "GitHub で見る",
+    "matrix": "Join Matrix",
     "discord": "Discord に参加"
   },
   "stats": {

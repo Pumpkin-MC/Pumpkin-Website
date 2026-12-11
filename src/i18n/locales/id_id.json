@@ -96,6 +96,10 @@
       "community": {
         "talk": "Diskusi",
         "follow": "Ikuti perkembangan",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
           "hint": "Bantuan, obrolan pengembang, pengumuman."
@@ -461,7 +465,7 @@
       },
       {
         "title": "Konfigurasi",
-        "body": "Periksa <docs>dokumentasi konfigurasi</docs> untuk setiap opsi, atau tanyakan di <discord>Discord</discord> jika ada sesuatu yang tidak mau berjalan."
+        "body": "Periksa <docs>dokumentasi konfigurasi</docs> untuk setiap opsi, atau tanyakan di <matrix>Matrix</matrix> (<discord>Discord</discord>) jika ada sesuatu yang tidak mau berjalan."
       },
       {
         "title": "Tambahkan plugin",
@@ -469,6 +473,7 @@
       }
     ],
     "quickStart": "Panduan mulai cepat",
+    "matrixHelp": "Get help on Matrix",
     "discordHelp": "Dapatkan bantuan di Discord",
     "sponsorTitle": "Pumpkin 100% gratis & GPL-3.0.",
     "sponsorBody": "Bantu danai paritas vanilla lebih cepat, build CI, dan hosting Marketplace.",
@@ -546,6 +551,7 @@
       "title": "Siap membangun?",
       "description": "Dokumentasi mencakup event, perintah, dan bagian API lainnya. Discord adalah tempat bertanya saat dokumentasi belum menjawabnya.",
       "getStarted": "Mulai",
+      "matrix": "Ask on Matrix",
       "discord": "Tanya di Discord"
     },
     "guides": {
@@ -811,6 +817,7 @@
     "contributeDescription": "Bergabunglah dengan komunitas kami dan bantu membangun server Minecraft tercepat yang pernah ada.",
     "guide": "Panduan berkontribusi",
     "github": "Lihat di GitHub",
+    "matrix": "Join Matrix",
     "discord": "Gabung Discord"
   },
   "stats": {
