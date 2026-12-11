@@ -721,14 +721,22 @@
         "body": "Mantiene a Pumpkin independiente y de la comunidad: sin muros de pago open-core ni edición empresarial propietaria."
       }
     ],
+    "milestone": {
+      "eyebrow": "Hito de patrocinio",
+      "reached": "Objetivo alcanzado",
+      "progress": "{current} / {goal} patrocinadores",
+      "goalOnly": "Objetivo: {goal} patrocinadores",
+      "remaining": "Faltan {count} patrocinadores para alcanzar este objetivo",
+      "items": {
+        "dedicatedCi": {
+          "title": "Infraestructura de CI dedicada",
+          "description": "Financia runners de CI dedicados para compilaciones multiplataforma más rápidas, benchmarks automatizados y respuestas más rápidas en los PR."
+        }
+      }
+    },
     "community": {
       "title": "Niveles de apoyo comunitario",
       "description": "Membresía mensual con ventajas digitales y reconocimiento en el directorio."
-    },
-    "oneTime": {
-      "title": "¿Prefieres una contribución única?",
-      "description": "Sin suscripción recurrente: apoya a Pumpkin con un único pago del importe que elijas.",
-      "cta": "Hacer una donación única"
     },
     "perMonth": "al mes",
     "monthlyPrice": "{amount} / mes",

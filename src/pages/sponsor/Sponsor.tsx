@@ -11,7 +11,7 @@ import {
   type SponsorItem,
 } from "../../lib/sponsors";
 import { withBase } from "../../lib/url";
-import { MATRIX_URL, SPONSOR_URL } from "../../links";
+import { MATRIX_URL } from "../../links";
 
 interface SponsorState {
   current: SponsorItem[];
@@ -22,6 +22,7 @@ type Tab = "current" | "past";
 type TierId = keyof Messages["sponsor"]["tiers"];
 type MonthlyTierId = keyof Messages["sponsor"]["monthlyPerks"];
 type CorporateTierId = keyof Messages["sponsor"]["corporatePerks"];
+type MilestoneId = keyof Messages["sponsor"]["milestone"]["items"];
 type CardSize = "lg" | "md" | "sm";
 
 const tierOrder: { slug: string; id: TierId; size: CardSize }[] = [
@@ -53,6 +54,10 @@ const corporateTiers: { id: CorporateTierId; amount: number; href: string }[] = 
   { id: "corporateSilver", amount: 1000, href: "https://buy.stripe.com/7sY6oGeJM6fb2dvfCf5os07" },
   { id: "corporateGold", amount: 2000, href: "https://buy.stripe.com/28EfZggRU9rn3hzfCf5os08" },
   { id: "corporatePlatinum", amount: 4000, href: "https://buy.stripe.com/4gMeVc59cavrdWdfCf5os09" },
+];
+
+const sponsorshipMilestones: { id: MilestoneId; goal: number }[] = [
+  { id: "dedicatedCi", goal: 30 },
 ];
 
 const inlineLink = "font-semibold text-pumpkin underline underline-offset-3 hover:text-fg";
@@ -229,6 +234,76 @@ export default function Sponsor() {
             </div>
           ))}
         </div>
+
+        <div className="mt-6 grid gap-4">
+          {sponsorshipMilestones.map((milestone) => {
+            const copy = t.sponsor.milestone.items[milestone.id];
+            const count = sponsors ? current.length : null;
+            const reached = count !== null && count >= milestone.goal;
+            const remaining = count !== null ? Math.max(0, milestone.goal - count) : null;
+            const percent = count !== null ? Math.min(100, Math.round((count / milestone.goal) * 100)) : 0;
+
+            return (
+              <div
+                key={milestone.id}
+                className={`border-2 bg-surface p-6 ${reached ? "border-success/60" : "border-pumpkin/50"}`}
+              >
+                <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <p className="font-mono text-xs tracking-wider text-pumpkin uppercase">
+                        {t.sponsor.milestone.eyebrow}
+                      </p>
+                      {reached && (
+                        <span className="bg-success px-1.5 py-0.5 font-mono text-[0.65rem] font-bold tracking-wider text-black uppercase">
+                          {t.sponsor.milestone.reached}
+                        </span>
+                      )}
+                    </div>
+                    <h2 className="mt-1.5 text-xl font-extrabold md:text-2xl">{copy.title}</h2>
+                    <p className="mt-1 max-w-2xl text-sm text-muted">{copy.description}</p>
+                  </div>
+
+                  <div className="text-left sm:text-right">
+                    <p className="font-mono text-lg font-extrabold tracking-tight text-fg">
+                      {count !== null
+                        ? formatMessage(t.sponsor.milestone.progress, {
+                            current: String(count),
+                            goal: String(milestone.goal),
+                          })
+                        : formatMessage(t.sponsor.milestone.goalOnly, {
+                            goal: String(milestone.goal),
+                          })}
+                    </p>
+                    {count !== null && (
+                      <p className={`mt-0.5 font-mono text-xs ${reached ? "text-success" : "text-muted"}`}>
+                        {reached
+                          ? t.sponsor.milestone.reached
+                          : formatMessage(t.sponsor.milestone.remaining, {
+                              count: String(remaining),
+                            })}
+                      </p>
+                    )}
+                  </div>
+                </div>
+
+                <div
+                  role="progressbar"
+                  aria-label={copy.title}
+                  aria-valuemin={0}
+                  aria-valuemax={milestone.goal}
+                  aria-valuenow={count !== null ? Math.min(count, milestone.goal) : 0}
+                  className="mt-4 h-3 w-full overflow-hidden border-2 border-white/15 bg-ink"
+                >
+                  <div
+                    className={`h-full transition-[width] duration-500 ${reached ? "bg-success" : "bg-pumpkin"}`}
+                    style={{ width: `${percent}%` }}
+                  />
+                </div>
+              </div>
+            );
+          })}
+        </div>
       </section>
 
       <section className="mx-auto max-w-325 px-5 pt-12 md:px-8 md:pt-16">
@@ -269,22 +344,6 @@ export default function Sponsor() {
             </li>
           ))}
         </ul>
-
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-2 border-white/15 bg-ink px-5 py-4 md:px-6">
-          <div>
-            <h3 className="font-extrabold text-fg">{t.sponsor.oneTime.title}</h3>
-            <p className="mt-0.5 text-sm text-muted">{t.sponsor.oneTime.description}</p>
-          </div>
-          <a
-            href={SPONSOR_URL}
-            target="_blank"
-            rel="noopener"
-            className="inline-flex items-center gap-2 border-2 border-pumpkin bg-surface px-4 py-2 text-sm font-bold text-pumpkin transition-colors hover:bg-pumpkin hover:text-black"
-          >
-            <HeartIcon className="size-4" />
-            {t.sponsor.oneTime.cta}
-          </a>
-        </div>
       </section>
 
       <section id="corporate" className="mx-auto max-w-325 px-5 py-12 md:px-8 md:py-16">

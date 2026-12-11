@@ -721,14 +721,22 @@
         "body": "오픈코어 유료 장벽이나 독점 엔터프라이즈 버전 없이 Pumpkin의 독립성과 커뮤니티 중심을 지킵니다."
       }
     ],
+    "milestone": {
+      "eyebrow": "후원 마일스톤",
+      "reached": "목표 달성",
+      "progress": "{current} / {goal} 후원자",
+      "goalOnly": "목표: {goal} 후원자",
+      "remaining": "이 목표까지 후원자 {count}명 남음",
+      "items": {
+        "dedicatedCi": {
+          "title": "전용 CI 인프라",
+          "description": "더 빠른 멀티플랫폼 빌드, 자동화된 벤치마크, 더 신속한 PR 피드백을 위한 전용 CI 러너 비용을 지원합니다."
+        }
+      }
+    },
     "community": {
       "title": "커뮤니티 서포터 등급",
       "description": "디지털 혜택과 목록 등재가 포함된 월간 멤버십입니다."
-    },
-    "oneTime": {
-      "title": "일회성 후원을 원하시나요?",
-      "description": "정기 결제 없이 원하는 금액으로 한 번만 Pumpkin을 후원할 수 있습니다.",
-      "cta": "일회성 기부하기"
     },
     "perMonth": "매월",
     "monthlyPrice": "{amount} / 월",

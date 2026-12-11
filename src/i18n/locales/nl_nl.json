@@ -721,14 +721,22 @@
         "body": "Houdt Pumpkin onafhankelijk en van de community—geen open-core betaalmuur, geen gesloten enterprise-versie."
       }
     ],
+    "milestone": {
+      "eyebrow": "Sponsoring-mijlpaal",
+      "reached": "Doel bereikt",
+      "progress": "{current} / {goal} sponsors",
+      "goalOnly": "Doel: {goal} sponsors",
+      "remaining": "Nog {count} sponsors om dit doel te bereiken",
+      "items": {
+        "dedicatedCi": {
+          "title": "Toegewijde CI-infrastructuur",
+          "description": "Financiert toegewijde CI-runners voor snellere multiplatform-builds, geautomatiseerde benchmarks en snellere PR-feedback."
+        }
+      }
+    },
     "community": {
       "title": "Community-supporterniveaus",
       "description": "Maandelijks lidmaatschap met digitale voordelen en vermelding in het overzicht."
-    },
-    "oneTime": {
-      "title": "Liever een eenmalige bijdrage?",
-      "description": "Geen doorlopend abonnement—steun Pumpkin met een eenmalige betaling naar keuze.",
-      "cta": "Eenmalig doneren"
     },
     "perMonth": "per maand",
     "monthlyPrice": "{amount} / maand",

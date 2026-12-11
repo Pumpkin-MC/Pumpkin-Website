@@ -721,14 +721,22 @@
         "body": "Utrzymuje niezależność Pumpkin w rękach społeczności — bez paywalli open-core i bez płatnej wersji enterprise."
       }
     ],
+    "milestone": {
+      "eyebrow": "Cel sponsoringu",
+      "reached": "Cel osiągnięty",
+      "progress": "{current} / {goal} sponsorów",
+      "goalOnly": "Cel: {goal} sponsorów",
+      "remaining": "Brakuje jeszcze {count} sponsorów do osiągnięcia tego celu",
+      "items": {
+        "dedicatedCi": {
+          "title": "Dedykowana infrastruktura CI",
+          "description": "Finansuje dedykowane runnery CI dla szybszych kompilacji wieloplatformowych, automatycznych benchmarków i szybszych wyników w PR."
+        }
+      }
+    },
     "community": {
       "title": "Progi wsparcia społeczności",
       "description": "Miesięczne członkostwo z cyfrowymi przywilejami i wyróżnieniem na liście."
-    },
-    "oneTime": {
-      "title": "Wolisz jednorazowe wsparcie?",
-      "description": "Bez cyklicznej subskrypcji — wesprzyj Pumpkin jednorazową wpłatą dowolnej kwoty.",
-      "cta": "Przekaż jednorazową darowiznę"
     },
     "perMonth": "miesięcznie",
     "monthlyPrice": "{amount} / mies.",

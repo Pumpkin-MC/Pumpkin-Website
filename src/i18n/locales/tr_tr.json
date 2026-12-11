@@ -1282,14 +1282,22 @@
         "body": "Pumpkin'i bağımsız ve topluluğa ait tutar — ücretli özellik kilidi yok, kapalı kurumsal sürüm yok."
       }
     ],
+    "milestone": {
+      "eyebrow": "Sponsorluk hedefi",
+      "reached": "Hedefe ulaşıldı",
+      "progress": "{current} / {goal} sponsor",
+      "goalOnly": "Hedef: {goal} sponsor",
+      "remaining": "Bu hedefe ulaşmak için {count} sponsor daha gerekiyor",
+      "items": {
+        "dedicatedCi": {
+          "title": "Özel CI Altyapısı",
+          "description": "Daha hızlı çoklu platform derlemeleri, otomatik kıyaslamalar ve daha hızlı PR geri bildirimi için özel CI runner'larını finanse eder."
+        }
+      }
+    },
     "community": {
       "title": "Topluluk destek paketleri",
       "description": "Dijital ayrıcalıklar sunan ve destekçi listesinde yer almanızı sağlayan aylık üyelik."
-    },
-    "oneTime": {
-      "title": "Tek seferlik katkıyı mı tercih edersiniz?",
-      "description": "Yinelenen abonelik olmadan — dilediğiniz tutarda tek seferlik ödemeyle Pumpkin'i destekleyin.",
-      "cta": "Tek seferlik bağış yap"
     },
     "perMonth": "aylık",
     "monthlyPrice": "{amount} / ay",

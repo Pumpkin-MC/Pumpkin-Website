@@ -721,14 +721,22 @@
         "body": "オープンコアの課金壁や独自エンタープライズ版なしで、Pumpkinの独立性とコミュニティ主導を維持します。"
       }
     ],
+    "milestone": {
+      "eyebrow": "スポンサーシップのマイルストーン",
+      "reached": "目標達成",
+      "progress": "{current} / {goal} スポンサー",
+      "goalOnly": "目標：{goal} スポンサー",
+      "remaining": "目標達成まであと {count} 人のスポンサー",
+      "items": {
+        "dedicatedCi": {
+          "title": "専用 CI インフラストラクチャ",
+          "description": "マルチプラットフォームビルドの高速化、自動ベンチマーク、PR フィードバックの迅速化のための専用 CI ランナーに充てられます。"
+        }
+      }
+    },
     "community": {
       "title": "コミュニティサポータープラン",
       "description": "デジタル特典とディレクトリ掲載が付く月額メンバーシップ。"
-    },
-    "oneTime": {
-      "title": "1回限りの寄付をご希望ですか？",
-      "description": "定期購読なしで、お好きな金額で1回だけPumpkinを支援できます。",
-      "cta": "1回限りの寄付をする"
     },
     "perMonth": "月額",
     "monthlyPrice": "{amount} / 月",

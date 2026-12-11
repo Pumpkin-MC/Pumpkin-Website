@@ -1282,14 +1282,22 @@
         "body": "保持 Pumpkin 独立与社区驱动——没有开源核心付费墙，也没有闭源企业版。"
       }
     ],
+    "milestone": {
+      "eyebrow": "赞助里程碑",
+      "reached": "目标已达成",
+      "progress": "{current} / {goal} 位赞助者",
+      "goalOnly": "目标：{goal} 位赞助者",
+      "remaining": "距离达成该目标还差 {count} 位赞助者",
+      "items": {
+        "dedicatedCi": {
+          "title": "专用 CI 基础设施",
+          "description": "资助专用 CI 运行器，以实现更快的跨平台构建、自动化基准测试以及更迅速的 PR 反馈。"
+        }
+      }
+    },
     "community": {
       "title": "社区支持者档位",
       "description": "按月订阅，享有数字特权和名录展示。"
-    },
-    "oneTime": {
-      "title": "更倾向一次性支持？",
-      "description": "无需循环订阅——用任意金额的单次付款支持 Pumpkin。",
-      "cta": "进行一次性捐赠"
     },
     "perMonth": "每月",
     "monthlyPrice": "{amount} / 月",

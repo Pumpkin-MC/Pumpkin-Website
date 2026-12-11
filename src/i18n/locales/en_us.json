@@ -1288,14 +1288,22 @@
         "body": "Keeps Pumpkin independent and community-owned—no open-core paywalls, no proprietary enterprise tier."
       }
     ],
+    "milestone": {
+      "eyebrow": "Sponsorship milestone",
+      "reached": "Goal reached",
+      "progress": "{current} / {goal} sponsors",
+      "goalOnly": "Goal: {goal} sponsors",
+      "remaining": "{count} more sponsors to reach this goal",
+      "items": {
+        "dedicatedCi": {
+          "title": "Dedicated CI Infrastructure",
+          "description": "Funds dedicated CI runners for faster multi-platform builds, automated benchmarks, and quicker PR feedback."
+        }
+      }
+    },
     "community": {
       "title": "Community Supporter Tiers",
       "description": "Monthly membership with digital perks and directory recognition."
-    },
-    "oneTime": {
-      "title": "Prefer a one-time contribution?",
-      "description": "No recurring subscription—support Pumpkin with a single payment of any amount.",
-      "cta": "Make a one-time donation"
     },
     "perMonth": "per month",
     "monthlyPrice": "{amount} / month",

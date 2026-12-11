@@ -721,14 +721,22 @@
         "body": "Garde Pumpkin indépendant et communautaire — sans fonctionnalités payantes ni édition entreprise propriétaire."
       }
     ],
+    "milestone": {
+      "eyebrow": "Objectif de sponsoring",
+      "reached": "Objectif atteint",
+      "progress": "{current} / {goal} sponsors",
+      "goalOnly": "Objectif : {goal} sponsors",
+      "remaining": "Encore {count} sponsors pour atteindre cet objectif",
+      "items": {
+        "dedicatedCi": {
+          "title": "Infrastructure CI dédiée",
+          "description": "Finance des runners CI dédiés pour des builds multiplateformes plus rapides, des benchmarks automatisés et des retours plus rapides sur les PR."
+        }
+      }
+    },
     "community": {
       "title": "Niveaux de soutien communautaire",
       "description": "Abonnement mensuel avec avantages numériques et mention dans l'annuaire."
-    },
-    "oneTime": {
-      "title": "Vous préférez une contribution ponctuelle ?",
-      "description": "Sans abonnement récurrent — soutenez Pumpkin par un paiement unique du montant de votre choix.",
-      "cta": "Faire un don ponctuel"
     },
     "perMonth": "par mois",
     "monthlyPrice": "{amount} / mois",

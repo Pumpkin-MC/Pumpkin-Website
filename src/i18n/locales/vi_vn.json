@@ -721,14 +721,22 @@
         "body": "Giữ Pumpkin độc lập và thuộc về cộng đồng — không khóa tính năng trả phí, không có bản doanh nghiệp đóng."
       }
     ],
+    "milestone": {
+      "eyebrow": "Cột mốc tài trợ",
+      "reached": "Đã đạt mục tiêu",
+      "progress": "{current} / {goal} nhà tài trợ",
+      "goalOnly": "Mục tiêu: {goal} nhà tài trợ",
+      "remaining": "Cần thêm {count} nhà tài trợ để đạt mục tiêu này",
+      "items": {
+        "dedicatedCi": {
+          "title": "Hạ tầng CI chuyên dụng",
+          "description": "Tài trợ các CI runner chuyên dụng để build đa nền tảng nhanh hơn, chạy benchmark tự động và phản hồi PR nhanh hơn."
+        }
+      }
+    },
     "community": {
       "title": "Các gói ủng hộ cộng đồng",
       "description": "Tư cách thành viên hàng tháng kèm đặc quyền số và ghi danh trên danh bạ."
-    },
-    "oneTime": {
-      "title": "Muốn đóng góp một lần?",
-      "description": "Không đăng ký định kỳ — ủng hộ Pumpkin bằng một lần thanh toán với bất kỳ số tiền nào.",
-      "cta": "Ủng hộ một lần"
     },
     "perMonth": "mỗi tháng",
     "monthlyPrice": "{amount} / tháng",

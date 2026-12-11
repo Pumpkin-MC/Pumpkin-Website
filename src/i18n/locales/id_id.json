@@ -721,14 +721,22 @@
         "body": "Menjaga Pumpkin tetap independen dan milik komunitas—tanpa paywall open-core, tanpa paket enterprise berbayar."
       }
     ],
+    "milestone": {
+      "eyebrow": "Target sponsor",
+      "reached": "Target tercapai",
+      "progress": "{current} / {goal} sponsor",
+      "goalOnly": "Target: {goal} sponsor",
+      "remaining": "{count} sponsor lagi untuk mencapai target ini",
+      "items": {
+        "dedicatedCi": {
+          "title": "Infrastruktur CI Khusus",
+          "description": "Mendanai runner CI khusus untuk build lintas platform yang lebih cepat, benchmark otomatis, dan umpan balik PR yang lebih cepat."
+        }
+      }
+    },
     "community": {
       "title": "Tingkatan Pendukung Komunitas",
       "description": "Keanggotaan bulanan dengan keuntungan digital dan pengakuan di direktori."
-    },
-    "oneTime": {
-      "title": "Lebih suka kontribusi satu kali?",
-      "description": "Tanpa langganan berulang—dukung Pumpkin dengan satu kali pembayaran berapa pun jumlahnya.",
-      "cta": "Berikan donasi satu kali"
     },
     "perMonth": "per bulan",
     "monthlyPrice": "{amount} / bulan",
