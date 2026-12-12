@@ -14,7 +14,7 @@
           "id": "blaze",
           "name": "Blaze",
           "group": "Hostile",
-          "status": "partial",
+          "status": "done",
           "source": "crates/pumpkin-core/src/entity/mob/blaze.rs",
           "issues": [
             {
@@ -23,7 +23,7 @@
               "state": "closed"
             }
           ],
-          "note": "Fireball attacks and airborne handling exist. The constructor has no movement towards the restricted area used by the vanilla goal set.",
+          "note": "Goal and target wiring matches vanilla: fireball attack, movement towards the restricted area, water-avoiding wander, look goals, revenge with alerting and player hunting. Pathfinding maluses, height-offset rise towards the target and airborne descent damping are also present.",
           "items": [
             {
               "text": "Fireball attacks, player targeting and airborne descent damping",
@@ -31,16 +31,13 @@
             },
             {
               "text": "Return towards a restricted/home area",
-              "done": false
+              "done": true
             }
           ],
           "review": {
-            "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
-            "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": false,
-            "changedFiles": [
-              "crates/pumpkin-core/src/entity/mob/blaze.rs"
-            ]
+            "commit": "6a2c39bdae929425eec61d09a3e7e08711007033",
+            "scope": "Compared the Blaze goal/target selectors and runtime wiring with the vanilla Blaze source. Source review; no live-client parity test.",
+            "current": true
           }
         },
         {
