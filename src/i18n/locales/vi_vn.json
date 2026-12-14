@@ -724,13 +724,13 @@
     "milestone": {
       "eyebrow": "Cột mốc tài trợ",
       "reached": "Đã đạt mục tiêu",
-      "progress": "{current} / {goal} nhà tài trợ",
-      "goalOnly": "Mục tiêu: {goal} nhà tài trợ",
-      "remaining": "Cần thêm {count} nhà tài trợ để đạt mục tiêu này",
+      "progress": "{current} / {goal} mỗi tháng",
+      "goalOnly": "Mục tiêu: {goal} / tháng",
+      "remaining": "Cần thêm {amount} / tháng để đạt mục tiêu này",
       "items": {
         "dedicatedCi": {
-          "title": "Hạ tầng CI chuyên dụng",
-          "description": "Tài trợ các CI runner chuyên dụng để build đa nền tảng nhanh hơn, chạy benchmark tự động và phản hồi PR nhanh hơn."
+          "title": "Hạ tầng, CI & Hỗ trợ người duy trì",
+          "description": "Chi trả cho hosting Market & telemetry, CI runner chuyên dụng để build đa nền tảng nhanh hơn và thời gian duy trì dự án bền vững."
         }
       }
     },

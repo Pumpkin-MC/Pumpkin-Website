@@ -7,6 +7,7 @@ import {
   fetchSponsors,
   hasSafeUrl,
   isCorporateTier,
+  monthlySponsorTotal,
   sponsorInitials,
   type SponsorItem,
 } from "../../lib/sponsors";
@@ -57,7 +58,7 @@ const corporateTiers: { id: CorporateTierId; amount: number; href: string }[] = 
 ];
 
 const sponsorshipMilestones: { id: MilestoneId; goal: number }[] = [
-  { id: "dedicatedCi", goal: 30 },
+  { id: "dedicatedCi", goal: 300 },
 ];
 
 const inlineLink = "font-semibold text-pumpkin underline underline-offset-3 hover:text-fg";
@@ -238,10 +239,10 @@ export default function Sponsor() {
         <div className="mt-6 grid gap-4">
           {sponsorshipMilestones.map((milestone) => {
             const copy = t.sponsor.milestone.items[milestone.id];
-            const count = sponsors ? current.length : null;
-            const reached = count !== null && count >= milestone.goal;
-            const remaining = count !== null ? Math.max(0, milestone.goal - count) : null;
-            const percent = count !== null ? Math.min(100, Math.round((count / milestone.goal) * 100)) : 0;
+            const monthlyTotal = sponsors ? monthlySponsorTotal(current) : null;
+            const reached = monthlyTotal !== null && monthlyTotal >= milestone.goal;
+            const remaining = monthlyTotal !== null ? Math.max(0, milestone.goal - monthlyTotal) : null;
+            const percent = monthlyTotal !== null ? Math.min(100, Math.round((monthlyTotal / milestone.goal) * 100)) : 0;
 
             return (
               <div
@@ -266,21 +267,21 @@ export default function Sponsor() {
 
                   <div className="text-left sm:text-right">
                     <p className="font-mono text-lg font-extrabold tracking-tight text-fg">
-                      {count !== null
+                      {monthlyTotal !== null
                         ? formatMessage(t.sponsor.milestone.progress, {
-                            current: String(count),
-                            goal: String(milestone.goal),
+                            current: euros(monthlyTotal),
+                            goal: euros(milestone.goal),
                           })
                         : formatMessage(t.sponsor.milestone.goalOnly, {
-                            goal: String(milestone.goal),
+                            goal: euros(milestone.goal),
                           })}
                     </p>
-                    {count !== null && (
+                    {monthlyTotal !== null && remaining !== null && (
                       <p className={`mt-0.5 font-mono text-xs ${reached ? "text-success" : "text-muted"}`}>
                         {reached
                           ? t.sponsor.milestone.reached
                           : formatMessage(t.sponsor.milestone.remaining, {
-                              count: String(remaining),
+                              amount: euros(remaining),
                             })}
                       </p>
                     )}
@@ -292,7 +293,15 @@ export default function Sponsor() {
                   aria-label={copy.title}
                   aria-valuemin={0}
                   aria-valuemax={milestone.goal}
-                  aria-valuenow={count !== null ? Math.min(count, milestone.goal) : 0}
+                  aria-valuenow={monthlyTotal !== null ? Math.min(monthlyTotal, milestone.goal) : 0}
+                  aria-valuetext={
+                    monthlyTotal !== null
+                      ? formatMessage(t.sponsor.milestone.progress, {
+                          current: euros(monthlyTotal),
+                          goal: euros(milestone.goal),
+                        })
+                      : undefined
+                  }
                   className="mt-4 h-3 w-full overflow-hidden border-2 border-white/15 bg-ink"
                 >
                   <div

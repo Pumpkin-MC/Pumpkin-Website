@@ -1285,13 +1285,13 @@
     "milestone": {
       "eyebrow": "Sponsorluk hedefi",
       "reached": "Hedefe ulaşıldı",
-      "progress": "{current} / {goal} sponsor",
-      "goalOnly": "Hedef: {goal} sponsor",
-      "remaining": "Bu hedefe ulaşmak için {count} sponsor daha gerekiyor",
+      "progress": "Aylık {current} / {goal}",
+      "goalOnly": "Hedef: aylık {goal}",
+      "remaining": "Bu hedefe ulaşmak için aylık {amount} daha gerekiyor",
       "items": {
         "dedicatedCi": {
-          "title": "Özel CI Altyapısı",
-          "description": "Daha hızlı çoklu platform derlemeleri, otomatik kıyaslamalar ve daha hızlı PR geri bildirimi için özel CI runner'larını finanse eder."
+          "title": "Altyapı, CI ve Geliştirici Desteği",
+          "description": "Market ve telemetri barındırma, daha hızlı çoklu platform derlemeleri için özel CI runner’ları ve sürdürülebilir geliştirici zamanını karşılar."
         }
       }
     },

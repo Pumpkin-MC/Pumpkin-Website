@@ -1285,13 +1285,13 @@
     "milestone": {
       "eyebrow": "贊助里程碑",
       "reached": "已達成目標",
-      "progress": "{current} / {goal} 位贊助者",
-      "goalOnly": "目標：{goal} 位贊助者",
-      "remaining": "距離達成此目標還差 {count} 位贊助者",
+      "progress": "每月 {current} / {goal}",
+      "goalOnly": "目標：每月 {goal}",
+      "remaining": "距離達成此目標尚差每月 {amount}",
       "items": {
         "dedicatedCi": {
-          "title": "專用 CI 基礎設施",
-          "description": "資助專用 CI 執行器，以加快跨平台建置、自動化基準測試與更迅速的 PR 回饋。"
+          "title": "基礎設施、CI 與維護者支援",
+          "description": "涵蓋 Market 與遙測託管、加快跨平台建置的專用 CI 執行器，以及可持續的維護開發時間。"
         }
       }
     },

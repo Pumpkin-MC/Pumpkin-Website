@@ -33,8 +33,25 @@ export function sponsorInitials(name: string): string {
   return letters.toUpperCase();
 }
 
+export const TIER_MONTHLY_EUR: Record<string, number> = {
+  "tier-bronze": 5,
+  "tier-silver": 10,
+  "tier-gold": 20,
+  "tier-platinum": 50,
+  "tier-titanium": 100,
+  "tier-diamond": 250,
+  "tier-corp-bronze": 500,
+  "tier-corp-silver": 1000,
+  "tier-corp-gold": 2000,
+  "tier-corp-platinum": 4000,
+};
+
 export function isCorporateTier(slug: string | null | undefined): boolean {
   return Boolean(slug?.startsWith("tier-corp-"));
+}
+
+export function monthlySponsorTotal(sponsors: SponsorItem[]): number {
+  return sponsors.reduce((sum, sponsor) => sum + (TIER_MONTHLY_EUR[sponsor.tier_slug || "tier-bronze"] ?? 0), 0);
 }
 
 export async function fetchSponsors(): Promise<{ current: SponsorItem[]; past: SponsorItem[] }> {

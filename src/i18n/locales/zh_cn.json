@@ -1285,13 +1285,13 @@
     "milestone": {
       "eyebrow": "赞助里程碑",
       "reached": "目标已达成",
-      "progress": "{current} / {goal} 位赞助者",
-      "goalOnly": "目标：{goal} 位赞助者",
-      "remaining": "距离达成该目标还差 {count} 位赞助者",
+      "progress": "每月 {current} / {goal}",
+      "goalOnly": "目标：每月 {goal}",
+      "remaining": "距离达成该目标还差每月 {amount}",
       "items": {
         "dedicatedCi": {
-          "title": "专用 CI 基础设施",
-          "description": "资助专用 CI 运行器，以实现更快的跨平台构建、自动化基准测试以及更迅速的 PR 反馈。"
+          "title": "基础设施、CI 与维护者支持",
+          "description": "覆盖 Market 与遥测托管、用于加快跨平台构建的专用 CI 运行器，以及可持续的维护开发时间。"
         }
       }
     },

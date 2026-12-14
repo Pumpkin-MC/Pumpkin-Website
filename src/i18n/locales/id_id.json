@@ -724,13 +724,13 @@
     "milestone": {
       "eyebrow": "Target sponsor",
       "reached": "Target tercapai",
-      "progress": "{current} / {goal} sponsor",
-      "goalOnly": "Target: {goal} sponsor",
-      "remaining": "{count} sponsor lagi untuk mencapai target ini",
+      "progress": "{current} / {goal} per bulan",
+      "goalOnly": "Target: {goal} / bulan",
+      "remaining": "Kurang {amount} / bulan untuk mencapai target ini",
       "items": {
         "dedicatedCi": {
-          "title": "Infrastruktur CI Khusus",
-          "description": "Mendanai runner CI khusus untuk build lintas platform yang lebih cepat, benchmark otomatis, dan umpan balik PR yang lebih cepat."
+          "title": "Infrastruktur, CI & Dukungan Maintainer",
+          "description": "Menanggung hosting Market & telemetri, runner CI khusus untuk build lintas platform yang lebih cepat, serta waktu pengembangan yang berkelanjutan."
         }
       }
     },

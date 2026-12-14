@@ -724,13 +724,13 @@
     "milestone": {
       "eyebrow": "Sponsoring-Meilenstein",
       "reached": "Ziel erreicht",
-      "progress": "{current} / {goal} Sponsoren",
-      "goalOnly": "Ziel: {goal} Sponsoren",
-      "remaining": "Noch {count} Sponsoren bis zu diesem Ziel",
+      "progress": "{current} / {goal} pro Monat",
+      "goalOnly": "Ziel: {goal} / Monat",
+      "remaining": "Noch {amount} / Monat bis zu diesem Ziel",
       "items": {
         "dedicatedCi": {
-          "title": "Dedizierte CI-Infrastruktur",
-          "description": "Finanziert dedizierte CI-Runner für schnellere plattformübergreifende Builds, automatisierte Benchmarks und schnelleres PR-Feedback."
+          "title": "Infrastruktur, CI & Maintainer-Unterstützung",
+          "description": "Deckt Market- und Telemetrie-Hosting, dedizierte CI-Runner für schnellere plattformübergreifende Builds sowie nachhaltige Entwicklungszeit ab."
         }
       }
     },

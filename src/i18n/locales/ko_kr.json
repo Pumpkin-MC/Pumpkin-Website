@@ -724,13 +724,13 @@
     "milestone": {
       "eyebrow": "후원 마일스톤",
       "reached": "목표 달성",
-      "progress": "{current} / {goal} 후원자",
-      "goalOnly": "목표: {goal} 후원자",
-      "remaining": "이 목표까지 후원자 {count}명 남음",
+      "progress": "월 {current} / {goal}",
+      "goalOnly": "목표: 월 {goal}",
+      "remaining": "이 목표까지 월 {amount} 남음",
       "items": {
         "dedicatedCi": {
-          "title": "전용 CI 인프라",
-          "description": "더 빠른 멀티플랫폼 빌드, 자동화된 벤치마크, 더 신속한 PR 피드백을 위한 전용 CI 러너 비용을 지원합니다."
+          "title": "인프라, CI 및 메인테이너 지원",
+          "description": "Market 및 텔레메트리 호스팅, 더 빠른 멀티플랫폼 빌드를 위한 전용 CI 러너, 그리고 지속 가능한 메인테이너 개발 시간을 지원합니다."
         }
       }
     },

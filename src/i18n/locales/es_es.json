@@ -724,13 +724,13 @@
     "milestone": {
       "eyebrow": "Hito de patrocinio",
       "reached": "Objetivo alcanzado",
-      "progress": "{current} / {goal} patrocinadores",
-      "goalOnly": "Objetivo: {goal} patrocinadores",
-      "remaining": "Faltan {count} patrocinadores para alcanzar este objetivo",
+      "progress": "{current} / {goal} al mes",
+      "goalOnly": "Objetivo: {goal} / mes",
+      "remaining": "Faltan {amount} / mes para alcanzar este objetivo",
       "items": {
         "dedicatedCi": {
-          "title": "Infraestructura de CI dedicada",
-          "description": "Financia runners de CI dedicados para compilaciones multiplataforma más rápidas, benchmarks automatizados y respuestas más rápidas en los PR."
+          "title": "Infraestructura, CI y apoyo al mantenimiento",
+          "description": "Cubre el alojamiento del Market y telemetría, runners de CI dedicados para compilaciones multiplataforma más rápidas y tiempo sostenible de mantenimiento."
         }
       }
     },

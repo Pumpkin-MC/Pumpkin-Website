@@ -1291,13 +1291,13 @@
     "milestone": {
       "eyebrow": "Sponsorship milestone",
       "reached": "Goal reached",
-      "progress": "{current} / {goal} sponsors",
-      "goalOnly": "Goal: {goal} sponsors",
-      "remaining": "{count} more sponsors to reach this goal",
+      "progress": "{current} / {goal} per month",
+      "goalOnly": "Goal: {goal} / month",
+      "remaining": "{amount} / month left to reach this goal",
       "items": {
         "dedicatedCi": {
-          "title": "Dedicated CI Infrastructure",
-          "description": "Funds dedicated CI runners for faster multi-platform builds, automated benchmarks, and quicker PR feedback."
+          "title": "Infrastructure, CI & Maintainer Support",
+          "description": "Covers Market & telemetry hosting, dedicated CI runners for faster multi-platform builds, and sustainable maintainer time."
         }
       }
     },

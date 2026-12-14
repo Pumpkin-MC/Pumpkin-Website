@@ -724,13 +724,13 @@
     "milestone": {
       "eyebrow": "Cel sponsoringu",
       "reached": "Cel osiągnięty",
-      "progress": "{current} / {goal} sponsorów",
-      "goalOnly": "Cel: {goal} sponsorów",
-      "remaining": "Brakuje jeszcze {count} sponsorów do osiągnięcia tego celu",
+      "progress": "{current} / {goal} miesięcznie",
+      "goalOnly": "Cel: {goal} / mies.",
+      "remaining": "Brakuje jeszcze {amount} / mies. do osiągnięcia tego celu",
       "items": {
         "dedicatedCi": {
-          "title": "Dedykowana infrastruktura CI",
-          "description": "Finansuje dedykowane runnery CI dla szybszych kompilacji wieloplatformowych, automatycznych benchmarków i szybszych wyników w PR."
+          "title": "Infrastruktura, CI i wsparcie utrzymania",
+          "description": "Pokrywa hosting Marketplace i telemetrii, dedykowane runnery CI dla szybszych kompilacji wieloplatformowych oraz czas pracy opiekunów projektu."
         }
       }
     },

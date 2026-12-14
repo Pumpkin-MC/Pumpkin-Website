@@ -724,13 +724,13 @@
     "milestone": {
       "eyebrow": "スポンサーシップのマイルストーン",
       "reached": "目標達成",
-      "progress": "{current} / {goal} スポンサー",
-      "goalOnly": "目標：{goal} スポンサー",
-      "remaining": "目標達成まであと {count} 人のスポンサー",
+      "progress": "{current} / {goal}（月額）",
+      "goalOnly": "目標：月額 {goal}",
+      "remaining": "目標達成まであと月額 {amount}",
       "items": {
         "dedicatedCi": {
-          "title": "専用 CI インフラストラクチャ",
-          "description": "マルチプラットフォームビルドの高速化、自動ベンチマーク、PR フィードバックの迅速化のための専用 CI ランナーに充てられます。"
+          "title": "インフラ・CI・メンテナー支援",
+          "description": "Market やテレメトリのホスティング、マルチプラットフォームビルドを高速化する専用 CI ランナー、および継続的なメンテナンス時間に充てられます。"
         }
       }
     },
