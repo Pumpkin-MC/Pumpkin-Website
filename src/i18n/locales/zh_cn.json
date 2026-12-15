@@ -1039,6 +1039,8 @@
     "sponsorTitle": "Pumpkin 100% 免费且采用 GPL-3.0。",
     "sponsorBody": "帮助我们加快原版特性追平、维护 CI 构建与插件市场托管。",
     "sponsorCta": "赞助开发",
+    "thankYouTitle": "感谢下载 Pumpkin！",
+    "thankYouBody": "如果 Pumpkin 对你的服务器有所帮助，欢迎赞助我们的月度目标——或在配置时查看<docs>快速上手指南</docs>。",
     "terminal": {
       "label": "Pumpkin 启动动画演示",
       "running": "运行中",
@@ -1350,6 +1352,7 @@
     "partners": {
       "title": "合作伙伴与赞助者",
       "description": "这些公司和社区成员正在积极支持 Pumpkin 的开发。",
+      "pastDescription": "这些公司和社区成员曾支持过 Pumpkin 的开发。",
       "list": "赞助者列表",
       "active": "当前",
       "past": "往期赞助者",

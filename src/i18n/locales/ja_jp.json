@@ -478,6 +478,8 @@
     "sponsorTitle": "Pumpkinは完全無料 & GPL-3.0です。",
     "sponsorBody": "バニラ互換性の加速、CIビルド、マーケットプレイス運用の支援にご協力ください。",
     "sponsorCta": "開発を支援する",
+    "thankYouTitle": "Pumpkin をダウンロードしていただきありがとうございます！",
+    "thankYouBody": "Pumpkin がサーバー運営に役立つ場合は、月間目標のスポンサーをご検討ください。セットアップ中に <docs>クイックスタートガイド</docs> もご覧いただけます。",
     "terminal": {
       "label": "Pumpkin 起動アニメーションデモ",
       "running": "実行中",
@@ -789,6 +791,7 @@
     "partners": {
       "title": "パートナー & スポンサー",
       "description": "これらの企業およびコミュニティメンバーが Pumpkin の開発を積極的に支援しています。",
+      "pastDescription": "これらの企業およびコミュニティメンバーは、これまで Pumpkin の開発を支援してくれました。",
       "list": "スポンサー一覧",
       "active": "現在",
       "past": "過去のスポンサー",

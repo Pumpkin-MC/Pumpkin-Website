@@ -8,6 +8,7 @@ import {
   hasSafeUrl,
   isCorporateTier,
   monthlySponsorTotal,
+  SPONSOR_MONTHLY_GOAL_EUR,
   sponsorInitials,
   type SponsorItem,
 } from "../../lib/sponsors";
@@ -58,7 +59,7 @@ const corporateTiers: { id: CorporateTierId; amount: number; href: string }[] = 
 ];
 
 const sponsorshipMilestones: { id: MilestoneId; goal: number }[] = [
-  { id: "dedicatedCi", goal: 300 },
+  { id: "dedicatedCi", goal: SPONSOR_MONTHLY_GOAL_EUR },
 ];
 
 const inlineLink = "font-semibold text-pumpkin underline underline-offset-3 hover:text-fg";
@@ -400,7 +401,9 @@ export default function Sponsor() {
           <div className="mb-8 flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
             <div>
               <h2 className="text-3xl font-extrabold md:text-4xl">{t.sponsor.partners.title}</h2>
-              <p className="mt-2 text-muted">{t.sponsor.partners.description}</p>
+              <p className="mt-2 text-muted">
+                {tab === "current" ? t.sponsor.partners.description : t.sponsor.partners.pastDescription}
+              </p>
             </div>
             <div
               role="tablist"

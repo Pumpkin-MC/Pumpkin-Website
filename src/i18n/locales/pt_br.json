@@ -478,6 +478,8 @@
     "sponsorTitle": "O Pumpkin é 100% gratuito e GPL-3.0.",
     "sponsorBody": "Ajude a financiar paridade vanilla mais rápida, builds de CI e hospedagem do Marketplace.",
     "sponsorCta": "Patrocinar o desenvolvimento",
+    "thankYouTitle": "Obrigado por baixar o Pumpkin!",
+    "thankYouBody": "Se o Pumpkin ajuda seu servidor, considere patrocinar nossa meta mensal — ou confira o <docs>Guia de início rápido</docs> enquanto configura.",
     "terminal": {
       "label": "Demonstração animada de inicialização do Pumpkin",
       "running": "em execução",
@@ -789,6 +791,7 @@
     "partners": {
       "title": "Parceiros e Patrocinadores",
       "description": "Estas empresas e membros da comunidade apoiam ativamente o desenvolvimento do Pumpkin.",
+      "pastDescription": "Estas empresas e membros da comunidade apoiaram anteriormente o desenvolvimento do Pumpkin.",
       "list": "Lista de patrocinadores",
       "active": "Ativos",
       "past": "Patrocinadores Anteriores",

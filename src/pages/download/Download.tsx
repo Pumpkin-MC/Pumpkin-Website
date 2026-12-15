@@ -3,9 +3,10 @@ import { ButtonLink } from "../../components/Button";
 import { DownloadIcon, HeartIcon } from "../../components/icons";
 import { withBase } from "../../lib/url";
 import { languageTag, useI18n } from "../../i18n";
-import { formatMessage, formatTimestamp } from "../../i18n/format";
+import { formatCurrency, formatMessage, formatTimestamp } from "../../i18n/format";
 import { rich, type RichTags } from "../../i18n/rich";
 import { readCache, writeCache } from "../../lib/cache";
+import { fetchSponsors, monthlySponsorTotal, SPONSOR_MONTHLY_GOAL_EUR } from "../../lib/sponsors";
 import { useCopy } from "../../lib/useCopy";
 import { DISCORD_URL, DOCS_URL, GITHUB_URL, MARKET_URL, MATRIX_URL, PPM_GITHUB_URL } from "../../links";
 
@@ -220,9 +221,14 @@ const stepTags: RichTags = {
   ),
 };
 
-function InstallCommand({ channel }: { channel: Channel }) {
+function InstallCommand({ channel, onCopy }: { channel: Channel; onCopy?: () => void }) {
   const { t } = useI18n();
   const [copied, copy] = useCopy(installCommands[channel]);
+
+  function handleCopy() {
+    copy();
+    onCopy?.();
+  }
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1.5 border-t-2 border-white/15 bg-ink px-5 py-4 md:px-7">
@@ -242,7 +248,7 @@ function InstallCommand({ channel }: { channel: Channel }) {
       </code>
       <button
         type="button"
-        onClick={copy}
+        onClick={handleCopy}
         aria-label={copied ? t.download.copiedInstall : t.download.copyInstall}
         className="cursor-pointer justify-self-end text-xs font-bold tracking-wider text-pumpkin uppercase hover:text-fg"
       >
@@ -387,10 +393,16 @@ export default function Download() {
   const [recommended, setRecommended] = useState<ReleaseFile>(files[0]);
   const [detected, setDetected] = useState(false);
   const [channel, setChannel] = useState<Channel>("stable");
+  const [downloaded, setDownloaded] = useState(false);
+  const [monthlyTotal, setMonthlyTotal] = useState<number | null>(null);
   const release = useLatestRelease();
   const nightly = useNightlyBuild(channel === "nightly");
   const isNightly = channel === "nightly";
   const nightlyLabel = `nightly${nightly?.commit ? ` · ${nightly.commit}` : ""}`;
+  const euros = (amount: number) => formatCurrency(amount, locale, "EUR");
+  const sponsorPercent =
+    monthlyTotal !== null ? Math.min(100, Math.round((monthlyTotal / SPONSOR_MONTHLY_GOAL_EUR) * 100)) : 0;
+  const sponsorReached = monthlyTotal !== null && monthlyTotal >= SPONSOR_MONTHLY_GOAL_EUR;
 
   useEffect(() => {
     setRecommended(detectFile());
@@ -400,8 +412,27 @@ export default function Download() {
     }
   }, []);
 
+  useEffect(() => {
+    let cancelled = false;
+    fetchSponsors()
+      .then((data) => {
+        if (!cancelled) setMonthlyTotal(monthlySponsorTotal(data.current));
+      })
+      .catch(() => {
+        // Silent fallback: the sponsor strip still renders without live progress.
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  function markDownloaded() {
+    window.setTimeout(() => setDownloaded(true), 0);
+  }
+
   function chooseChannel(next: Channel) {
     setChannel(next);
+    setDownloaded(false);
     const url = new URL(window.location.href);
     if (next === "nightly") {
       url.searchParams.set("channel", "nightly");
@@ -470,44 +501,107 @@ export default function Download() {
             </p>
           )}
 
-          <div className="grid gap-5 p-5 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:p-7">
-            <div className="min-w-0">
-              <p className="font-mono text-xs tracking-wider text-muted uppercase">
-                {detected ? t.download.detected : t.download.mostCommon}
-              </p>
-              <p className="mt-2 text-2xl font-extrabold md:text-3xl">
-                {recommended.system}{" "}
-                <span className="text-muted">
-                  · {recommended.archLabel}
-                  {recommended.archNote ? ` (${recommended.archNote})` : ""}
-                </span>
-              </p>
-              <p className="mt-1 truncate font-mono text-sm text-muted">{recommended.file}</p>
+          {downloaded ? (
+            <div
+              role="status"
+              aria-live="polite"
+              className="animate-fade-up grid gap-5 bg-pumpkin/10 p-5 motion-reduce:animate-none md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:p-7"
+            >
+              <div className="min-w-0">
+                <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs text-muted">
+                  <span className="truncate">{recommended.file}</span>
+                  <span aria-hidden="true">·</span>
+                  <a href={fileUrl(recommended, channel)} className={inlineLink}>
+                    {t.download.download}
+                  </a>
+                </p>
+                <p className="mt-2 text-2xl font-extrabold md:text-3xl">{t.download.thankYouTitle}</p>
+                <p className="mt-2 max-w-2xl text-sm text-muted">
+                  {rich(t.download.thankYouBody, { docs: stepTags.docs })}
+                </p>
+                {monthlyTotal !== null && (
+                  <div className="mt-4 max-w-md">
+                    <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 font-mono text-xs">
+                      <span className="text-muted">{t.sponsor.milestone.eyebrow}</span>
+                      <span className="font-bold text-fg">
+                        {formatMessage(t.sponsor.milestone.progress, {
+                          current: euros(monthlyTotal),
+                          goal: euros(SPONSOR_MONTHLY_GOAL_EUR),
+                        })}
+                      </span>
+                    </div>
+                    <div
+                      role="progressbar"
+                      aria-label={t.sponsor.milestone.items.dedicatedCi.title}
+                      aria-valuemin={0}
+                      aria-valuemax={SPONSOR_MONTHLY_GOAL_EUR}
+                      aria-valuenow={Math.min(monthlyTotal, SPONSOR_MONTHLY_GOAL_EUR)}
+                      aria-valuetext={formatMessage(t.sponsor.milestone.progress, {
+                        current: euros(monthlyTotal),
+                        goal: euros(SPONSOR_MONTHLY_GOAL_EUR),
+                      })}
+                      className="mt-1.5 h-2 w-full overflow-hidden border border-white/15 bg-ink"
+                    >
+                      <div
+                        className={`h-full transition-[width] duration-500 ${sponsorReached ? "bg-success" : "bg-pumpkin"}`}
+                        style={{ width: `${sponsorPercent}%` }}
+                      />
+                    </div>
+                  </div>
+                )}
+              </div>
+              <ButtonLink key="sponsor-cta" href="/sponsor/" className="w-full md:w-auto">
+                <HeartIcon className="size-4" />
+                {t.download.sponsorCta}
+              </ButtonLink>
             </div>
-            <ButtonLink href={fileUrl(recommended, channel)} className="w-full md:w-auto">
-              {formatMessage(isNightly ? t.download.downloadNightlyFor : t.download.downloadFor, {
-                system: recommended.system,
-              })}
-              <DownloadIcon className="size-4" />
-            </ButtonLink>
+          ) : (
+            <div className="grid gap-5 p-5 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:p-7">
+              <div className="min-w-0">
+                <p className="font-mono text-xs tracking-wider text-muted uppercase">
+                  {detected ? t.download.detected : t.download.mostCommon}
+                </p>
+                <p className="mt-2 text-2xl font-extrabold md:text-3xl">
+                  {recommended.system}{" "}
+                  <span className="text-muted">
+                    · {recommended.archLabel}
+                    {recommended.archNote ? ` (${recommended.archNote})` : ""}
+                  </span>
+                </p>
+                <p className="mt-1 truncate font-mono text-sm text-muted">{recommended.file}</p>
+              </div>
+              <ButtonLink
+                key="download-cta"
+                href={fileUrl(recommended, channel)}
+                onClick={markDownloaded}
+                className="w-full md:w-auto"
+              >
+                {formatMessage(isNightly ? t.download.downloadNightlyFor : t.download.downloadFor, {
+                  system: recommended.system,
+                })}
+                <DownloadIcon className="size-4" />
+              </ButtonLink>
+            </div>
+          )}
+
+          <InstallCommand channel={channel} onCopy={() => setDownloaded(true)} />
+        </div>
+
+        {!downloaded && (
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-2 border-white/15 bg-surface px-5 py-3.5">
+            <p className="text-sm text-muted">
+              <strong className="font-bold text-fg">{t.download.sponsorTitle}</strong>{" "}
+              {t.download.sponsorBody}
+            </p>
+            <a
+              href={withBase("/sponsor/")}
+              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-pumpkin hover:text-fg"
+            >
+              <HeartIcon className="size-4" />
+              {t.download.sponsorCta}
+            </a>
           </div>
-
-          <InstallCommand channel={channel} />
-        </div>
-
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-2 border-white/15 bg-surface px-5 py-3.5">
-          <p className="text-sm text-muted">
-            <strong className="font-bold text-fg">{t.download.sponsorTitle}</strong>{" "}
-            {t.download.sponsorBody}
-          </p>
-          <a
-            href={withBase("/sponsor/")}
-            className="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-pumpkin hover:text-fg"
-          >
-            <HeartIcon className="size-4" />
-            {t.download.sponsorCta}
-          </a>
-        </div>
+        )}
       </section>
 
       <section id="all-files" className="mx-auto max-w-325 px-5 py-14 md:px-8 md:py-20">
@@ -564,6 +658,7 @@ export default function Download() {
                 <span role="cell" className="col-start-2 row-span-3 row-start-1 md:col-start-auto md:row-span-1 md:row-start-auto md:text-right">
                   <a
                     href={fileUrl(file, channel)}
+                    onClick={markDownloaded}
                     aria-label={formatMessage(isNightly ? t.download.downloadNightlyFile : t.download.downloadFile, {
                       file: file.file,
                     })}

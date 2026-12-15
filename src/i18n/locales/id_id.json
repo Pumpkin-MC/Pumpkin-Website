@@ -478,6 +478,8 @@
     "sponsorTitle": "Pumpkin 100% gratis & GPL-3.0.",
     "sponsorBody": "Bantu danai paritas vanilla lebih cepat, build CI, dan hosting Marketplace.",
     "sponsorCta": "Sponsori pengembangan",
+    "thankYouTitle": "Terima kasih telah mengunduh Pumpkin!",
+    "thankYouBody": "Jika Pumpkin membantu server Anda, pertimbangkan untuk mensponsori target bulanan kami—atau lihat <docs>Panduan mulai cepat</docs> saat menyiapkan server.",
     "terminal": {
       "label": "Demo animasi startup Pumpkin",
       "running": "berjalan",
@@ -789,6 +791,7 @@
     "partners": {
       "title": "Mitra & Sponsor",
       "description": "Perusahaan dan anggota komunitas ini secara aktif mendukung pengembangan Pumpkin.",
+      "pastDescription": "Perusahaan dan anggota komunitas ini sebelumnya telah mendukung pengembangan Pumpkin.",
       "list": "Daftar sponsor",
       "active": "Aktif",
       "past": "Sponsor Terdahulu",

@@ -1039,6 +1039,8 @@
     "sponsorTitle": "Pumpkin %100 ücretsiz ve GPL-3.0 lisanslıdır.",
     "sponsorBody": "Daha hızlı vanilla uyumluluğu, CI derlemeleri ve Marketplace barındırmasına destek olun.",
     "sponsorCta": "Geliştirmeyi destekle",
+    "thankYouTitle": "Pumpkin’i indirdiğiniz için teşekkürler!",
+    "thankYouBody": "Pumpkin sunucunuza yardımcı oluyorsa aylık hedefimize sponsor olmayı düşünebilirsiniz — kurulum sırasında <docs>Hızlı başlangıç rehberine</docs> de göz atabilirsiniz.",
     "terminal": {
       "label": "Pumpkin sunucusunun başlatılmasını gösteren animasyon",
       "running": "çalışıyor",
@@ -1350,6 +1352,7 @@
     "partners": {
       "title": "İş ortakları ve sponsorlar",
       "description": "Bu şirketler ve topluluk üyeleri, Pumpkin'in geliştirilmesine aktif olarak destek veriyor.",
+      "pastDescription": "Bu şirketler ve topluluk üyeleri daha önce Pumpkin’in geliştirilmesine destek verdi.",
       "list": "Sponsor listesi",
       "active": "Aktif",
       "past": "Geçmiş",

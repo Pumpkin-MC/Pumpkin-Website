@@ -33,6 +33,8 @@ export function sponsorInitials(name: string): string {
   return letters.toUpperCase();
 }
 
+export const SPONSOR_MONTHLY_GOAL_EUR = 300;
+
 export const TIER_MONTHLY_EUR: Record<string, number> = {
   "tier-bronze": 5,
   "tier-silver": 10,

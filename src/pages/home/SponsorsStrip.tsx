@@ -1,11 +1,13 @@
 import { useEffect, useState } from "react";
 import { HeartIcon } from "../../components/icons";
-import { useI18n } from "../../i18n";
-import { formatMessage } from "../../i18n/format";
+import { languageTag, useI18n } from "../../i18n";
+import { formatCurrency, formatMessage } from "../../i18n/format";
 import {
   fetchSponsors,
   hasSafeUrl,
   isCorporateTier,
+  monthlySponsorTotal,
+  SPONSOR_MONTHLY_GOAL_EUR,
   sponsorInitials,
   type SponsorItem,
 } from "../../lib/sponsors";
@@ -15,8 +17,10 @@ const MAX_AVATARS = 18;
 
 /** Homepage strip highlighting active sponsors and SignPath without showing an empty corporate wall. */
 export function SponsorsStrip() {
-  const { t } = useI18n();
+  const { lang, t } = useI18n();
   const [current, setCurrent] = useState<SponsorItem[] | null>(null);
+  const locale = languageTag(lang);
+  const euros = (amount: number) => formatCurrency(amount, locale, "EUR");
 
   useEffect(() => {
     let cancelled = false;
@@ -36,6 +40,10 @@ export function SponsorsStrip() {
   const community = (current ?? []).filter((sponsor) => !isCorporateTier(sponsor.tier_slug));
   const visibleCommunity = community.filter((sponsor) => !sponsor.is_private).slice(0, MAX_AVATARS);
   const extraCount = Math.max(0, (current?.length ?? 0) - visibleCommunity.length - corporate.length);
+  const monthlyTotal = current ? monthlySponsorTotal(current) : null;
+  const reached = monthlyTotal !== null && monthlyTotal >= SPONSOR_MONTHLY_GOAL_EUR;
+  const percent =
+    monthlyTotal !== null ? Math.min(100, Math.round((monthlyTotal / SPONSOR_MONTHLY_GOAL_EUR) * 100)) : 0;
 
   return (
     <section className="mx-auto max-w-325 px-5 py-12 md:px-8 md:py-16">
@@ -57,6 +65,47 @@ export function SponsorsStrip() {
             <HeartIcon className="size-4" />
             {t.homeSponsors.cta}
           </a>
+        </div>
+
+        <div className="mt-7 border-t border-white/10 pt-6">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 font-mono text-xs">
+            <span className="text-muted">
+              <span className="tracking-wider text-pumpkin uppercase">{t.sponsor.milestone.eyebrow}</span>
+              {" · "}
+              <span className="text-fg">{t.sponsor.milestone.items.dedicatedCi.title}</span>
+            </span>
+            <span className="font-bold text-fg">
+              {monthlyTotal !== null
+                ? formatMessage(t.sponsor.milestone.progress, {
+                    current: euros(monthlyTotal),
+                    goal: euros(SPONSOR_MONTHLY_GOAL_EUR),
+                  })
+                : formatMessage(t.sponsor.milestone.goalOnly, {
+                    goal: euros(SPONSOR_MONTHLY_GOAL_EUR),
+                  })}
+            </span>
+          </div>
+          <div
+            role="progressbar"
+            aria-label={t.sponsor.milestone.items.dedicatedCi.title}
+            aria-valuemin={0}
+            aria-valuemax={SPONSOR_MONTHLY_GOAL_EUR}
+            aria-valuenow={monthlyTotal !== null ? Math.min(monthlyTotal, SPONSOR_MONTHLY_GOAL_EUR) : 0}
+            aria-valuetext={
+              monthlyTotal !== null
+                ? formatMessage(t.sponsor.milestone.progress, {
+                    current: euros(monthlyTotal),
+                    goal: euros(SPONSOR_MONTHLY_GOAL_EUR),
+                  })
+                : undefined
+            }
+            className="mt-2.5 h-2.5 w-full overflow-hidden border-2 border-white/15 bg-ink"
+          >
+            <div
+              className={`h-full transition-[width] duration-500 ${reached ? "bg-success" : "bg-pumpkin"}`}
+              style={{ width: `${percent}%` }}
+            />
+          </div>
         </div>
 
         {corporate.length > 0 && (
