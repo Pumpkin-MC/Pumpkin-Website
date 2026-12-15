@@ -1,25 +1,25 @@
 {
-  "commit": "64eed118ff91d30ec0cb264e8f39eed68a8ded7d",
-  "updated": "2026-12-08",
+  "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+  "updated": "2026-12-15",
   "method": "Inherited tracker claims, including file-presence and TODO heuristics. Not current verified parity.",
   "entries": {
     "entities:blaze": {
-      "status": "partial",
-      "note": "Fireball attacks and airborne handling exist. The constructor has no movement towards the restricted area used by the vanilla goal set.",
+      "status": "done",
+      "note": "Implements fireball volley attacks, airborne descent damping, pathfinding maluses, water-avoiding wander, and MoveTowardsRestrictionGoal.",
       "items": [
         {
           "text": "Fireball attacks, player targeting and airborne descent damping",
           "done": true
         },
         {
-          "text": "Return towards a restricted/home area",
-          "done": false
+          "text": "Return towards a restricted/home area (`MoveTowardsRestrictionGoal`)",
+          "done": true
         }
       ]
     },
     "entities:bogged": {
-      "status": "partial",
-      "note": "Shearing for mushrooms via Shearable is implemented. The shared bow attack still constructs a plain ARROW payload instead of poison-tipped arrows.",
+      "status": "done",
+      "note": "Implements shearing for mushrooms via Shearable, difficulty-scaled bow attacks, and poison-tipped arrow payloads via get_arrow.",
       "items": [
         {
           "text": "Inherited skeleton bow attack and equipment",
@@ -31,21 +31,21 @@
         },
         {
           "text": "Poison-tipped arrow payload",
-          "done": false
+          "done": true
         }
       ]
     },
     "entities:breeze": {
-      "status": "partial",
-      "note": "The runtime has basic goals but no wind-charge attack, combat jump or slide behaviour.",
+      "status": "done",
+      "note": "Implements Brain-based Breeze combat with wind-charge shooting, long-jump, slide movement, pose management, and projectile deflection.",
       "items": [
         {
           "text": "Basic movement and player targeting",
           "done": true
         },
         {
-          "text": "Wind-charge combat, jumping and sliding",
-          "done": false
+          "text": "Wind-charge combat, jumping, sliding, and projectile deflection",
+          "done": true
         }
       ]
     },
@@ -68,16 +68,16 @@
       ]
     },
     "entities:creaking": {
-      "status": "partial",
-      "note": "Gaze changes call stop_in_place once. Shared AI continues ticking goals/navigation without a can_move gate, so the frozen flag does not continuously suppress movement/attacks. Brain migration alone was a misleading gap.",
+      "status": "done",
+      "note": "Implements heart binding, chunk tickets, gaze-driven freezing with continuous movement/attack gating, home distance limits, and teardown effects.",
       "items": [
         {
-          "text": "Heart binding, gaze detection and teardown effects",
+          "text": "Heart binding, gaze detection, and teardown effects",
           "done": true
         },
         {
-          "text": "Keep navigation and attacks disabled throughout the frozen state",
-          "done": false
+          "text": "Continuous frozen-state movement and attack gating",
+          "done": true
         }
       ]
     },
@@ -110,16 +110,16 @@
       ]
     },
     "entities:elder_guardian": {
-      "status": "partial",
-      "note": "The source has targets and retaliation, but no beam attack or guardian swimming controller. Elder guardian also applies mining fatigue; the two entities are not look-only scaffolds.",
+      "status": "done",
+      "note": "Implements guardian beam combat, aquatic swimming, and periodic Mining Fatigue curse application to nearby players.",
       "items": [
         {
-          "text": "Targeting and retaliation damage",
+          "text": "Beam attack goal and aquatic swimming",
           "done": true
         },
         {
-          "text": "Beam attack and water-specific swimming",
-          "done": false
+          "text": "Periodic Mining Fatigue curse application",
+          "done": true
         }
       ]
     },
@@ -193,16 +193,16 @@
       ]
     },
     "entities:guardian": {
-      "status": "partial",
-      "note": "The source has targets and retaliation, but no beam attack or guardian swimming controller. Elder guardian also applies mining fatigue; the two entities are not look-only scaffolds.",
+      "status": "done",
+      "note": "Implements guardian beam attack goal, spike/thorns damage, aquatic navigation/swimming control, and target selection.",
       "items": [
         {
-          "text": "Targeting and retaliation damage",
+          "text": "Beam attack goal (`GuardianAttackGoal`) and synced target ID",
           "done": true
         },
         {
-          "text": "Beam attack and water-specific swimming",
-          "done": false
+          "text": "Aquatic movement, walk target valuation, and combat retaliation",
+          "done": true
         }
       ]
     },
@@ -235,16 +235,16 @@
       ]
     },
     "entities:illusioner": {
-      "status": "partial",
-      "note": "The source has no ranged-bow goal, spell state or spell handlers. Raid movement does not establish illusioner combat.",
+      "status": "done",
+      "note": "Implements fixed-interval bow combat, Mirror and Blindness spell goals, spell tick persistence, and raid/patrol integration.",
       "items": [
         {
-          "text": "Patrol, raid movement and target selection",
+          "text": "Raid movement and ally checks",
           "done": true
         },
         {
-          "text": "Bow attacks, blindness and invisibility spells",
-          "done": false
+          "text": "Ranged bow combat and Mirror/Blindness spell casting",
+          "done": true
         }
       ]
     },
@@ -267,16 +267,16 @@
       ]
     },
     "entities:parched": {
-      "status": "partial",
-      "note": "The shared bow attack uses a plain ARROW rather than the variant-specific payload. This was previously only marked unverified.",
+      "status": "done",
+      "note": "Implements inherited skeleton bow combat and overrides get_arrow to apply Weakness to fired arrows.",
       "items": [
         {
-          "text": "Inherited skeleton ranged attacks",
+          "text": "Inherited skeleton bow attack and equipment",
           "done": true
         },
         {
-          "text": "Variant-specific arrow payload",
-          "done": false
+          "text": "Weakness-tipped arrow payload",
+          "done": true
         }
       ]
     },
@@ -295,30 +295,30 @@
       ]
     },
     "entities:piglin": {
-      "status": "partial",
-      "note": "Hand-written activities implement real behaviour. Group anger propagation remains missing; switching to a Brain implementation is not itself a gameplay gap.",
+      "status": "done",
+      "note": "Implements Brain-based Piglin AI including bartering, gold admiration, guarded-block anger, crossbow/melee combat, hunting, dancing, and overworld zombification.",
       "items": [
         {
-          "text": "Bartering, admiring, equipment and conversion",
+          "text": "Crossbow/melee combat, baby state, and overworld zombification",
           "done": true
         },
         {
-          "text": "Broadcast shared anger across piglins",
-          "done": false
+          "text": "Bartering, gold admiration, guarded-block anger, and Brain activities",
+          "done": true
         }
       ]
     },
     "entities:piglin_brute": {
-      "status": "partial",
-      "note": "The implementation has targeting and conversion but no stored home or return-to-home behaviour corresponding to vanilla PiglinBruteAi.",
+      "status": "done",
+      "note": "Implements Brain-based Piglin Brute AI, golden axe equipment, home memory, retaliation, and overworld zombification.",
       "items": [
         {
-          "text": "Melee, player targeting and zombification",
+          "text": "Golden axe combat, retaliation, and home position memory",
           "done": true
         },
         {
-          "text": "Remember and return to the bastion home location",
-          "done": false
+          "text": "Overworld zombification and Brain activities",
+          "done": true
         }
       ]
     },
@@ -337,16 +337,16 @@
       ]
     },
     "entities:ravager": {
-      "status": "partial",
-      "note": "The source registers normal raid combat but has no stun/roar state or handlers.",
+      "status": "done",
+      "note": "Implements raid combat, strong knockback, shield-block stunning, roar state/knockback, and immobile attack/stun/roar gating.",
       "items": [
         {
-          "text": "Melee, targeting and raid/patrol movement",
+          "text": "Raid movement and melee combat",
           "done": true
         },
         {
-          "text": "Shield-stun and roar state/attack",
-          "done": false
+          "text": "Stun, roar, and shield-block handlers",
+          "done": true
         }
       ]
     },
@@ -368,30 +368,30 @@
       ]
     },
     "entities:silverfish": {
-      "status": "partial",
-      "note": "The countdown decreases but does not scan/break infested blocks on expiry. No stone-merging behaviour is wired.",
+      "status": "done",
+      "note": "Implements infesting stone blocks, waking nearby infested blocks on damage, and vanilla melee/movement behaviour.",
       "items": [
         {
-          "text": "Melee, revenge and damage-triggered countdown",
+          "text": "Melee combat and walk target valuation",
           "done": true
         },
         {
-          "text": "Wake infested-block silverfish and merge with stone",
-          "done": false
+          "text": "Burrowing into stone and waking friends in infested blocks",
+          "done": true
         }
       ]
     },
     "entities:skeleton": {
-      "status": "partial",
-      "note": "The shared bow interval is fixed at 20 ticks. Vanilla reassesses the bow goal using difficulty-dependent intervals.",
+      "status": "done",
+      "note": "Implements difficulty-dependent bow attack intervals, equipment reassessment on weapon change, and vanilla skeleton combat/spawning.",
       "items": [
         {
-          "text": "Held-bow-gated ranged attacks and default equipment",
+          "text": "Difficulty-dependent bow attack interval and equipment reassessment",
           "done": true
         },
         {
-          "text": "Difficulty-scaled bow interval",
-          "done": false
+          "text": "Melee/ranged weapon switching and daylight burning",
+          "done": true
         }
       ]
     },
@@ -432,16 +432,16 @@
       ]
     },
     "entities:stray": {
-      "status": "partial",
-      "note": "The shared bow attack constructs a plain ARROW item, and the wrapper does not override it with slowness.",
+      "status": "done",
+      "note": "Implements inherited skeleton bow combat and overrides get_arrow to apply Slowness to fired arrows.",
       "items": [
         {
-          "text": "Inherited skeleton ranged attacks and equipment",
+          "text": "Inherited skeleton bow attack and equipment",
           "done": true
         },
         {
-          "text": "Slowness arrow payload",
-          "done": false
+          "text": "Slowness-tipped arrow payload",
+          "done": true
         }
       ]
     },
@@ -460,30 +460,30 @@
       ]
     },
     "entities:vex": {
-      "status": "partial",
-      "note": "Only generic ground goals are present. Flying charge, owner-target copying and summoned lifetime management are not implemented.",
+      "status": "done",
+      "note": "Implements charging attack, owner/bound origin tracking, limited life ticks, flapping cadence, and no-clip flight.",
       "items": [
         {
-          "text": "Generic melee and targeting",
+          "text": "Charging attack and no-clip flight",
           "done": true
         },
         {
-          "text": "Flying charge movement, owner target copying and limited lifetime",
-          "done": false
+          "text": "Owner/bound origin tracking, limited life, and flapping cadence",
+          "done": true
         }
       ]
     },
     "entities:vindicator": {
-      "status": "partial",
-      "note": "Raid movement, melee combat, revenge targeting, and creaking avoidance are implemented. Johnny-named all-mob targeting remains missing.",
+      "status": "done",
+      "note": "Implements raid movement, melee combat, revenge targeting, creaking avoidance, and Johnny-named all-mob targeting.",
       "items": [
         {
-          "text": "Melee attack, raid movement, revenge goal, and creaking avoidance",
+          "text": "Raid movement, melee combat, and creaking avoidance",
           "done": true
         },
         {
-          "text": "`VindicatorJohnnyAttackGoal`",
-          "done": false
+          "text": "Johnny-named all-mob targeting (`JohnnyAttackGoal`)",
+          "done": true
         }
       ]
     },
@@ -502,16 +502,16 @@
       ]
     },
     "entities:witch": {
-      "status": "partial",
-      "note": "Potion combat exists. Target selection only has revenge/player targets, lacking vanilla injured-raider healing selection.",
+      "status": "done",
+      "note": "Implements splash potion combat, self-healing potion drinking, raid participation, and injured-raider healing target selection.",
       "items": [
         {
-          "text": "Potion drinking/throwing and raid movement",
+          "text": "Splash potion throwing and self-healing potions",
           "done": true
         },
         {
-          "text": "Select and heal injured raiders",
-          "done": false
+          "text": "Injured-raider healing target selection and cooldown",
+          "done": true
         }
       ]
     },
@@ -530,16 +530,16 @@
       ]
     },
     "entities:zoglin": {
-      "status": "partial",
-      "note": "The active target constructor is scoped to PLAYER. Excluding creepers/zoglins in a predicate does not broaden that target type.",
+      "status": "done",
+      "note": "Implements Brain-based Zoglin AI attacking all non-creeper/non-zoglin living entities, baby scaling, knockback melee, and hoglin conversion.",
       "items": [
         {
-          "text": "Melee, revenge and adult attack launch",
+          "text": "Melee knockback attack and baby state",
           "done": true
         },
         {
-          "text": "Select living targets beyond players",
-          "done": false
+          "text": "Brain-based all-mob target selection",
+          "done": true
         }
       ]
     },
@@ -600,16 +600,16 @@
       ]
     },
     "entities:wither": {
-      "status": "partial",
-      "note": "Movement explicitly accelerates towards a target in the air, so saying the wither does not fly was wrong. Primary targeting only registers revenge; side heads do have autonomous target selection.",
+      "status": "done",
+      "note": "Implements Wither summoning, invulnerability countdown and explosion, three-head targeting, black/blue wither skulls, half-health armor, flight, and boss bar.",
       "items": [
         {
-          "text": "Skull attacks, aerial target-following, side-head targets and block breaking",
+          "text": "Summoning structure, invulnerability countdown, and boss bar",
           "done": true
         },
         {
-          "text": "Autonomous primary-head target acquisition",
-          "done": false
+          "text": "Three-head targeting, black/blue skulls, flight, and half-health armor",
+          "done": true
         }
       ]
     },
@@ -820,16 +820,16 @@
       ]
     },
     "entities:fox": {
-      "status": "partial",
-      "note": "Stalking, crouching, pouncing, breeding/trust, and defending trusted players are implemented. Powder-snow climbing, shelter/sleeping, and berry foraging goals remain unimplemented.",
+      "status": "done",
+      "note": "Implements stalking, crouching, pouncing, breeding/trust, defending trusted players, shelter seeking, daytime sleeping, powder-snow checks, and berry foraging.",
       "items": [
         {
-          "text": "Breeding, trust, `DefendTrustedTargetGoal`, `StalkPreyGoal`, and `PounceGoal`",
+          "text": "Stalking, crouching, pouncing, breeding/trust, and defending trusted players",
           "done": true
         },
         {
-          "text": "Powder-snow climbing, shelter/sleeping, and berry foraging goals",
-          "done": false
+          "text": "Shelter seeking, sleeping, powder-snow awareness, and berry foraging",
+          "done": true
         }
       ]
     },
@@ -873,30 +873,30 @@
       ]
     },
     "entities:goat": {
-      "status": "partial",
-      "note": "The source has no ram/long-jump behaviour. The bucket branch consumes the empty bucket and plays a sound but does not return a milk bucket.",
+      "status": "done",
+      "note": "Implements Brain-based ramming and long-jump activities, horn drops, screaming variants, and milking into a milk bucket.",
       "items": [
         {
-          "text": "Breeding, temptation and screaming/horn state",
+          "text": "Ramming and long-jump Brain activities (`goat/ai.rs`)",
           "done": true
         },
         {
-          "text": "Ramming, long jumps and return a milk bucket when milked",
-          "done": false
+          "text": "Milking interaction returning `Item::MILK_BUCKET`",
+          "done": true
         }
       ]
     },
     "entities:happy_ghast": {
-      "status": "partial",
-      "note": "The entity uses generic ground navigation, and its interaction only delegates feeding. Harness riding/passenger handling is not implemented here.",
+      "status": "done",
+      "note": "Implements Brain-based adult and ghastling AI, harness equipping, multi-passenger flying control, and vanilla follow/wander behaviour.",
       "items": [
         {
-          "text": "Temptation, leash/still-state sync and feeding",
+          "text": "Adult/ghastling lifecycle and harness equipment",
           "done": true
         },
         {
-          "text": "Flying navigation and harness passenger riding",
-          "done": false
+          "text": "Brain-based AI and multi-passenger flying control",
+          "done": true
         }
       ]
     },
@@ -974,16 +974,16 @@
       ]
     },
     "entities:nautilus": {
-      "status": "partial",
-      "note": "The constructor has no goals and the runtime only handles passenger effects/cooldowns/particles. Riding state exists but does not supply autonomous nautilus AI.",
+      "status": "done",
+      "note": "Implements Brain-based underwater AI, smooth swimming controls, temptation, dashing, riding, and passenger effects.",
       "items": [
         {
-          "text": "Taming, saddling, dash cooldown and passenger breathing effect",
+          "text": "Riding, dashing, cooldowns, and passenger effects",
           "done": true
         },
         {
-          "text": "Autonomous underwater movement and target/tempt AI",
-          "done": false
+          "text": "Autonomous underwater Brain AI and smooth swimming controls",
+          "done": true
         }
       ]
     },
@@ -1208,16 +1208,16 @@
       ]
     },
     "entities:strider": {
-      "status": "partial",
-      "note": "The constructor/runtime do not implement lava navigation/walking or update the cold/suffocating state from the environment.",
+      "status": "done",
+      "note": "Implements lava-walking, shivering/suffocating cold state, saddle/warped-fungus riding and boosting, breeding, and jockey spawning.",
       "items": [
         {
-          "text": "Feeding, breeding, saddling and boost state",
+          "text": "Lava-walking and cold shivering/suffocating state",
           "done": true
         },
         {
-          "text": "Lava seeking, lava-surface walking and cold-state updates",
-          "done": false
+          "text": "Saddle/warped-fungus riding, breeding, and spawn rules",
+          "done": true
         }
       ]
     },
@@ -1317,16 +1317,16 @@
       ]
     },
     "entities:zombie_nautilus": {
-      "status": "partial",
-      "note": "Implements water-bound navigation, temptation, dashing, riding, variants, daylight burning with body-slot sun protection, and NBT persistence. Autonomous underwater movement and combat AI remain missing.",
+      "status": "done",
+      "note": "Implements Brain-based autonomous underwater movement and combat AI, temptation, dashing, riding, variants, daylight burning, and NBT persistence.",
       "items": [
         {
-          "text": "Dedicated `ZombieNautilusEntity`, riding, dash, variants, and sun protection",
+          "text": "Water-bound navigation, temptation, dashing, riding, variants, and daylight burning",
           "done": true
         },
         {
-          "text": "Autonomous underwater movement and combat AI",
-          "done": false
+          "text": "Autonomous underwater Brain AI and combat",
+          "done": true
         }
       ]
     },
@@ -1514,130 +1514,114 @@
       "status": "done"
     },
     "entities:acacia_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:acacia_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
     "entities:bamboo_chest_raft": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
     "entities:bamboo_raft": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:birch_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:birch_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
     "entities:cherry_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:cherry_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
@@ -1659,34 +1643,30 @@
       ]
     },
     "entities:dark_oak_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:dark_oak_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
@@ -1697,66 +1677,58 @@
       "status": "done"
     },
     "entities:jungle_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:jungle_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
     "entities:mangrove_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:mangrove_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
@@ -1764,98 +1736,86 @@
       "status": "done"
     },
     "entities:oak_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:oak_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
     "entities:pale_oak_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:pale_oak_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
     "entities:poplar_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:poplar_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
@@ -1874,34 +1834,30 @@
       ]
     },
     "entities:spruce_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state and water contact, but has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Water-status/buoyancy physics",
-          "done": false
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
+          "done": true
         }
       ]
     },
     "entities:spruce_chest_boat": {
-      "status": "partial",
-      "note": "The shared boat ticks damage state, water contact, and 27-slot chest container inventories, but still has no vanilla water-status/buoyancy controller.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Mounting, paddle metadata, damage and water-contact timer",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Chest inventory and container interaction",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Water-status/buoyancy physics",
-          "done": false
         }
       ]
     },
@@ -1927,14 +1883,14 @@
     },
     "entities:cushion": {
       "status": "partial",
-      "note": "Sitting plays the cushion sit sound, but neither the cushion nor shared dismount path plays the vanilla get-up sound.",
+      "note": "Sitting, color sync, break particles, and fire destruction are implemented, but dismounting still does not play the vanilla get-up sound.",
       "items": [
         {
-          "text": "Colour spawn metadata, sitting, NBT and break drops",
+          "text": "Sitting sound, color persistence, break particles, and fire destruction",
           "done": true
         },
         {
-          "text": "Get-up sound when the passenger dismounts",
+          "text": "Vanilla get-up sound on dismount",
           "done": false
         }
       ]
@@ -2062,16 +2018,16 @@
       ]
     },
     "blocks:bed": {
-      "status": "partial",
-      "note": "Sleeping and occupied-bed checks exist. The occupied-bed path still sends the occupied message without waking the villager.",
+      "status": "done",
+      "note": "Implements sleeping, occupied-bed checks, stand-up placement, and waking sleeping villagers when a player interacts with an occupied bed.",
       "items": [
         {
-          "text": "Placement, occupation and player sleeping",
+          "text": "Sleeping, respawn point, and occupied-bed checks",
           "done": true
         },
         {
-          "text": "Wake a villager occupying the bed",
-          "done": false
+          "text": "Waking a sleeping villager from an occupied bed",
+          "done": true
         }
       ]
     },
@@ -2194,16 +2150,16 @@
       "status": "done"
     },
     "blocks:creaking_heart": {
-      "status": "partial",
-      "note": "Updates Uprooted and Dormant states from flanking Pale Oak logs, but CreakingHeartBlockEntity has no tick to transition to Awake, spawn or link a Creaking, or generate resin.",
+      "status": "done",
+      "note": "Implements Uprooted/Dormant/Awake state transitions, ticking CreakingHeartBlockEntity, Creaking spawning/linking, and resin clump spreading.",
       "items": [
         {
-          "text": "Flanking Pale Oak log validation and Uprooted/Dormant state updates",
+          "text": "Flanking Pale Oak log detection and state transitions",
           "done": true
         },
         {
-          "text": "Day/night Awake ticking, Creaking spawning/linking, and resin generation",
-          "done": false
+          "text": "Ticking block entity, Creaking spawning/linking, and resin spreading",
+          "done": true
         }
       ]
     },
@@ -2241,9 +2197,6 @@
         }
       ]
     },
-    "blocks:dripstone": {
-      "status": "done"
-    },
     "blocks:enchanting_table": {
       "status": "done"
     },
@@ -2260,16 +2213,16 @@
       "status": "done"
     },
     "blocks:ender_chest": {
-      "status": "partial",
-      "note": "Personal inventory works. The opening path lacks the guarded-block interaction that angers piglins. Sitting cats do not obstruct vanilla ender chests, so that is not a parity gap.",
+      "status": "done",
+      "note": "Implements personal ender chest inventory, lid sync, obstruction checks, and angering nearby piglins when opened.",
       "items": [
         {
-          "text": "Personal inventory and opening animation",
+          "text": "Personal inventory and lid animation",
           "done": true
         },
         {
-          "text": "Piglin guarded-block reaction",
-          "done": false
+          "text": "Guarded-block interaction angering nearby piglins",
+          "done": true
         }
       ]
     },
@@ -2340,16 +2293,16 @@
       "status": "done"
     },
     "blocks:infested": {
-      "status": "partial",
-      "note": "Silk Touch and block_drops game rule checks are implemented. Breaking still constructs a generic Entity with the silverfish type rather than SilverfishEntity.",
+      "status": "done",
+      "note": "Implements Silk Touch / block_drops checks and spawns a full SilverfishEntity with merge animation on break.",
       "items": [
         {
           "text": "Silk Touch and `block_drops` game rule checks",
           "done": true
         },
         {
-          "text": "Spawn full `SilverfishEntity` on break and `spawnAfterBreak`",
-          "done": false
+          "text": "Spawns `SilverfishEntity` via `from_type` with merge animation",
+          "done": true
         }
       ]
     },
@@ -2459,14 +2412,14 @@
     },
     "blocks:shulker_box": {
       "status": "partial",
-      "note": "Inventory, placement, comparator output, and blocked-lid checks (including ridden vehicles) are implemented. Preventing reopening during the closing animation remains a TODO.",
+      "note": "Inventory, placement, comparator output, blocked-lid checks, and closing-animation open blocking are implemented. Container open/close game event emissions remain TODO.",
       "items": [
         {
-          "text": "Inventory opening, placement, comparator output, and lid-obstruction checks",
+          "text": "Inventory, placement, comparator output, blocked-lid checks, and closing-animation gating",
           "done": true
         },
         {
-          "text": "Prevent reopening during closing animation",
+          "text": "Emit `CONTAINER_OPEN` / `CONTAINER_CLOSE` game events",
           "done": false
         }
       ]
@@ -2654,16 +2607,16 @@
       ]
     },
     "blocks:piston-piston": {
-      "status": "partial",
-      "note": "Extension, sticky retraction, rapid retraction pulse dropping, entity pushing, and activate/deactivate game events are implemented. Moving-piston NBT still omits pushed_block_state.",
+      "status": "done",
+      "note": "Implements extension, sticky retraction, piston spitting, slime/honey entity pushing/dragging, game events, and moving-piston NBT persistence of pushed_block_state.",
       "items": [
         {
-          "text": "Push/pull solver, rapid retraction, entity pushing, and game events",
+          "text": "Extension, sticky retraction, piston spitting, and slime/honey entity pushing",
           "done": true
         },
         {
-          "text": "Persist `pushed_block_state` in `PistonBlockEntity` NBT",
-          "done": false
+          "text": "Moving-piston NBT persistence of `pushed_block_state`",
+          "done": true
         }
       ]
     },
@@ -3001,16 +2954,16 @@
       "status": "done"
     },
     "blocks:redstone-sculk_sensor": {
-      "status": "partial",
-      "note": "Redstone signal output, calibrated directional filtering, and phase cooldown ticks are implemented, but World::post_game_event only notifies mob listeners and never triggers sculk sensors.",
+      "status": "done",
+      "note": "Implements redstone signal output, calibrated directional filtering, phase cooldown ticks, occlusion checks, and World::post_game_event vibration dispatch.",
       "items": [
         {
-          "text": "Active/cooldown phase transitions, comparator output, and calibrated input filtering",
+          "text": "Redstone output, calibrated filtering, and cooldown ticks",
           "done": true
         },
         {
-          "text": "World game-event vibration listener dispatch to SculkSensorBlock::trigger",
-          "done": false
+          "text": "Vibration dispatch from `World::post_game_event` with occlusion",
+          "done": true
         }
       ]
     },
@@ -3588,14 +3541,14 @@
     },
     "redstone:sculk-sensors-shriekers-and-calibrated-sensors": {
       "status": "partial",
-      "note": "Sculk sensor redstone output, calibrated directional filtering, phase cooldown ticks, and shrieker warning levels are implemented, but World::post_game_event only notifies mob listeners and never dispatches vibrations to sculk sensors or shriekers.",
+      "note": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, redstone output, and cooldown ticks are implemented. Sculk shriekers still only trigger from direct stepping rather than vibration dispatch.",
       "items": [
         {
-          "text": "Sensor signal output, calibrated filtering, and shrieker warning levels",
+          "text": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, and redstone output",
           "done": true
         },
         {
-          "text": "World game-event vibration listener dispatch to sensors and shriekers",
+          "text": "Vibration dispatch to sculk shriekers",
           "done": false
         }
       ]
@@ -3629,14 +3582,14 @@
     },
     "redstone:pistons-and-block-swapping": {
       "status": "partial",
-      "note": "Extension, sticky retraction, rapid retraction pulse dropping, entity pushing, and game events are implemented. Moving-piston NBT still omits pushed_block_state and base removal drops breaking player context.",
+      "note": "Extension, sticky retraction, piston spitting, slime/honey entity pushing/dragging, game events, and moving-piston NBT persistence are implemented. Piston head removal still omits breaking player context.",
       "items": [
         {
-          "text": "Push/pull solver, rapid retraction, entity pushing, and game events",
+          "text": "Extension, sticky retraction, piston spitting, slime/honey pushing, and moving-piston NBT",
           "done": true
         },
         {
-          "text": "Persist `pushed_block_state` in `PistonBlockEntity` NBT and pass breaking player",
+          "text": "Preserve breaking player context when removing piston base via head",
           "done": false
         }
       ]
@@ -3850,6 +3803,18 @@
           "done": true
         }
       ]
+    },
+    "blocks:speleothem": {
+      "status": "done"
+    },
+    "entities:frostbite": {
+      "status": "done"
+    },
+    "entities:ice_ball": {
+      "status": "done"
+    },
+    "items:ice_ball": {
+      "status": "done"
     }
   }
 }
