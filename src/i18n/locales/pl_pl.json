@@ -745,6 +745,13 @@
       "description": "Jednorazowa płatność z wpisem na liście wspierających na stronie i wyróżnieniem — bez cyklicznej subskrypcji.",
       "cta": "Wybierz poziom jednorazowy"
     },
+    "crypto": {
+      "title": "Wesprzyj kryptowalutą",
+      "description": "Wyślij BTC, ETH lub XMR bezpośrednio na portfele projektu.",
+      "copy": "Kopiuj adres",
+      "copied": "Skopiowano!",
+      "qrAlt": "Kod QR portfela {coin}"
+    },
     "perMonth": "miesięcznie",
     "monthlyPrice": "{amount} / mies.",
     "selectTier": "Wybierz próg",

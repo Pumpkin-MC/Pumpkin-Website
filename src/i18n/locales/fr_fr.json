@@ -745,6 +745,13 @@
       "description": "Paiement unique avec mention dans les crédits du site et reconnaissance de supporter — sans abonnement récurrent.",
       "cta": "Choisir le palier unique"
     },
+    "crypto": {
+      "title": "Soutenir en cryptomonnaie",
+      "description": "Envoyez du BTC, de l’ETH ou du XMR directement vers nos portefeuilles.",
+      "copy": "Copier l’adresse",
+      "copied": "Copié !",
+      "qrAlt": "Code QR du portefeuille {coin}"
+    },
     "perMonth": "par mois",
     "monthlyPrice": "{amount} / mois",
     "selectTier": "Choisir ce niveau",

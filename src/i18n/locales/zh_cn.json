@@ -1306,6 +1306,13 @@
       "description": "单次付款，包含网站鸣谢名单展示与支持者标识，无定期续费订阅。",
       "cta": "选择一次性等级"
     },
+    "crypto": {
+      "title": "使用加密货币支持",
+      "description": "直接向我们的项目钱包发送 BTC、ETH 或 XMR。",
+      "copy": "复制地址",
+      "copied": "已复制！",
+      "qrAlt": "{coin} 钱包二维码"
+    },
     "perMonth": "每月",
     "monthlyPrice": "{amount} / 月",
     "selectTier": "选择档位",

@@ -745,6 +745,13 @@
       "description": "Thanh toán một lần kèm ghi danh trên trang web và quyền lợi công nhận người ủng hộ—không gia hạn định kỳ.",
       "cta": "Chọn bậc một lần"
     },
+    "crypto": {
+      "title": "Ủng hộ bằng tiền mã hóa",
+      "description": "Gửi trực tiếp BTC, ETH hoặc XMR đến ví của dự án.",
+      "copy": "Sao chép địa chỉ",
+      "copied": "Đã sao chép!",
+      "qrAlt": "Mã QR ví {coin}"
+    },
     "perMonth": "mỗi tháng",
     "monthlyPrice": "{amount} / tháng",
     "selectTier": "Chọn gói",

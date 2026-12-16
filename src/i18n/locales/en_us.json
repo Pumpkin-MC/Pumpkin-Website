@@ -1312,6 +1312,13 @@
       "description": "Single payment with website credits listing and supporter recognition—no recurring subscription.",
       "cta": "Select one-time tier"
     },
+    "crypto": {
+      "title": "Support with Cryptocurrency",
+      "description": "Send BTC, ETH, or XMR directly to our project wallets.",
+      "copy": "Copy address",
+      "copied": "Copied!",
+      "qrAlt": "{coin} wallet QR code"
+    },
     "perMonth": "per month",
     "monthlyPrice": "{amount} / month",
     "selectTier": "Select tier",

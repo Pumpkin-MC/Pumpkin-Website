@@ -745,6 +745,13 @@
       "description": "Pembayaran tunggal dengan pencantuman di kredit situs web dan pengakuan pendukung—tanpa langganan berulang.",
       "cta": "Pilih tingkat sekali bayar"
     },
+    "crypto": {
+      "title": "Dukung dengan Kripto",
+      "description": "Kirim BTC, ETH, atau XMR langsung ke dompet proyek kami.",
+      "copy": "Salin alamat",
+      "copied": "Disalin!",
+      "qrAlt": "Kode QR dompet {coin}"
+    },
     "perMonth": "per bulan",
     "monthlyPrice": "{amount} / bulan",
     "selectTier": "Pilih tingkatan",

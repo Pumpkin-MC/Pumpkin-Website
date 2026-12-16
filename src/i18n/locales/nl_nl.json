@@ -745,6 +745,13 @@
       "description": "Eenmalige betaling met vermelding in de website-credits en supporter-erkenning—geen doorlopend abonnement.",
       "cta": "Eenmalig niveau kiezen"
     },
+    "crypto": {
+      "title": "Steunen met cryptovaluta",
+      "description": "Stuur BTC, ETH of XMR rechtstreeks naar onze projectwallets.",
+      "copy": "Adres kopiëren",
+      "copied": "Gekopieerd!",
+      "qrAlt": "{coin}-wallet QR-code"
+    },
     "perMonth": "per maand",
     "monthlyPrice": "{amount} / maand",
     "selectTier": "Kies niveau",

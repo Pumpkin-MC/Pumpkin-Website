@@ -62,6 +62,30 @@ const sponsorshipMilestones: { id: MilestoneId; goal: number }[] = [
   { id: "dedicatedCi", goal: SPONSOR_MONTHLY_GOAL_EUR },
 ];
 
+const cryptoWallets: { id: string; name: string; symbol: string; address: string; qr: string }[] = [
+  {
+    id: "btc",
+    name: "Bitcoin",
+    symbol: "BTC",
+    address: "bc1qgjn7adzlpm2c3u2dfqw9rz7p4rqu64a659a2fk",
+    qr: "/assets/qr/btc.svg",
+  },
+  {
+    id: "eth",
+    name: "Ethereum",
+    symbol: "ETH",
+    address: "0xC6a433aE2F156F22367208036CBA56A8d3e688FD",
+    qr: "/assets/qr/eth.svg",
+  },
+  {
+    id: "xmr",
+    name: "Monero",
+    symbol: "XMR",
+    address: "4984P99uBgq8hvwTwEBdjWESi1uhrAQwENDqyaL3VGjLASFc4q2u9MEG4CaiXFp4cjhFndLsjoWkX6QZkihLMTcCRa6cnwr",
+    qr: "/assets/qr/xmr.svg",
+  },
+];
+
 const inlineLink = "font-semibold text-pumpkin underline underline-offset-3 hover:text-fg";
 
 function SponsorCard({
@@ -162,8 +186,18 @@ export default function Sponsor() {
   const [tab, setTab] = useState<Tab>("current");
   const [sponsors, setSponsors] = useState<SponsorState | null>(null);
   const [failed, setFailed] = useState(false);
+  const [copiedWallet, setCopiedWallet] = useState<string | null>(null);
   const locale = languageTag(lang);
   const euros = (amount: number) => formatCurrency(amount, locale, "EUR");
+
+  const copyAddress = (id: string, address: string) => {
+    navigator.clipboard?.writeText(address).then(() => {
+      setCopiedWallet(id);
+      window.setTimeout(() => {
+        setCopiedWallet((prev) => (prev === id ? null : prev));
+      }, 2000);
+    });
+  };
 
   useEffect(() => {
     let cancelled = false;
@@ -368,6 +402,52 @@ export default function Sponsor() {
           >
             {t.sponsor.oneTime.cta}
           </a>
+        </div>
+
+        <div className="mt-8 border-2 border-white/15 bg-ink p-5 md:p-6">
+          <div className="mb-5 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1">
+            <h3 className="text-xl font-extrabold text-fg md:text-2xl">{t.sponsor.crypto.title}</h3>
+            <p className="text-sm text-muted">{t.sponsor.crypto.description}</p>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {cryptoWallets.map((wallet) => {
+              const isCopied = copiedWallet === wallet.id;
+              return (
+                <div key={wallet.id} className="flex flex-col border-2 border-white/15 bg-surface p-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-extrabold text-fg">{wallet.name}</span>
+                    <span className="bg-pumpkin/15 px-2 py-0.5 font-mono text-xs font-bold text-pumpkin">
+                      {wallet.symbol}
+                    </span>
+                  </div>
+                  <div className="my-4 flex justify-center">
+                    <img
+                      src={withBase(wallet.qr)}
+                      alt={formatMessage(t.sponsor.crypto.qrAlt, { coin: wallet.name })}
+                      width={160}
+                      height={160}
+                      loading="lazy"
+                      className="size-40 bg-white p-1.5"
+                    />
+                  </div>
+                  <code className="mb-3 block break-all border border-white/10 bg-ink px-2.5 py-2 font-mono text-xs text-muted select-all">
+                    {wallet.address}
+                  </code>
+                  <button
+                    type="button"
+                    onClick={() => copyAddress(wallet.id, wallet.address)}
+                    className={`mt-auto cursor-pointer border-2 px-3 py-2 text-xs font-bold transition-colors ${
+                      isCopied
+                        ? "border-success bg-success/15 text-success"
+                        : "border-pumpkin/60 bg-ink text-pumpkin hover:border-pumpkin hover:bg-pumpkin hover:text-black"
+                    }`}
+                  >
+                    {isCopied ? t.sponsor.crypto.copied : t.sponsor.crypto.copy}
+                  </button>
+                </div>
+              );
+            })}
+          </div>
         </div>
       </section>
 

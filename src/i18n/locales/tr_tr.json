@@ -1306,6 +1306,13 @@
       "description": "Yinelenen abonelik olmadan web sitesi teşekkür listesinde yer alma ve destekçi tanınırlığı sağlayan tek seferlik ödeme.",
       "cta": "Tek seferlik kademeyi seç"
     },
+    "crypto": {
+      "title": "Kripto Para ile Destekle",
+      "description": "Proje cüzdanlarımıza doğrudan BTC, ETH veya XMR gönderin.",
+      "copy": "Adresi kopyala",
+      "copied": "Kopyalandı!",
+      "qrAlt": "{coin} cüzdanı QR kodu"
+    },
     "perMonth": "aylık",
     "monthlyPrice": "{amount} / ay",
     "selectTier": "Paketi seç",

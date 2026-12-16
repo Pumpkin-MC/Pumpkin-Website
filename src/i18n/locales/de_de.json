@@ -745,6 +745,13 @@
       "description": "Einmalige Zahlung mit Eintrag in den Website-Credits und Supporter-Anerkennung – kein laufendes Abo.",
       "cta": "Einmalige Stufe wählen"
     },
+    "crypto": {
+      "title": "Mit Kryptowährung unterstützen",
+      "description": "Sende BTC, ETH oder XMR direkt an unsere Projekt-Wallets.",
+      "copy": "Adresse kopieren",
+      "copied": "Kopiert!",
+      "qrAlt": "{coin}-Wallet-QR-Code"
+    },
     "perMonth": "pro Monat",
     "monthlyPrice": "{amount} / Monat",
     "selectTier": "Stufe wählen",

@@ -745,6 +745,13 @@
       "description": "정기 결제 없이 웹사이트 크레딧 등재 및 서포터 인정 혜택이 제공되는 일회성 티어입니다.",
       "cta": "일회성 티어 선택"
     },
+    "crypto": {
+      "title": "암호화폐로 후원하기",
+      "description": "프로젝트 지갑으로 BTC, ETH 또는 XMR을 직접 보낼 수 있습니다.",
+      "copy": "주소 복사",
+      "copied": "복사됨!",
+      "qrAlt": "{coin} 지갑 QR 코드"
+    },
     "perMonth": "매월",
     "monthlyPrice": "{amount} / 월",
     "selectTier": "등급 선택",

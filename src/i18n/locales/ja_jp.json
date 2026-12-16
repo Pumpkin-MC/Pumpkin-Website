@@ -745,6 +745,13 @@
       "description": "定期購読なしの一回払い。ウェブサイトへのクレジット掲載とサポーター認定が含まれます。",
       "cta": "ワンタイムティアを選択"
     },
+    "crypto": {
+      "title": "暗号資産で支援する",
+      "description": "BTC、ETH、または XMR をプロジェクトウォレットへ直接送金できます。",
+      "copy": "アドレスをコピー",
+      "copied": "コピーしました！",
+      "qrAlt": "{coin} ウォレットの QR コード"
+    },
     "perMonth": "月額",
     "monthlyPrice": "{amount} / 月",
     "selectTier": "プランを選択",

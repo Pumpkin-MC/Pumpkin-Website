@@ -745,6 +745,13 @@
       "description": "Pagamento único com menção nos créditos do site e reconhecimento de apoiador — sem assinatura recorrente.",
       "cta": "Escolher nível único"
     },
+    "crypto": {
+      "title": "Apoiar com criptomoedas",
+      "description": "Envie BTC, ETH ou XMR diretamente para as carteiras do projeto.",
+      "copy": "Copiar endereço",
+      "copied": "Copiado!",
+      "qrAlt": "QR code da carteira {coin}"
+    },
     "perMonth": "por mês",
     "monthlyPrice": "{amount} / mês",
     "selectTier": "Selecionar plano",
