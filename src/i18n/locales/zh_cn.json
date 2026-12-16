@@ -1301,6 +1301,11 @@
       "title": "社区支持者档位",
       "description": "按月订阅，享有数字特权和名录展示。"
     },
+    "oneTime": {
+      "title": "一次性支持者等级",
+      "description": "单次付款，包含网站鸣谢名单展示与支持者标识，无定期续费订阅。",
+      "cta": "选择一次性等级"
+    },
     "perMonth": "每月",
     "monthlyPrice": "{amount} / 月",
     "selectTier": "选择档位",

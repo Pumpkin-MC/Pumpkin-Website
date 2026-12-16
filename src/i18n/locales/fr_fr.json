@@ -740,6 +740,11 @@
       "title": "Niveaux de soutien communautaire",
       "description": "Abonnement mensuel avec avantages numériques et mention dans l'annuaire."
     },
+    "oneTime": {
+      "title": "Palier Supporter Ponctuel",
+      "description": "Paiement unique avec mention dans les crédits du site et reconnaissance de supporter — sans abonnement récurrent.",
+      "cta": "Choisir le palier unique"
+    },
     "perMonth": "par mois",
     "monthlyPrice": "{amount} / mois",
     "selectTier": "Choisir ce niveau",

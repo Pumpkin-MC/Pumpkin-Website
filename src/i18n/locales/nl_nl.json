@@ -740,6 +740,11 @@
       "title": "Community-supporterniveaus",
       "description": "Maandelijks lidmaatschap met digitale voordelen en vermelding in het overzicht."
     },
+    "oneTime": {
+      "title": "Eenmalig Supporter-niveau",
+      "description": "Eenmalige betaling met vermelding in de website-credits en supporter-erkenning—geen doorlopend abonnement.",
+      "cta": "Eenmalig niveau kiezen"
+    },
     "perMonth": "per maand",
     "monthlyPrice": "{amount} / maand",
     "selectTier": "Kies niveau",

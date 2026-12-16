@@ -740,6 +740,11 @@
       "title": "Niveles de apoyo comunitario",
       "description": "Membresía mensual con ventajas digitales y reconocimiento en el directorio."
     },
+    "oneTime": {
+      "title": "Nivel de Colaborador Único",
+      "description": "Pago único con mención en los créditos del sitio web y reconocimiento de colaborador, sin suscripción recurrente.",
+      "cta": "Elegir nivel único"
+    },
     "perMonth": "al mes",
     "monthlyPrice": "{amount} / mes",
     "selectTier": "Elegir nivel",

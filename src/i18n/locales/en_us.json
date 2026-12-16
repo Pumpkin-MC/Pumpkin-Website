@@ -1307,6 +1307,11 @@
       "title": "Community Supporter Tiers",
       "description": "Monthly membership with digital perks and directory recognition."
     },
+    "oneTime": {
+      "title": "One-Time Supporter Tier",
+      "description": "Single payment with website credits listing and supporter recognition—no recurring subscription.",
+      "cta": "Select one-time tier"
+    },
     "perMonth": "per month",
     "monthlyPrice": "{amount} / month",
     "selectTier": "Select tier",

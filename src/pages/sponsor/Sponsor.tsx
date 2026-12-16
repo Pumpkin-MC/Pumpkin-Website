@@ -13,7 +13,7 @@ import {
   type SponsorItem,
 } from "../../lib/sponsors";
 import { withBase } from "../../lib/url";
-import { MATRIX_URL } from "../../links";
+import { MATRIX_URL, SPONSOR_URL } from "../../links";
 
 interface SponsorState {
   current: SponsorItem[];
@@ -354,6 +354,21 @@ export default function Sponsor() {
             </li>
           ))}
         </ul>
+
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-2 border-white/15 bg-ink px-5 py-4 md:px-6">
+          <div>
+            <h3 className="font-extrabold text-fg">{t.sponsor.oneTime.title}</h3>
+            <p className="mt-0.5 text-sm text-muted">{t.sponsor.oneTime.description}</p>
+          </div>
+          <a
+            href={SPONSOR_URL}
+            target="_blank"
+            rel="noopener"
+            className="inline-flex shrink-0 items-center border-2 border-pumpkin bg-surface px-4 py-2 text-sm font-bold text-pumpkin transition-colors hover:bg-pumpkin hover:text-black"
+          >
+            {t.sponsor.oneTime.cta}
+          </a>
+        </div>
       </section>
 
       <section id="corporate" className="mx-auto max-w-325 px-5 py-12 md:px-8 md:py-16">

@@ -740,6 +740,11 @@
       "title": "Community-Unterstützer-Stufen",
       "description": "Monatliche Mitgliedschaft mit digitalen Vorteilen und Nennung im Verzeichnis."
     },
+    "oneTime": {
+      "title": "Einmalige Supporter-Stufe",
+      "description": "Einmalige Zahlung mit Eintrag in den Website-Credits und Supporter-Anerkennung – kein laufendes Abo.",
+      "cta": "Einmalige Stufe wählen"
+    },
     "perMonth": "pro Monat",
     "monthlyPrice": "{amount} / Monat",
     "selectTier": "Stufe wählen",

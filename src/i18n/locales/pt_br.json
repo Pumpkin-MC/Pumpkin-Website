@@ -740,6 +740,11 @@
       "title": "Planos de Apoiador da Comunidade",
       "description": "Assinatura mensal com benefícios digitais e reconhecimento no diretório."
     },
+    "oneTime": {
+      "title": "Nível de Apoiador Único",
+      "description": "Pagamento único com menção nos créditos do site e reconhecimento de apoiador — sem assinatura recorrente.",
+      "cta": "Escolher nível único"
+    },
     "perMonth": "por mês",
     "monthlyPrice": "{amount} / mês",
     "selectTier": "Selecionar plano",

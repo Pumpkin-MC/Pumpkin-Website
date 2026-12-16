@@ -1301,6 +1301,11 @@
       "title": "社群支持者檔位",
       "description": "按月訂閱，享有數位特權和名單展示。"
     },
+    "oneTime": {
+      "title": "一次性支持者等級",
+      "description": "單次付款，包含網站鳴謝名單展示與支持者標誌，無定期續費訂閱。",
+      "cta": "選擇一次性等級"
+    },
     "perMonth": "每月",
     "monthlyPrice": "{amount} / 月",
     "selectTier": "選擇檔位",

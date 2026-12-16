@@ -740,6 +740,11 @@
       "title": "Tingkatan Pendukung Komunitas",
       "description": "Keanggotaan bulanan dengan keuntungan digital dan pengakuan di direktori."
     },
+    "oneTime": {
+      "title": "Tingkat Pendukung Sekali Bayar",
+      "description": "Pembayaran tunggal dengan pencantuman di kredit situs web dan pengakuan pendukung—tanpa langganan berulang.",
+      "cta": "Pilih tingkat sekali bayar"
+    },
     "perMonth": "per bulan",
     "monthlyPrice": "{amount} / bulan",
     "selectTier": "Pilih tingkatan",

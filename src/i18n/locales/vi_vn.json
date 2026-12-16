@@ -740,6 +740,11 @@
       "title": "Các gói ủng hộ cộng đồng",
       "description": "Tư cách thành viên hàng tháng kèm đặc quyền số và ghi danh trên danh bạ."
     },
+    "oneTime": {
+      "title": "Bậc Ủng Hộ Một Lần",
+      "description": "Thanh toán một lần kèm ghi danh trên trang web và quyền lợi công nhận người ủng hộ—không gia hạn định kỳ.",
+      "cta": "Chọn bậc một lần"
+    },
     "perMonth": "mỗi tháng",
     "monthlyPrice": "{amount} / tháng",
     "selectTier": "Chọn gói",

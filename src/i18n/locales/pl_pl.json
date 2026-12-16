@@ -740,6 +740,11 @@
       "title": "Progi wsparcia społeczności",
       "description": "Miesięczne członkostwo z cyfrowymi przywilejami i wyróżnieniem na liście."
     },
+    "oneTime": {
+      "title": "Jednorazowy Poziom Wspierającego",
+      "description": "Jednorazowa płatność z wpisem na liście wspierających na stronie i wyróżnieniem — bez cyklicznej subskrypcji.",
+      "cta": "Wybierz poziom jednorazowy"
+    },
     "perMonth": "miesięcznie",
     "monthlyPrice": "{amount} / mies.",
     "selectTier": "Wybierz próg",
