@@ -1,7 +1,7 @@
 {
   "version": "26.4-26.70",
-  "commit": "5eba7783a75b4c3fd8d9fe2b2e5c023897907edc",
-  "updated": "2026-12-16",
+  "commit": "8fd91941b3b5567eb8c8fe4140d39257ba808f13",
+  "updated": "2026-12-17",
   "categories": [
     {
       "id": "entities",
@@ -4287,25 +4287,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Source review of the listed behaviours and merged fixes; no in-game parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "fn process_age_and_merge",
-              "source": "crates/pumpkin-core/src/entity/item.rs",
-              "line": 504
-            },
-            {
-              "label": "fn on_destroyed",
-              "source": "crates/pumpkin-core/src/entity/item.rs",
-              "line": 359
-            },
-            {
-              "label": "fn damage_resistant_items",
-              "source": "crates/pumpkin-core/src/entity/item.rs",
-              "line": 917
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/item.rs"
+            ]
+          }
         },
         {
           "id": "lightning_bolt",
