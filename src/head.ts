@@ -1,4 +1,5 @@
 import { SITE_URL, type Route } from "./routes.ts";
+import { languages, prepareLanguage, STORAGE_KEY } from "./i18n/language.ts";
 
 const GOOGLE_ANALYTICS_IMAGES = [
   "https://*.google-analytics.com",
@@ -109,8 +110,9 @@ function structuredData(route: Route): string[] {
   ];
 }
 
-export function renderHead(route: Route, isBuild: boolean, base: string): string {
+export function renderHead(route: Route, isBuild: boolean, base: string, catalogs: Record<string, string> = {}): string {
   const url = `${SITE_URL}${route.path}`;
+  const languageOptions = JSON.stringify({ supported: Object.keys(languages), storageKey: STORAGE_KEY, catalogs });
   const tags = [
     `<meta charset="UTF-8" />`,
     `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`,
@@ -125,6 +127,7 @@ export function renderHead(route: Route, isBuild: boolean, base: string): string
 
   tags.push(
     `<title>${attr(route.title)}</title>`,
+    `<script>(${prepareLanguage})(${languageOptions.replaceAll("<", "\\u003c")});</script>`,
     `<meta name="description" content="${attr(route.description)}" />`,
     route.noindex ? `<meta name="robots" content="noindex" />` : `<link rel="canonical" href="${url}" />`,
     `<meta name="theme-color" content="#ff6b2c" />`,

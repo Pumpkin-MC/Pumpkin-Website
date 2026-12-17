@@ -1,26 +1,8 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, useContext, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import en from "./locales/en_us.json";
+import { languages, STORAGE_KEY, type Lang } from "./language";
 
-export const languages = {
-  en_us: "English",
-  de_de: "Deutsch",
-  es_es: "Español",
-  fr_fr: "Français",
-  id_id: "Bahasa Indonesia",
-  ja_jp: "日本語",
-  ko_kr: "한국어",
-  nl_nl: "Nederlands",
-  pl_pl: "Polski",
-  pt_br: "Português (Brasil)",
-  ru_ru: "Русский",
-  tr_tr: "Türkçe",
-  vi_vn: "Tiếng Việt",
-  zh_cn: "简体中文",
-  zh_hk: "繁體中文（香港）",
-  zh_tw: "繁體中文（台灣）",
-} as const;
-
-export type Lang = keyof typeof languages;
+export { languages, type Lang };
 export type Messages = typeof en;
 
 /** Converts an internal language key such as "zh_cn" to a BCP-47 tag such as "zh-CN". */
@@ -40,68 +22,20 @@ export function languageCode(lang: Lang): string {
   return (variants.length > 1 ? languageTag(lang) : language).toUpperCase();
 }
 
-interface I18nValue {
+export interface Locale {
   lang: Lang;
   t: Messages;
+}
+
+interface I18nValue extends Locale {
   setLang: (lang: Lang) => void;
 }
 
-const STORAGE_KEY = "pumpkin_lang";
+const english: Locale = { lang: "en_us", t: en };
 
 const loaders = import.meta.glob<unknown>(["./locales/*.json", "!./locales/en_us.json"], { import: "default" });
 
-const I18nContext = createContext<I18nValue>({ lang: "en_us", t: en, setLang: () => {} });
-
-function isLang(value: string | null | undefined): value is Lang {
-  return value != null && Object.hasOwn(languages, value);
-}
-
-/**
- * Resolves a stored or browser language tag to a supported language.
- * Accepts full tags ("zh-CN"), bare language names ("zh"), legacy short
- * codes and script subtags ("zh-Hant"), falling back to the closest match.
- */
-function resolveLang(value: string | null | undefined): Lang | undefined {
-  const code = value?.toLowerCase().replaceAll("-", "_");
-  if (isLang(code)) return code;
-  const [language, ...subtags] = code?.split("_") ?? [];
-  if (language === "zh") {
-    const hant = subtags.some((subtag) => subtag.startsWith("hant"));
-    const hans = subtags.some((subtag) => subtag.startsWith("hans"));
-    if (hant) return subtags.includes("hk") ? "zh_hk" : "zh_tw";
-    if (hans) return "zh_cn";
-    if (subtags.includes("hk")) return "zh_hk";
-    if (subtags.some((subtag) => subtag === "tw" || subtag === "mo")) return "zh_tw";
-  }
-  return (Object.keys(languages) as Lang[]).find((lang) => lang.split("_")[0] === language);
-}
-
-/** Detects the initial language from the saved preference or the browser, defaulting to English. */
-function detectLang(): Lang {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    const lang = resolveLang(saved);
-    if (lang) {
-      if (saved !== lang) saveLang(lang);
-      return lang;
-    }
-  } catch {}
-  const preferred = navigator.languages?.length ? navigator.languages : [navigator.language];
-  for (const tag of preferred) {
-    const lang = resolveLang(tag);
-    if (lang) return lang;
-  }
-  return "en_us";
-}
-
-function saveLang(lang: Lang): boolean {
-  try {
-    localStorage.setItem(STORAGE_KEY, lang);
-    return true;
-  } catch {
-    return false;
-  }
-}
+const I18nContext = createContext<I18nValue>({ ...english, setLang: () => {} });
 
 function merge(base: unknown, override: unknown): unknown {
   if (override === undefined || override === null) return base;
@@ -118,44 +52,50 @@ function merge(base: unknown, override: unknown): unknown {
   return typeof override === typeof base ? override : base;
 }
 
-/** Provides the active language, its messages and a setter to the whole app. */
-export function I18nProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("en_us");
-  const [t, setT] = useState<Messages>(en);
+export async function loadLocale(lang: Lang): Promise<Locale> {
+  if (lang === "en_us") return english;
+  let timeout: number | undefined;
+  try {
+    // A stalled catalog request must not keep the prerendered page hidden indefinitely.
+    const messages = await Promise.race([
+      loaders[`./locales/${lang}.json`](),
+      new Promise<undefined>((resolve) => {
+        timeout = window.setTimeout(resolve, 10_000);
+      }),
+    ]);
+    if (!messages) return english;
+    return { lang, t: merge(en, messages) as Messages };
+  } catch {
+    return english;
+  } finally {
+    window.clearTimeout(timeout);
+  }
+}
 
-  useEffect(() => {
-    setLangState(detectLang());
-  }, []);
+/** Provides the active language and its matching messages together. */
+export function I18nProvider({ children, initialLocale = english }: { children: ReactNode; initialLocale?: Locale }) {
+  const [locale, setLocale] = useState(initialLocale);
+  const latestRequestId = useRef(0);
 
-  useEffect(() => {
-    document.documentElement.lang = languageTag(lang);
-    if (lang === "en_us") {
-      setT(en);
-      return;
-    }
-    let cancelled = false;
-    loaders[`./locales/${lang}.json`]?.()
-      .then((messages) => {
-        if (!cancelled) setT(merge(en, messages) as Messages);
-      })
-      .catch(() => {
-        if (!cancelled) setLangState("en_us");
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [lang]);
+  useLayoutEffect(() => {
+    document.documentElement.lang = languageTag(locale.lang);
+    document.documentElement.style.visibility = "";
+  }, [locale.lang]);
 
   const value = useMemo<I18nValue>(
     () => ({
-      lang,
-      t,
-      setLang: (next) => {
-        saveLang(next);
-        setLangState(next);
+      ...locale,
+      setLang: async (next) => {
+        try {
+          localStorage.setItem(STORAGE_KEY, next);
+        } catch {}
+        // Reselecting the same language must also supersede its earlier timeout.
+        const requestId = ++latestRequestId.current;
+        const loaded = await loadLocale(next);
+        if (requestId === latestRequestId.current) setLocale(loaded);
       },
     }),
-    [lang, t],
+    [locale],
   );
 
   return <I18nContext value={value}>{children}</I18nContext>;

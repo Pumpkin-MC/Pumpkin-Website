@@ -7,6 +7,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { SITE_URL, routes } from "./src/routes.ts";
 import { renderHead } from "./src/head.ts";
+import { languages } from "./src/i18n/language.ts";
 import { createHighlighter } from "shiki";
 import { snippets } from "./src/pages/developers/snippets.ts";
 import { snippetLanguages, type SnippetName } from "./src/pages/developers/snippet-languages.ts";
@@ -26,14 +27,20 @@ function pageHead(): Plugin {
       publicBase = config.base;
     },
     transformIndexHtml: {
-      order: "pre",
       handler(html, ctx) {
         const file = ctx.path.replace(/^\//, "").replace(/(^|\/)$/, "$1index.html");
         const route = routes.find((r) => r.html === file);
         if (!route) {
           throw new Error(`No route is registered for ${ctx.path}`);
         }
-        return html.replace("<!--app-head-->", renderHead(route, isBuild, publicBase));
+        // Fetch just the chosen catalog in parallel with the page's JS.
+        const catalogs: Record<string, string> = {};
+        for (const chunk of Object.values(ctx.bundle ?? {})) {
+          if (chunk.type === "chunk" && chunk.isDynamicEntry && Object.hasOwn(languages, chunk.name)) {
+            catalogs[chunk.name] = publicBase + chunk.fileName;
+          }
+        }
+        return html.replace("<!--app-head-->", renderHead(route, isBuild, publicBase, catalogs));
       },
     },
   };

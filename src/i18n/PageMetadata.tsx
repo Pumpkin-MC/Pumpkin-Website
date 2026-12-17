@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useLayoutEffect } from "react";
 import { useI18n } from "./index";
 import { routes } from "../routes";
 import { withBase } from "../lib/url";
@@ -7,7 +7,7 @@ import { withBase } from "../lib/url";
 export function PageMetadata() {
   const { t } = useI18n();
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const pathname = window.location.pathname;
     const route = routes.find((item) => withBase(item.path) === pathname || withBase(`/${item.html}`) === pathname);
     const metadata = t.metadata[route?.id ?? "notFound"];
