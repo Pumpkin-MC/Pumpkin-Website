@@ -72,10 +72,19 @@ export function prepareLanguage({ supported, storageKey, catalogs }: LanguageOpt
   document.title = "Pumpkin";
   html.dataset.initialLang = lang;
   html.style.visibility = "hidden";
-  // If the page module fails to start, leave the static English page usable.
-  document.addEventListener("DOMContentLoaded", () => {
+
+  function restoreFallback() {
     if (!html.dataset.initialLang) return;
+    // A late entry should hydrate the now-visible English page.
+    delete html.dataset.initialLang;
     html.style.visibility = "";
     document.title = fallbackTitle;
-  });
+  }
+
+  // A stalled module also delays DOMContentLoaded, so bound the wait independently.
+  const timeout = window.setTimeout(restoreFallback, 10_000);
+  document.addEventListener("DOMContentLoaded", () => {
+    window.clearTimeout(timeout);
+    restoreFallback();
+  }, { once: true });
 }

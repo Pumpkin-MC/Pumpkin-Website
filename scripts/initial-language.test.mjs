@@ -9,6 +9,8 @@ const home = routes[0];
 const head = renderHead(home, true, "/", { zh_hk: "/assets/zh_hk.js", fr_fr: "/assets/fr_fr.js" });
 const script = head.match(/<script>([\s\S]*?)<\/script>/)[1];
 
+test.beforeEach((t) => t.mock.timers.enable({ apis: ["setTimeout"] }));
+
 function openPage(languages, saved) {
   const links = [];
   const html = { dataset: {}, style: {} };
@@ -23,20 +25,33 @@ function openPage(languages, saved) {
     getItem: (key) => preferences.get(key),
     setItem: (key, value) => preferences.set(key, value),
   };
-  runInNewContext(script, { document, localStorage, navigator: { languages } });
-  return { html, document, links, saved: preferences.get("pumpkin_lang") };
+  const window = { setTimeout, clearTimeout };
+  runInNewContext(script, { document, localStorage, navigator: { languages }, window });
+  return { html, document, links, preferences };
 }
 
-test("a saved preference wins before paint and preloads only its own catalog", () => {
-  const { html, document, links, saved } = openPage(["en-US"], "zh-Hant-HK");
-  assert.equal(saved, "zh_hk");
+test("a saved preference wins before paint and preloads only its own catalog", (t) => {
+  const { html, document, links, preferences } = openPage(["en-US"], "zh-Hant-HK");
+  assert.equal(preferences.get("pumpkin_lang"), "zh_hk");
   assert.equal(html.dataset.initialLang, "zh_hk");
   assert.equal(html.style.visibility, "hidden");
   assert.equal(document.title, "Pumpkin");
   assert.deepEqual(links, [{ rel: "modulepreload", href: "/assets/zh_hk.js" }]);
   delete html.dataset.initialLang;
+  t.mock.timers.tick(10_000);
   document.dispatchEvent(new Event("DOMContentLoaded"));
   assert.equal(html.style.visibility, "hidden", "the page is still waiting for its translation");
+});
+
+test("a stalled page module restores the static page without DOMContentLoaded", (t) => {
+  const { html, document, preferences } = openPage(["en-US"], "fr_fr");
+  t.mock.timers.tick(9_999);
+  assert.equal(html.style.visibility, "hidden");
+  t.mock.timers.tick(1);
+  assert.equal(html.style.visibility, "");
+  assert.equal(document.title, home.title);
+  assert.equal(html.dataset.initialLang, undefined, "a late entry must hydrate the visible English page");
+  assert.equal(preferences.get("pumpkin_lang"), "fr_fr");
 });
 
 test("browser preferences work without storage and a failed entry restores the page", () => {

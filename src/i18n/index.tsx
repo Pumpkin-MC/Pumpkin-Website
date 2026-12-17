@@ -75,7 +75,7 @@ export async function loadLocale(lang: Lang): Promise<Locale> {
 /** Provides the active language and its matching messages together. */
 export function I18nProvider({ children, initialLocale = english }: { children: ReactNode; initialLocale?: Locale }) {
   const [locale, setLocale] = useState(initialLocale);
-  const requested = useRef(initialLocale.lang);
+  const latestRequestId = useRef(0);
 
   useLayoutEffect(() => {
     document.documentElement.lang = languageTag(locale.lang);
@@ -89,9 +89,10 @@ export function I18nProvider({ children, initialLocale = english }: { children: 
         try {
           localStorage.setItem(STORAGE_KEY, next);
         } catch {}
-        requested.current = next;
+        // Reselecting the same language must also supersede its earlier timeout.
+        const requestId = ++latestRequestId.current;
         const loaded = await loadLocale(next);
-        if (requested.current === next) setLocale(loaded);
+        if (requestId === latestRequestId.current) setLocale(loaded);
       },
     }),
     [locale],
