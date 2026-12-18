@@ -98,11 +98,11 @@
         "follow": "Śledź na bieżąco",
         "matrix": {
           "label": "Matrix",
-          "hint": "Rozmowy, dyskusje deweloperskie, ogłoszenia."
+          "hint": "Rozmowy, dyskusje deweloperskie, ogłoszenia. Połączone z Discordem."
         },
         "discord": {
           "label": "Discord",
-          "hint": "Rozmowy, dyskusje deweloperskie, ogłoszenia."
+          "hint": "Rozmowy, dyskusje deweloperskie, ogłoszenia. Połączone z Matrixem."
         },
         "x": {
           "label": "X",
@@ -153,7 +153,7 @@
       {
         "big": "Bez JVM",
         "lead": "Jeden natywny plik wykonywalny. Nie musisz instalować Javy, konfigurować flag ani tworzyć skryptów startowych.",
-        "rest": "mieść plik w wybranym katalogu i uruchom."
+        "rest": "Umieść plik w wybranym katalogu i uruchom."
       },
       {
         "big": "~100 MB",
@@ -325,7 +325,7 @@
     "empty": "Nic nie pasuje do tych filtrów.",
     "other": "Inne",
     "sourceTag": "Z kodu źródłowego",
-    "sourceBody": "<b>Skąd pochodzą statusy.</b> Bytom (entities), mechanikom redstone, walce i światu przypisano statusy ręcznie na podstawie zgłoszeń śledzących opiekunów projektu. Bloki, przedmioty i komendy pochodzą z drzewa źródeł: jeśli Pumpkin ma dla nich plik, liczą się jako zaimplementowane, a komentarz TODO w tym pliku obniża status do częściowego. Nikt nie porównywał zachowania z vanilla linijka po linijce, więc zielony oznacza, że kod istnieje, a nie że każdy przypadek jest identyczny. Cała lista znajduje się w jednym pliku. Popraw <data>data.json</data> i otwórz pull request.",
+    "sourceBody": "<b>Skąd pochodzą statusy.</b> Statusy dla bytów (entities), mechanik redstone, walk i światu przypisano ręcznie na podstawie zgłoszeń śledzących opiekunów projektu. Bloki, przedmioty i komendy pochodzą z analizy źródeł: jeśli Pumpkin ma dla nich plik, liczą się jako zaimplementowane, a komentarz TODO w tym pliku obniża status do częściowego. Nikt nie porównywał zachowania z vanilla Minecraftem linijka po linijce, więc zielony status oznacza, że kod istnieje, a nie że każdy przypadek jest identyczny. Cała lista znajduje się w jednym pliku. Popraw <data>data.json</data> i otwórz pull request.",
     "categories": {
       "all": {
         "label": "Wszystkie",
@@ -370,7 +370,7 @@
     },
     "groups": {
       "hostile": "Wrogie",
-      "boss": "Bossy",
+      "boss": "Bossowie",
       "passive": "Pasywne",
       "villager": "Osadnicy",
       "projectile": "Pociski",
@@ -453,7 +453,7 @@
     "steps": [
       {
         "title": "Pobierz plik",
-        "body": "Pobierz powyżej plik dla swojego systemu lub użyj skryptu instalacyjnego na macOS i Linux. To jeden plik wykonywalny,bez instalatora i bez konfiguracji Java."
+        "body": "Pobierz powyżej plik dla swojego systemu lub użyj skryptu instalacyjnego na macOS i Linux. To jeden plik wykonywalny, bez instalatora i bez konfiguracji Java."
       },
       {
         "title": "Uruchom go",
@@ -479,7 +479,7 @@
     "sponsorBody": "Pomóż sfinansować szybszą zgodność z vanilla, buildy CI i hosting Marketplace.",
     "sponsorCta": "Wesprzyj rozwój",
     "thankYouTitle": "Dziękujemy za pobranie Pumpkin!",
-    "thankYouBody": "Jeśli Pumpkin pomaga Twojemu serwerowi, rozważ wsparcie naszego miesięcznego celu,lub zajrzyj do <docs>Przewodnika szybkiego startu</docs> podczas konfiguracji.",
+    "thankYouBody": "Jeśli Pumpkin pomaga Twojemu serwerowi, rozważ wsparcie naszego miesięcznego celu, lub zajrzyj do <docs>Przewodnika szybkiego startu</docs> podczas konfiguracji.",
     "terminal": {
       "label": "Animowane demo uruchamiania Pumpkin",
       "running": "uruchomiony",
@@ -598,7 +598,7 @@
           "build": "Budowanie wtyczki"
         },
         "text": {
-          "needs": "Potrzebujesz JDK 17 lub nowszego oraz Gradle. Wtyczka Gradle <api>pumpkin-api-java</api> automatycznie kompiluje i pakuje komponent WebAssembly,bez Rusta ani <code>wasm-tools</code>.",
+          "needs": "Potrzebujesz JDK 17 lub nowszego oraz Gradle. Wtyczka Gradle <api>pumpkin-api-java</api> automatycznie kompiluje i pakuje komponent WebAssembly, bez Rusta ani <code>wasm-tools</code>.",
           "settings": "W pliku <code>settings.gradle.kts</code> skonfiguruj Gradle Plugin Portal i Maven Central:",
           "gradle": "W pliku <code>build.gradle.kts</code> dodaj wtyczkę <code>org.pumpkinmc.plugin.java</code> i wskaż klasę wtyczki:",
           "source": "Utwórz klasę wtyczki w pliku <code>src/main/java/example/ExamplePlugin.java</code>:",
@@ -759,7 +759,7 @@
     },
     "oneTime": {
       "title": "Jednorazowy Poziom Wspierającego",
-      "description": "Jednorazowa płatność z wpisem na liście wspierających na stronie i wyróżnieniem,bez cyklicznej subskrypcji.",
+      "description": "Jednorazowa płatność z wpisem na liście wspierających na stronie i wyróżnieniem, bez cyklicznej subskrypcji.",
       "cta": "Wybierz poziom jednorazowy"
     },
     "crypto": {
@@ -832,7 +832,7 @@
     },
     "terms": {
       "title": "Warunki sprzedaży, rozliczeń i realizacji",
-      "digital": "<b>Realizacja cyfrowa:</b> Cyfrowe przywileje,w tym role wspierających na Discord, wpisy w podziękowaniach na stronie oraz ekspozycja logo/linków firmowych,są przyznawane cyfrowo po pomyślnym zakończeniu płatności. Jeśli Twoje przywileje wymagają ręcznej konfiguracji lub synchronizacji z Discord, dostęp zostaje potwierdzony w ciągu 24 godzin.",
+      "digital": "<b>Realizacja cyfrowa:</b> Cyfrowe przywileje, w tym role wspierających na Discord, wpisy w podziękowaniach na stronie oraz ekspozycja logo/linków firmowych, są przyznawane cyfrowo po pomyślnym zakończeniu płatności. Jeśli Twoje przywileje wymagają ręcznej konfiguracji lub synchronizacji z Discord, dostęp zostaje potwierdzony w ciągu 24 godzin.",
       "corporate": "<b>Wytyczne sponsoringu firmowego:</b> Progi sponsoringu firmowego obejmują umieszczenie logo i linku wychodzącego na pumpkinmc.org. Wszystkie materiały marki i linki podlegają weryfikacji pod kątem zasad społeczności. Pumpkin zastrzega sobie prawo do odrzucenia lub zażądania modyfikacji materiałów naruszających te standardy.",
       "billing": "<b>Rozliczenia i anulowanie:</b> Miesięczny sponsoring jest rozliczany w cyklu cyklicznym i można go w dowolnym momencie zmienić lub anulować w <portal>Stripe Customer Portal</portal>. Anulowanie wchodzi w życie z końcem bieżącego okresu rozliczeniowego.",
       "refund": "<b>Polityka zwrotów:</b> Ze względu na natychmiastowe dostarczenie cyfrowych przywilejów, ról społecznościowych i umieszczenia na liście, płatności po aktywacji nie podlegają zwrotowi, chyba że wymagają tego obowiązujące przepisy prawa.",
