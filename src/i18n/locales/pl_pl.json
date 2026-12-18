@@ -587,7 +587,7 @@
           "cargo": "Po dodaniu tego utwórz nowy katalog o nazwie <code>.cargo</code> i dodaj w nim plik <code>config.toml</code> o następującej zawartości:",
           "tree": "Całościowo nowa struktura folderów powinna wyglądać tak:",
           "cdylib": "Ponieważ wtyczki Pumpkin są ładowane w czasie działania jako biblioteki dynamiczne, musimy wskazać Cargo, aby budował tę skrzynkę właśnie w taki sposób.",
-          "deps": "Następnie musimy dodać podstawowe zależności. Ponieważ Pumpkin jest wciąż na wczesnym etapie rozwoju, wewnętrzne pakiety (crates) nie są opublikowane w crates.io, więc musimy skonfigurować Cargo tak, aby pobierał zależności prosto z GitHuba"
+          "deps": "Następnie musimy dodać podstawowe zależności. Ponieważ Pumpkin jest wciąż na wczesnym etapie rozwoju, wewnętrzne pakiety (crates) nie są opublikowane w crates.io, więc musimy skonfigurować Cargo tak, aby pobierał zależności prosto z GitHuba."
         }
       },
       "java": {
