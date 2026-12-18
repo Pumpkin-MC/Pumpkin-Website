@@ -764,7 +764,7 @@
     },
     "crypto": {
       "title": "Soutenir en cryptomonnaie",
-      "description": "Envoyez du BTC, de l’ETH ou du XMR directement vers nos portefeuilles.",
+      "description": "Envoyez du BTC, de l’ETH, du LTC ou du XMR directement vers nos portefeuilles.",
       "copy": "Copier l’adresse",
       "copied": "Copié !",
       "qrAlt": "Code QR du portefeuille {coin}"

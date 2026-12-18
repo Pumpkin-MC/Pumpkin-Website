@@ -764,7 +764,7 @@
     },
     "crypto": {
       "title": "Steunen met cryptovaluta",
-      "description": "Stuur BTC, ETH of XMR rechtstreeks naar onze projectwallets.",
+      "description": "Stuur BTC, ETH, LTC of XMR rechtstreeks naar onze projectwallets.",
       "copy": "Adres kopiëren",
       "copied": "Gekopieerd!",
       "qrAlt": "{coin}-wallet QR-code"

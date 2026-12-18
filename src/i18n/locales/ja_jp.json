@@ -764,7 +764,7 @@
     },
     "crypto": {
       "title": "暗号資産で支援する",
-      "description": "BTC、ETH、または XMR をプロジェクトウォレットへ直接送金できます。",
+      "description": "BTC、ETH、LTC、または XMR をプロジェクトウォレットへ直接送金できます。",
       "copy": "アドレスをコピー",
       "copied": "コピーしました！",
       "qrAlt": "{coin} ウォレットの QR コード"

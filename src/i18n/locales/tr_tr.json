@@ -1325,7 +1325,7 @@
     },
     "crypto": {
       "title": "Kripto Para ile Destekle",
-      "description": "Proje cüzdanlarımıza doğrudan BTC, ETH veya XMR gönderin.",
+      "description": "Proje cüzdanlarımıza doğrudan BTC, ETH, LTC veya XMR gönderin.",
       "copy": "Adresi kopyala",
       "copied": "Kopyalandı!",
       "qrAlt": "{coin} cüzdanı QR kodu"

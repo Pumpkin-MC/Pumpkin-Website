@@ -764,7 +764,7 @@
     },
     "crypto": {
       "title": "Ủng hộ bằng tiền mã hóa",
-      "description": "Gửi trực tiếp BTC, ETH hoặc XMR đến ví của dự án.",
+      "description": "Gửi trực tiếp BTC, ETH, LTC hoặc XMR đến ví của dự án.",
       "copy": "Sao chép địa chỉ",
       "copied": "Đã sao chép!",
       "qrAlt": "Mã QR ví {coin}"

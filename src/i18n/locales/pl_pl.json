@@ -764,7 +764,7 @@
     },
     "crypto": {
       "title": "Wesprzyj kryptowalutą",
-      "description": "Wyślij BTC, ETH lub XMR bezpośrednio na portfele projektu.",
+      "description": "Wyślij BTC, ETH, LTC lub XMR bezpośrednio na portfele projektu.",
       "copy": "Kopiuj adres",
       "copied": "Skopiowano!",
       "qrAlt": "Kod QR portfela {coin}"

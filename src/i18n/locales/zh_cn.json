@@ -1739,7 +1739,7 @@
     },
     "crypto": {
       "title": "使用加密货币支持",
-      "description": "直接向我们的项目钱包发送 BTC、ETH 或 XMR。",
+      "description": "直接向我们的项目钱包发送 BTC、ETH、LTC 或 XMR。",
       "copy": "复制地址",
       "copied": "已复制！",
       "qrAlt": "{coin} 钱包二维码"

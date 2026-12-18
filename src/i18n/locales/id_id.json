@@ -764,7 +764,7 @@
     },
     "crypto": {
       "title": "Dukung dengan Kripto",
-      "description": "Kirim BTC, ETH, atau XMR langsung ke dompet proyek kami.",
+      "description": "Kirim BTC, ETH, LTC, atau XMR langsung ke dompet proyek kami.",
       "copy": "Salin alamat",
       "copied": "Disalin!",
       "qrAlt": "Kode QR dompet {coin}"

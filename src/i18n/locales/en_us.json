@@ -1739,7 +1739,7 @@
     },
     "crypto": {
       "title": "Support with Cryptocurrency",
-      "description": "Send BTC, ETH, or XMR directly to our project wallets.",
+      "description": "Send BTC, ETH, LTC, or XMR directly to our project wallets.",
       "copy": "Copy address",
       "copied": "Copied!",
       "qrAlt": "{coin} wallet QR code"

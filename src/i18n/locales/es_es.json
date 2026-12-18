@@ -764,7 +764,7 @@
     },
     "crypto": {
       "title": "Apoyar con criptomonedas",
-      "description": "Envía BTC, ETH o XMR directamente a las carteras del proyecto.",
+      "description": "Envía BTC, ETH, LTC o XMR directamente a las carteras del proyecto.",
       "copy": "Copiar dirección",
       "copied": "¡Copiada!",
       "qrAlt": "Código QR de cartera {coin}"

@@ -78,6 +78,13 @@ const cryptoWallets: { id: string; name: string; symbol: string; address: string
     qr: "/assets/qr/eth.svg",
   },
   {
+    id: "ltc",
+    name: "Litecoin",
+    symbol: "LTC",
+    address: "ltc1q05xw2ecvjmw2p9wqrzkylzncefq9aq396avsc0",
+    qr: "/assets/qr/ltc.svg",
+  },
+  {
     id: "xmr",
     name: "Monero",
     symbol: "XMR",
@@ -409,7 +416,7 @@ export default function Sponsor() {
             <h3 className="text-xl font-extrabold text-fg md:text-2xl">{t.sponsor.crypto.title}</h3>
             <p className="text-sm text-muted">{t.sponsor.crypto.description}</p>
           </div>
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
             {cryptoWallets.map((wallet) => {
               const isCopied = copiedWallet === wallet.id;
               return (
