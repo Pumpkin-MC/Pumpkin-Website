@@ -453,7 +453,7 @@
     "steps": [
       {
         "title": "Pobierz plik",
-        "body": "Pobierz powyżej plik dla swojego systemu lub użyj skryptu instalacyjnego na macOS i Linuxa. To jeden plik wykonywalny, bez instalatora i bez konfiguracji Java."
+        "body": "Pobierz powyżej plik dla swojego systemu lub użyj skryptu instalacyjnego na macOS i Linuxsie. To jeden plik wykonywalny, bez instalatora i bez konfiguracji Java."
       },
       {
         "title": "Uruchom go",
@@ -858,7 +858,7 @@
     "guide": "Przewodnik współtworzenia",
     "github": "Zobacz na GitHub",
     "matrix": "Dołącz do Matrixa",
-    "discord": "Dołącz do Discordzie"
+    "discord": "Dołącz do Discorda"
   },
   "stats": {
     "live": "Telemetria na żywo",
