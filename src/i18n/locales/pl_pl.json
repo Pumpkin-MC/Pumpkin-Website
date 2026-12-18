@@ -325,7 +325,7 @@
     "empty": "Nic nie pasuje do tych filtrów.",
     "other": "Inne",
     "sourceTag": "Z kodu źródłowego",
-    "sourceBody": "<b>Skąd pochodzą statusy.</b> Statusy dla bytów (entities), mechanik redstone, walk i światu przypisano ręcznie na podstawie zgłoszeń śledzących opiekunów projektu. Bloki, przedmioty i komendy pochodzą z analizy źródeł: jeśli Pumpkin ma dla nich plik, liczą się jako zaimplementowane, a komentarz TODO w tym pliku obniża status do częściowego. Nikt nie porównywał zachowania z vanilla Minecraftem linijka po linijce, więc zielony status oznacza, że kod istnieje, a nie że każdy przypadek jest identyczny. Cała lista znajduje się w jednym pliku. Popraw <data>data.json</data> i otwórz pull request.",
+    "sourceBody": "<b>Skąd pochodzą statusy.</b> Statusy dla bytów (entities), mechanik redstone, walki i świata przypisano ręcznie na podstawie zgłoszeń śledzących opiekunów projektu. Bloki, przedmioty i komendy pochodzą z analizy kodu źródłowego: jeśli Pumpkin ma dla nich odpowiedni plik, uznaje się je za zaimplementowane, a komentarz TODO w tym pliku obniża status do częściowego. Zachowanie nie zostało porównane z oryginalnym Minecraftem linijka po linijce, więc zielony status oznacza jedynie, że kod istnieje, a nie że każdy przypadek działa identycznie. Cała lista znajduje się w jednym pliku. Popraw <data>data.json</data> i otwórz pull request."
     "categories": {
       "all": {
         "label": "Wszystkie",
