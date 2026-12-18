@@ -171,8 +171,8 @@
         "rest": "기본 내장되어 프록시도, 별도 플러그인 설치도 필요 없습니다."
       },
       {
-        "big": "9개 언어",
-        "lead": "Rust, Kotlin, Python, Go, C#, C, D, Zig 또는 TypeScript로 플러그인을 작성하세요.",
+        "big": "10개 언어",
+        "lead": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig 또는 TypeScript로 플러그인을 작성하세요.",
         "rest": "기반 API는 하나입니다. 이미 익숙한 언어를 선택하세요."
       },
       {
@@ -240,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "9개 언어 플러그인 API",
-        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "feature": "10개 언어 플러그인 API",
+        "detail": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
         "notes": {}
       },
       "configuration": {
@@ -566,6 +566,7 @@
       "copyLabel": "{label} 복사",
       "copiedLabel": "{label} 복사됨",
       "firstSteps": {
+        "java": "<api>pumpkin-api-java</api>의 <code>org.pumpkinmc.plugin.java</code> Gradle 플러그인을 적용하세요 (JDK 17+).",
         "c": "먼저 <sdk>wasi-sdk</sdk>를 다운로드한 다음 포함된 clang으로 컴파일하세요.",
         "d": "addon-wasi 패키지가 포함된 <ldc>LDC</ldc> 1.43 이상과 <dub>DUB</dub>를 설치하세요.",
         "typescript": "아직 작성된 가이드가 없습니다. API는 <api>pumpkin-api-ts</api>에 있습니다."
@@ -587,6 +588,22 @@
           "tree": "전체적으로 새 폴더 구조는 다음과 같아야 합니다:",
           "cdylib": "Pumpkin 플러그인은 런타임에 동적 라이브러리로 로드되므로, Cargo가 이 크레이트를 동적 라이브러리로 빌드하도록 지정해야 합니다.",
           "deps": "다음으로 기본 의존성을 추가해야 합니다. Pumpkin은 아직 초기 개발 단계라 내부 크레이트가 crates.io에 게시되지 않았으므로, Cargo가 GitHub에서 직접 의존성을 다운로드하도록 지정해야 합니다."
+        }
+      },
+      "java": {
+        "docsLabel": "Java 문서",
+        "steps": {
+          "install": "프로젝트 설정",
+          "create": "첫 번째 플러그인 만들기",
+          "build": "플러그인 빌드"
+        },
+        "text": {
+          "needs": "JDK 17 이상과 Gradle이 필요합니다. <api>pumpkin-api-java</api> Gradle 플러그인이 컴파일과 WebAssembly 컴포넌트 패키징을 자동으로 처리하므로 Rust나 <code>wasm-tools</code>가 필요하지 않습니다.",
+          "settings": "<code>settings.gradle.kts</code>에서 Gradle Plugin Portal과 Maven Central을 설정하세요:",
+          "gradle": "<code>build.gradle.kts</code>에서 <code>org.pumpkinmc.plugin.java</code> 플러그인을 적용하고 플러그인 클래스를 지정하세요:",
+          "source": "<code>src/main/java/example/ExamplePlugin.java</code>에 플러그인 클래스를 생성하세요:",
+          "build": "Gradle로 플러그인을 WebAssembly 컴포넌트로 컴파일하세요:",
+          "output": "Pumpkin에 바로 로드할 수 있는 <code>build/my-java-plugin.wasm</code> 파일이 생성됩니다."
         }
       },
       "python": {

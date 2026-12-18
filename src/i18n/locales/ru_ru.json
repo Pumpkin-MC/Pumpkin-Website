@@ -171,8 +171,8 @@
         "rest": "Встроено из коробки — без прокси и сторонних плагинов."
       },
       {
-        "big": "9 языков",
-        "lead": "Пишите плагины на Rust, Kotlin, Python, Go, C#, C, D, Zig или TypeScript.",
+        "big": "10 языков",
+        "lead": "Пишите плагины на Rust, Java, Kotlin, Python, Go, C#, C, D, Zig или TypeScript.",
         "rest": "Единый API под капотом — выбирайте язык, который уже знаете."
       },
       {
@@ -240,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "API плагинов на 9 языках",
-        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "feature": "API плагинов на 10 языках",
+        "detail": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
         "notes": {}
       },
       "configuration": {
@@ -566,6 +566,7 @@
       "copyLabel": "Копировать {label}",
       "copiedLabel": "Скопировано: {label}",
       "firstSteps": {
+        "java": "Подключите Gradle-плагин <code>org.pumpkinmc.plugin.java</code> из <api>pumpkin-api-java</api> (JDK 17+).",
         "c": "Начните со скачивания <sdk>wasi-sdk</sdk>, затем скомпилируйте с помощью его clang.",
         "d": "Установите <ldc>LDC</ldc> 1.43 или новее с пакетом addon-wasi, а также <dub>DUB</dub>.",
         "typescript": "Письменного руководства пока нет. API находится в <api>pumpkin-api-ts</api>."
@@ -587,6 +588,22 @@
           "tree": "В итоге структура вашей новой папки должна выглядеть так:",
           "cdylib": "Поскольку плагины Pumpkin загружаются во время выполнения как динамические библиотеки, нужно указать Cargo собирать этот крейт именно так.",
           "deps": "Далее добавим базовые зависимости. Так как Pumpkin всё ещё находится на ранней стадии разработки, внутренние крейты не опубликованы на crates.io, поэтому Cargo нужно указать загружать их напрямую с GitHub."
+        }
+      },
+      "java": {
+        "docsLabel": "документации по Java",
+        "steps": {
+          "install": "Настройка проекта",
+          "create": "Создание первого плагина",
+          "build": "Сборка плагина"
+        },
+        "text": {
+          "needs": "Вам понадобятся JDK 17 или новее и Gradle. Gradle-плагин <api>pumpkin-api-java</api> автоматически компилирует код и упаковывает WebAssembly-компонент — Rust и <code>wasm-tools</code> не требуются.",
+          "settings": "В <code>settings.gradle.kts</code> подключите Gradle Plugin Portal и Maven Central:",
+          "gradle": "В <code>build.gradle.kts</code> примените плагин <code>org.pumpkinmc.plugin.java</code> и укажите класс плагина:",
+          "source": "Создайте класс плагина в <code>src/main/java/example/ExamplePlugin.java</code>:",
+          "build": "Скомпилируйте плагин в WebAssembly-компонент с помощью Gradle:",
+          "output": "В результате появится файл <code>build/my-java-plugin.wasm</code>, готовый к загрузке в Pumpkin."
         }
       },
       "python": {

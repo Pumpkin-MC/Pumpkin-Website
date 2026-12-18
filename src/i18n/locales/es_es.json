@@ -171,8 +171,8 @@
         "rest": "Integrado, sin proxy delante, sin plugin que instalar."
       },
       {
-        "big": "9 lenguajes",
-        "lead": "Escribe plugins en Rust, Kotlin, Python, Go, C#, C, D, Zig o TypeScript.",
+        "big": "10 lenguajes",
+        "lead": "Escribe plugins en Rust, Java, Kotlin, Python, Go, C#, C, D, Zig o TypeScript.",
         "rest": "Una sola API debajo, elige el lenguaje que ya conoces."
       },
       {
@@ -240,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "API de plugins en 9 lenguajes",
-        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "feature": "API de plugins en 10 lenguajes",
+        "detail": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
         "notes": {}
       },
       "configuration": {
@@ -566,6 +566,7 @@
       "copyLabel": "Copiar {label}",
       "copiedLabel": "{label} copiado",
       "firstSteps": {
+        "java": "Aplica el plugin de Gradle <code>org.pumpkinmc.plugin.java</code> desde <api>pumpkin-api-java</api> (JDK 17+).",
         "c": "Empieza descargando <sdk>wasi-sdk</sdk> y luego compila con su clang.",
         "d": "Instala <ldc>LDC</ldc> 1.43 o superior con el paquete addon-wasi, además de <dub>DUB</dub>.",
         "typescript": "Aún no hay guía escrita. La API está en <api>pumpkin-api-ts</api>."
@@ -587,6 +588,22 @@
           "tree": "En conjunto, la estructura de tu nueva carpeta debería verse así:",
           "cdylib": "Como los plugins de Pumpkin se cargan en tiempo de ejecución como bibliotecas dinámicas, debemos indicar a Cargo que compile este crate como tal.",
           "deps": "A continuación tenemos que añadir algunas dependencias básicas. Como Pumpkin aún está en desarrollo temprano, los crates internos no están publicados en crates.io, así que debemos indicar a Cargo que descargue las dependencias directamente desde GitHub."
+        }
+      },
+      "java": {
+        "docsLabel": "la documentación de Java",
+        "steps": {
+          "install": "Configurar el proyecto",
+          "create": "Crear tu primer plugin",
+          "build": "Compilar el plugin"
+        },
+        "text": {
+          "needs": "Necesitarás JDK 17 o superior y Gradle. El plugin de Gradle <api>pumpkin-api-java</api> gestiona la compilación y el empaquetado como componente WebAssembly automáticamente, sin Rust ni <code>wasm-tools</code>.",
+          "settings": "En <code>settings.gradle.kts</code>, resuelve plugins desde Gradle Plugin Portal y Maven Central:",
+          "gradle": "En <code>build.gradle.kts</code>, aplica el plugin <code>org.pumpkinmc.plugin.java</code> y define tu clase de plugin:",
+          "source": "Crea tu clase de plugin en <code>src/main/java/example/ExamplePlugin.java</code>:",
+          "build": "Compila el plugin a un componente WebAssembly con Gradle:",
+          "output": "Esto generará <code>build/my-java-plugin.wasm</code> listo para cargarse en Pumpkin."
         }
       },
       "python": {

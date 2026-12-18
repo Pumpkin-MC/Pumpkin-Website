@@ -171,8 +171,8 @@
         "rest": "標準内蔵のため、プロキシも追加プラグインも不要です。"
       },
       {
-        "big": "9 言語対応",
-        "lead": "Rust、Kotlin、Python、Go、C#、C、D、Zig、TypeScript でプラグインを作成。",
+        "big": "10 言語対応",
+        "lead": "Rust、Java、Kotlin、Python、Go、C#、C、D、Zig、TypeScript でプラグインを作成。",
         "rest": "基盤となる API は共通なので、使い慣れた言語を選べます。"
       },
       {
@@ -240,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "9 言語対応のプラグイン API",
-        "detail": "Rust、Kotlin、Python、Go、C#、C、D、Zig、TypeScript。",
+        "feature": "10 言語対応のプラグイン API",
+        "detail": "Rust、Java、Kotlin、Python、Go、C#、C、D、Zig、TypeScript。",
         "notes": {}
       },
       "configuration": {
@@ -566,6 +566,7 @@
       "copyLabel": "{label} をコピー",
       "copiedLabel": "{label} をコピーしました",
       "firstSteps": {
+        "java": "<api>pumpkin-api-java</api> の Gradle プラグイン <code>org.pumpkinmc.plugin.java</code> を適用します（JDK 17+）。",
         "c": "まず <sdk>wasi-sdk</sdk> をダウンロードし、付属の clang でコンパイルします。",
         "d": "addon-wasi パッケージ付きの <ldc>LDC</ldc> 1.43 以降と <dub>DUB</dub> をインストールします。",
         "typescript": "ドキュメント化されたガイドはまだありません。API は <api>pumpkin-api-ts</api> にあります。"
@@ -587,6 +588,22 @@
           "tree": "最終的なフォルダ構成は次のようになります:",
           "cdylib": "Pumpkin プラグインは実行時に動的ライブラリとして読み込まれるため、Cargo にこのクレートを動的ライブラリとしてビルドするよう指定する必要があります。",
           "deps": "次に基本となる依存関係を追加します。Pumpkin はまだ初期開発段階であり内部クレートが crates.io に公開されていないため、GitHub から直接ダウンロードするよう Cargo に指定します。"
+        }
+      },
+      "java": {
+        "docsLabel": "Java ドキュメント",
+        "steps": {
+          "install": "プロジェクトのセットアップ",
+          "create": "最初のプラグインを作成",
+          "build": "プラグインをビルド"
+        },
+        "text": {
+          "needs": "JDK 17 以上と Gradle が必要です。<api>pumpkin-api-java</api> の Gradle プラグインがコンパイルと WebAssembly コンポーネント化を自動で処理するため、Rust や <code>wasm-tools</code> は不要です。",
+          "settings": "<code>settings.gradle.kts</code> で Gradle Plugin Portal と Maven Central を設定します。",
+          "gradle": "<code>build.gradle.kts</code> で <code>org.pumpkinmc.plugin.java</code> プラグインを適用し、プラグインクラスを指定します。",
+          "source": "<code>src/main/java/example/ExamplePlugin.java</code> にプラグインクラスを作成します。",
+          "build": "Gradle でプラグインを WebAssembly コンポーネントにコンパイルします。",
+          "output": "<code>build/my-java-plugin.wasm</code> が生成され、Pumpkin に読み込めるようになります。"
         }
       },
       "python": {

@@ -171,8 +171,8 @@
         "rest": "Ingebouwd, geen proxy ervoor, geen plugin te installeren."
       },
       {
-        "big": "9 talen",
-        "lead": "Schrijf plugins in Rust, Kotlin, Python, Go, C#, C, D, Zig of TypeScript.",
+        "big": "10 talen",
+        "lead": "Schrijf plugins in Rust, Java, Kotlin, Python, Go, C#, C, D, Zig of TypeScript.",
         "rest": "Eén API eronder, kies de taal die je al kent."
       },
       {
@@ -240,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "Plugin-API in 9 talen",
-        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "feature": "Plugin-API in 10 talen",
+        "detail": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
         "notes": {}
       },
       "configuration": {
@@ -566,6 +566,7 @@
       "copyLabel": "Kopieer {label}",
       "copiedLabel": "{label} gekopieerd",
       "firstSteps": {
+        "java": "Pas de Gradle-plugin <code>org.pumpkinmc.plugin.java</code> uit <api>pumpkin-api-java</api> toe (JDK 17+).",
         "c": "Begin met het downloaden van de <sdk>wasi-sdk</sdk> en compileer vervolgens met de bijbehorende clang.",
         "d": "Installeer <ldc>LDC</ldc> 1.43 of hoger met het pakket addon-wasi, plus <dub>DUB</dub>.",
         "typescript": "Nog geen geschreven gids. De API staat in <api>pumpkin-api-ts</api>."
@@ -587,6 +588,22 @@
           "tree": "Alles bij elkaar zou je nieuwe mappenstructuur er zo uit moeten zien:",
           "cdylib": "Omdat Pumpkin-plugins tijdens uitvoering als dynamische bibliotheken worden geladen, moeten we Cargo vertellen deze crate als zodanig te bouwen.",
           "deps": "Vervolgens voegen we enkele basisafhankelijkheden toe. Omdat Pumpkin nog in vroege ontwikkeling is, staan de interne crates niet op crates.io, dus vertellen we Cargo om ze rechtstreeks van GitHub te downloaden."
+        }
+      },
+      "java": {
+        "docsLabel": "de Java-documentatie",
+        "steps": {
+          "install": "Project instellen",
+          "create": "Je eerste plugin maken",
+          "build": "De plugin bouwen"
+        },
+        "text": {
+          "needs": "Je hebt JDK 17 of nieuwer en Gradle nodig. De Gradle-plugin <api>pumpkin-api-java</api> regelt compilatie en WebAssembly-verpakking automatisch — geen Rust of <code>wasm-tools</code> vereist.",
+          "settings": "Configureer in <code>settings.gradle.kts</code> de Gradle Plugin Portal en Maven Central:",
+          "gradle": "Pas in <code>build.gradle.kts</code> de plugin <code>org.pumpkinmc.plugin.java</code> toe en stel je pluginklasse in:",
+          "source": "Maak je pluginklasse aan in <code>src/main/java/example/ExamplePlugin.java</code>:",
+          "build": "Compileer de plugin naar een WebAssembly-component met Gradle:",
+          "output": "Dit levert <code>build/my-java-plugin.wasm</code> op, klaar om in Pumpkin te laden."
         }
       },
       "python": {

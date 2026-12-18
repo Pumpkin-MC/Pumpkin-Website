@@ -171,8 +171,8 @@
         "rest": "Wbudowane — bez proxy z przodu, bez dodatkowych wtyczek."
       },
       {
-        "big": "9 języków",
-        "lead": "Twórz wtyczki w Rust, Kotlin, Python, Go, C#, C, D, Zig lub TypeScript.",
+        "big": "10 języków",
+        "lead": "Twórz wtyczki w Rust, Java, Kotlin, Python, Go, C#, C, D, Zig lub TypeScript.",
         "rest": "Jedno API pod spodem — wybierz język, który już znasz."
       },
       {
@@ -240,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "API wtyczek w 9 językach",
-        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "feature": "API wtyczek w 10 językach",
+        "detail": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
         "notes": {}
       },
       "configuration": {
@@ -566,6 +566,7 @@
       "copyLabel": "Kopiuj {label}",
       "copiedLabel": "Skopiowano {label}",
       "firstSteps": {
+        "java": "Dodaj wtyczkę Gradle <code>org.pumpkinmc.plugin.java</code> z <api>pumpkin-api-java</api> (JDK 17+).",
         "c": "Zacznij od pobrania <sdk>wasi-sdk</sdk>, a następnie skompiluj za pomocą jego kompilatora clang.",
         "d": "Zainstaluj <ldc>LDC</ldc> 1.43 lub nowszy z pakietem addon-wasi oraz <dub>DUB</dub>.",
         "typescript": "Nie ma jeszcze napisanego przewodnika. API znajduje się w <api>pumpkin-api-ts</api>."
@@ -587,6 +588,22 @@
           "tree": "Całościowo nowa struktura folderów powinna wyglądać tak:",
           "cdylib": "Ponieważ wtyczki Pumpkin są ładowane w czasie działania jako biblioteki dynamiczne, musimy wskazać Cargo, aby budował tę skrzynkę właśnie w taki sposób.",
           "deps": "Następnie musimy dodać podstawowe zależności. Ponieważ Pumpkin jest wciąż na wczesnym etapie rozwoju, wewnętrzne skrzynki nie są opublikowane w crates.io, więc musimy wskazać Cargo pobranie zależności bezpośrednio z GitHub."
+        }
+      },
+      "java": {
+        "docsLabel": "dokumentacji Java",
+        "steps": {
+          "install": "Konfiguracja projektu",
+          "create": "Tworzenie pierwszej wtyczki",
+          "build": "Budowanie wtyczki"
+        },
+        "text": {
+          "needs": "Potrzebujesz JDK 17 lub nowszego oraz Gradle. Wtyczka Gradle <api>pumpkin-api-java</api> automatycznie kompiluje i pakuje komponent WebAssembly — bez Rusta ani <code>wasm-tools</code>.",
+          "settings": "W pliku <code>settings.gradle.kts</code> skonfiguruj Gradle Plugin Portal i Maven Central:",
+          "gradle": "W pliku <code>build.gradle.kts</code> dodaj wtyczkę <code>org.pumpkinmc.plugin.java</code> i wskaż klasę wtyczki:",
+          "source": "Utwórz klasę wtyczki w pliku <code>src/main/java/example/ExamplePlugin.java</code>:",
+          "build": "Skompiluj wtyczkę do komponentu WebAssembly za pomocą Gradle:",
+          "output": "Spowoduje to wygenerowanie pliku <code>build/my-java-plugin.wasm</code> gotowego do załadowania w Pumpkin."
         }
       },
       "python": {

@@ -171,8 +171,8 @@
         "rest": "Bu destek yerleşiktir; proxy veya eklenti kurulumu gerektirmez."
       },
       {
-        "big": "9 dil",
-        "lead": "Rust, Kotlin, Python, Go, C#, C, D, Zig veya TypeScript ile eklenti yaz.",
+        "big": "10 dil",
+        "lead": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig veya TypeScript ile eklenti yaz.",
         "rest": "Tüm diller aynı API'yi kullanır; bildiğin dille başlayabilirsin."
       },
       {
@@ -240,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "9 dilde eklenti API'si",
-        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "feature": "10 dilde eklenti API'si",
+        "detail": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
         "notes": {}
       },
       "configuration": {
@@ -1127,6 +1127,7 @@
       "copyLabel": "{label} içeriğini kopyala",
       "copiedLabel": "{label} kopyalandı",
       "firstSteps": {
+        "java": "<api>pumpkin-api-java</api> içindeki <code>org.pumpkinmc.plugin.java</code> Gradle eklentisini uygulayın (JDK 17+).",
         "c": "Önce <sdk>wasi-sdk</sdk> paketini indir, ardından içindeki clang ile derle.",
         "d": "addon-wasi paketiyle birlikte <ldc>LDC</ldc> 1.43 veya üzerini ve <dub>DUB</dub> aracını kur.",
         "typescript": "Henüz yazılı bir rehber yok. API, <api>pumpkin-api-ts</api> deposunda."
@@ -1148,6 +1149,22 @@
           "tree": "Projenin klasör yapısı şöyle olmalı:",
           "cdylib": "Pumpkin eklentileri çalışma sırasında dinamik kütüphane olarak yüklendiği için Cargo’yu bu crate’i dinamik kütüphane olarak derleyecek şekilde yapılandırmalısın.",
           "deps": "Şimdi temel bağımlılıkları ekle. Pumpkin henüz erken geliştirme aşamasında olduğu için dahili crate’ler crates.io’da yayımlanmıyor. Cargo’nun bağımlılıkları doğrudan GitHub’dan indirmesini sağlamalısın."
+        }
+      },
+      "java": {
+        "docsLabel": "Java belgelerinde",
+        "steps": {
+          "install": "Projeyi kurma",
+          "create": "İlk eklentini oluşturma",
+          "build": "Eklentiyi derleme"
+        },
+        "text": {
+          "needs": "JDK 17 veya üzeri ve Gradle gerekir. <api>pumpkin-api-java</api> Gradle eklentisi derleme ve WebAssembly bileşen paketlemesini otomatik yapar; Rust veya <code>wasm-tools</code> gerekmez.",
+          "settings": "<code>settings.gradle.kts</code> içinde Gradle Plugin Portal ve Maven Central depolarını ekleyin:",
+          "gradle": "<code>build.gradle.kts</code> içinde <code>org.pumpkinmc.plugin.java</code> eklentisini uygulayın ve eklenti sınıfınızı belirtin:",
+          "source": "Eklenti sınıfınızı <code>src/main/java/example/ExamplePlugin.java</code> içinde oluşturun:",
+          "build": "Eklentiyi Gradle ile bir WebAssembly bileşenine derleyin:",
+          "output": "Bu işlem Pumpkin sunucusuna yüklenmeye hazır <code>build/my-java-plugin.wasm</code> dosyasını üretir."
         }
       },
       "python": {

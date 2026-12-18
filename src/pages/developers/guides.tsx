@@ -5,7 +5,7 @@ import { DOCS_URL } from "../../links";
 import type { CodeSample } from "./CodeBlock";
 import type { SnippetName } from "./snippet-languages";
 
-export const GUIDE_IDS = ["rust", "python", "csharp", "c", "go", "kotlin", "d", "zig", "typescript"] as const;
+export const GUIDE_IDS = ["rust", "java", "python", "csharp", "c", "go", "kotlin", "d", "zig", "typescript"] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
 
@@ -54,6 +54,7 @@ function body(text: string, links: Record<string, string> = {}): ReactNode {
 }
 
 const RUST_TEMPLATE_URL = "https://github.com/Pumpkin-MC/pumpkin-rust-template";
+const API_JAVA_URL = "https://github.com/Pumpkin-MC/pumpkin-api-java";
 const WASI_SDK_URL = "https://github.com/WebAssembly/wasi-sdk/releases";
 const API_C_URL = "https://github.com/Pumpkin-MC/pumpkin-api-c";
 const GO_URL = "https://go.dev/doc/install";
@@ -111,6 +112,39 @@ export function getGuides(t: Messages): Guide[] {
             { snippet: "rustManifest", label: "Cargo.toml" },
             <p key="deps">{text.rust.text.deps}</p>,
             { snippet: "rustManifestWithDeps", label: "Cargo.toml" },
+          ],
+        },
+      ],
+    },
+    {
+      id: "java",
+      label: "Java",
+      docsHref: `${DOCS_URL}/plugin-dev/java/quick-start`,
+      docsLabel: text.java.docsLabel,
+      steps: [
+        {
+          title: text.java.steps.install,
+          content: [
+            <p key="needs">{body(text.java.text.needs, { api: API_JAVA_URL })}</p>,
+            <p key="settings">{body(text.java.text.settings)}</p>,
+            { snippet: "javaSettingsGradle", label: "settings.gradle.kts" },
+            <p key="gradle">{body(text.java.text.gradle)}</p>,
+            { snippet: "javaBuildGradle", label: "build.gradle.kts" },
+          ],
+        },
+        {
+          title: text.java.steps.create,
+          content: [
+            <p key="source">{body(text.java.text.source)}</p>,
+            { snippet: "javaPlugin", label: "src/main/java/example/ExamplePlugin.java" },
+          ],
+        },
+        {
+          title: text.java.steps.build,
+          content: [
+            <p key="build">{text.java.text.build}</p>,
+            terminal("javaBuild"),
+            <p key="output">{body(text.java.text.output)}</p>,
           ],
         },
       ],
@@ -359,6 +393,7 @@ export function getFirstSteps(t: Messages): Record<GuideId, { snippet: SnippetNa
 
   return {
     rust: { snippet: "rustTarget" },
+    java: { note: <>{body(text.firstSteps.java, { api: API_JAVA_URL })}</> },
     python: { snippet: "pythonInstall" },
     csharp: { snippet: "csharpInstall" },
     c: { note: <>{body(text.firstSteps.c, { sdk: WASI_SDK_URL })}</> },

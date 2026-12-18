@@ -17,6 +17,7 @@ export interface NamedLink {
 
 export const pluginLanguages: NamedLink[] = [
   { label: "Rust", href: `${DOCS_URL}/plugin-dev/rust/creating-project` },
+  { label: "Java", href: `${DOCS_URL}/plugin-dev/java/quick-start` },
   { label: "Kotlin", href: `${DOCS_URL}/plugin-dev/kotlin/quick-start` },
   { label: "Python", href: `${DOCS_URL}/plugin-dev/python/quick-start` },
   { label: "Go", href: `${DOCS_URL}/plugin-dev/go/quick-start` },

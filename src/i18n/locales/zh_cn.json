@@ -171,8 +171,8 @@
         "rest": "内置支持，无需前置代理，也无需安装插件。"
       },
       {
-        "big": "9 种语言",
-        "lead": "用 Rust、Kotlin、Python、Go、C#、C、D、Zig 或 TypeScript 编写插件。",
+        "big": "10 种语言",
+        "lead": "用 Rust、Java、Kotlin、Python、Go、C#、C、D、Zig 或 TypeScript 编写插件。",
         "rest": "底层使用同一套 API，选择你熟悉的语言即可。"
       },
       {
@@ -240,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "支持 9 种语言的插件 API",
-        "detail": "Rust、Kotlin、Python、Go、C#、C、D、Zig、TypeScript。",
+        "feature": "支持 10 种语言的插件 API",
+        "detail": "Rust、Java、Kotlin、Python、Go、C#、C、D、Zig、TypeScript。",
         "notes": {}
       },
       "configuration": {
@@ -1541,6 +1541,7 @@
       "copyLabel": "复制 {label}",
       "copiedLabel": "已复制 {label}",
       "firstSteps": {
+        "java": "应用来自 <api>pumpkin-api-java</api> 的 Gradle 插件 <code>org.pumpkinmc.plugin.java</code>（JDK 17+）。",
         "c": "先下载 <sdk>wasi-sdk</sdk>，然后用它提供的 clang 编译。",
         "d": "安装 <ldc>LDC</ldc> 1.43 或更高版本并附带 addon-wasi 包，另外还需要 <dub>DUB</dub>。",
         "typescript": "还没有编写指南。API 位于 <api>pumpkin-api-ts</api>。"
@@ -1562,6 +1563,22 @@
           "tree": "最终你的文件夹结构应该是这样：",
           "cdylib": "由于 Pumpkin 插件在运行时作为动态库加载，我们需要让 Cargo 把这个 crate 构建为动态库。",
           "deps": "接下来需要添加一些基本依赖。由于 Pumpkin 仍处于早期开发阶段，内部 crate 尚未发布到 crates.io，因此需要让 Cargo 直接从 GitHub 下载依赖。"
+        }
+      },
+      "java": {
+        "docsLabel": "Java 文档",
+        "steps": {
+          "install": "配置项目",
+          "create": "创建第一个插件",
+          "build": "构建插件"
+        },
+        "text": {
+          "needs": "你需要 JDK 17 或更高版本以及 Gradle。<api>pumpkin-api-java</api> Gradle 插件会自动完成编译与 WebAssembly 组件打包，无需 Rust 或 <code>wasm-tools</code>。",
+          "settings": "在 <code>settings.gradle.kts</code> 中配置 Gradle Plugin Portal 和 Maven Central：",
+          "gradle": "在 <code>build.gradle.kts</code> 中应用 <code>org.pumpkinmc.plugin.java</code> 插件并指定插件类：",
+          "source": "在 <code>src/main/java/example/ExamplePlugin.java</code> 中创建插件类：",
+          "build": "使用 Gradle 将插件编译为 WebAssembly 组件：",
+          "output": "这将生成可直接加载到 Pumpkin 中的 <code>build/my-java-plugin.wasm</code>。"
         }
       },
       "python": {
