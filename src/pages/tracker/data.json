@@ -1,6 +1,6 @@
 {
   "version": "26.4-26.70",
-  "commit": "8fd91941b3b5567eb8c8fe4140d39257ba808f13",
+  "commit": "7e0ed4779940e208aa300d0c9a6b10dba6ee0253",
   "updated": "2026-12-17",
   "categories": [
     {
@@ -71,20 +71,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Bogged poison-tipped arrow override",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/bogged.rs",
-              "line": 138
-            },
-            {
-              "label": "Difficulty-dependent bow attack goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 146
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs"
+            ]
+          }
         },
         {
           "id": "breeze",
@@ -518,15 +509,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Mirror and Blindness spell goals in IllusionerEntity",
-              "source": "crates/pumpkin-core/src/entity/mob/illusioner.rs",
-              "line": 83
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/illusioner.rs"
+            ]
+          }
         },
         {
           "id": "magma_cube",
@@ -575,20 +562,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Parched weakness-tipped arrow override",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/parched.rs",
-              "line": 69
-            },
-            {
-              "label": "Difficulty-dependent bow attack goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 146
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs"
+            ]
+          }
         },
         {
           "id": "phantom",
@@ -828,15 +806,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Difficulty-dependent bow attack interval reassessment",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 146
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs"
+            ]
+          }
         },
         {
           "id": "slime",
@@ -934,20 +908,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Stray slowness-tipped arrow override",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/stray.rs",
-              "line": 69
-            },
-            {
-              "label": "Difficulty-dependent bow attack goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 146
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs"
+            ]
+          }
         },
         {
           "id": "sulfur_cube",
@@ -1298,15 +1263,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/boss/ender_dragon.rs",
-              "line": 48
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/boss/ender_dragon.rs"
+            ]
+          }
         },
         {
           "id": "wither",
@@ -1534,20 +1495,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Entity factory construction path only; registry and spawn-rule support are separate.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CamelEntity::new_with_type",
-              "source": "crates/pumpkin-core/src/entity/passive/camel.rs",
-              "line": 109
-            },
-            {
-              "label": "EntityType::CAMEL_HUSK",
-              "source": "crates/pumpkin-core/src/entity/type.rs",
-              "line": 162
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "cat",
@@ -2785,15 +2737,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "ZombieNautilusEntity Brain initialization",
-              "source": "crates/pumpkin-core/src/entity/passive/zombie_nautilus.rs",
-              "line": 65
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "mannequin",
@@ -2815,20 +2763,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "MannequinEntity implementation",
-              "source": "crates/pumpkin-core/src/entity/decoration/mannequin.rs",
-              "line": 70
-            },
-            {
-              "label": "Entity factory wiring",
-              "source": "crates/pumpkin-core/src/entity/type.rs",
-              "line": 251
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "villager",
@@ -2850,15 +2789,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/villager/mod.rs",
-              "line": 58
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/villager/mod.rs"
+            ]
+          }
         },
         {
           "id": "wandering_trader",
@@ -2894,7 +2829,8 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-world/src/world_info/anvil.rs"
+              "crates/pumpkin-world/src/world_info/anvil.rs",
+              "crates/pumpkin-world/src/world_info/data_files.rs"
             ]
           }
         },
@@ -2954,20 +2890,12 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "DragonFireballEntity::on_hit spawns dragon breath cloud",
-              "source": "crates/pumpkin-core/src/entity/projectile/dragon_fireball.rs",
-              "line": 105
-            },
-            {
-              "label": "Entity factory wiring",
-              "source": "crates/pumpkin-core/src/entity/type.rs",
-              "line": 301
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/projectile/dragon_fireball.rs",
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "egg",
@@ -4328,7 +4256,8 @@
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/entity/ominous_item_spawner.rs"
+              "crates/pumpkin-core/src/entity/ominous_item_spawner.rs",
+              "crates/pumpkin-core/src/entity/type.rs"
             ]
           }
         },
@@ -8287,25 +8216,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "dispense_boat",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
-              "line": 525
-            },
-            {
-              "label": "dispense_bone_meal, dispense_brush, and dispense_chest",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
-              "line": 931
-            },
-            {
-              "label": "DispenserBlockEntity",
-              "source": "crates/pumpkin-core/src/block/entities/dispenser.rs",
-              "line": 1
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs"
+            ]
+          }
         },
         {
           "id": "redstone-dropper",
@@ -8697,7 +8612,7 @@
             {
               "number": 4487,
               "title": "[Vanilla Parity 26.3] Missing and outdated mechanics in `ArrowEntity` (`arrow.rs`)",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3489,
