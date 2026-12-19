@@ -1,7 +1,7 @@
 {
   "version": "26.4-26.70",
-  "commit": "7e0ed4779940e208aa300d0c9a6b10dba6ee0253",
-  "updated": "2026-12-17",
+  "commit": "0849ff904b75ed051e36e12544c831a84ccdf825",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "entities",
@@ -4394,7 +4394,7 @@
             {
               "number": 3888,
               "title": "Taking damage/getting killed while sleeping doesn't wake the player up",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 3581,
@@ -4421,15 +4421,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Wake sleeping villager on occupied bed interaction",
-              "source": "crates/pumpkin-core/src/block/blocks/bed.rs",
-              "line": 283
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/bed.rs"
+            ]
+          }
         },
         {
           "id": "beehive",
@@ -7364,7 +7360,7 @@
             {
               "number": 3065,
               "title": "Eyeblossom state changes send malformed Trail particle data and disconnect 26.2 clients",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -7967,39 +7963,6 @@
           }
         },
         {
-          "id": "redstone-rails-activator_rail",
-          "name": "Activator Rail",
-          "group": "Redstone",
-          "status": "done",
-          "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/activator_rail.rs",
-          "ids": [
-            "minecraft:activator_rail"
-          ],
-          "note": "Implements rail placement, curve/slope shaping, waterlogging, and vanilla 8-rail power propagation.",
-          "items": [
-            {
-              "text": "Connected-rail power propagation and neighbour updates",
-              "done": true
-            },
-            {
-              "text": "Vanilla rail power-extension boundary",
-              "done": true
-            }
-          ],
-          "review": {
-            "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
-            "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/activator_rail.rs",
-              "line": 41
-            }
-          ]
-        },
-        {
           "id": "redstone-bell",
           "name": "Bell",
           "group": "Redstone",
@@ -8303,9 +8266,6 @@
           "group": "Redstone",
           "status": "done",
           "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/powered_rail.rs",
-          "ids": [
-            "minecraft:powered_rail"
-          ],
           "note": "Implements rail placement, curve/slope shaping, waterlogging, and vanilla 8-rail power propagation.",
           "items": [
             {
@@ -8320,15 +8280,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/powered_rail.rs",
-              "line": 41
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/redstone/rails/powered_rail.rs"
+            ]
+          }
         },
         {
           "id": "redstone-pressure_plate-plate",
@@ -9718,7 +9674,8 @@
             "current": false,
             "changedFiles": [
               "crates/pumpkin-core/src/entity/player.rs",
-              "crates/pumpkin-core/src/entity/mod.rs"
+              "crates/pumpkin-core/src/entity/mod.rs",
+              "crates/pumpkin-core/src/net/java/play/player_command.rs"
             ]
           }
         },
