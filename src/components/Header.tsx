@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { languages, languageTag, useI18n, type Lang } from "../i18n";
+import { languages, languageCode, languageTag, useI18n, type Lang } from "../i18n";
 import { rich } from "../i18n/rich";
 import { GITHUB_URL, MARKET_URL } from "../links";
 import { withBase } from "../lib/url";
 import { getMenuPanels, type MenuPanel } from "./menu";
-import { ChevronDownIcon, CloseIcon, ExternalIcon, GitHubIcon, GlobeIcon, MenuIcon } from "./icons";
+import { ChevronDownIcon, CloseIcon, ExternalIcon, GitHubIcon, GlobeIcon, HeartIcon, MenuIcon } from "./icons";
 
 const DESKTOP_QUERY = "(min-width: 60rem)";
 const CLOSE_DELAY_MS = 120;
@@ -37,7 +37,12 @@ function Panel({ panel, open }: { panel: MenuPanel; open: boolean }) {
                   href={withBase(link.href)}
                   className={`group/link block ${column.compact ? "py-1.5" : "py-2"} px-3 text-[0.95rem] leading-snug font-bold text-fg hover:bg-pumpkin hover:text-black focus-visible:bg-pumpkin focus-visible:text-black focus-visible:outline-none`}
                 >
-                  {link.label}
+                  {link.Icon ? (
+                    <span className="flex items-center gap-2">
+                      <link.Icon className="size-4 shrink-0" />
+                      {link.label}
+                    </span>
+                  ) : link.label}
                   {link.hint && (
                     <small className="mt-0.5 block text-[0.8rem] font-medium text-muted group-hover/link:text-black group-focus-visible/link:text-black">
                       {link.hint}
@@ -84,7 +89,7 @@ function LanguageSwitcher() {
       <div
         role="radiogroup"
         aria-label={t.nav.language}
-        className="grid w-full grid-cols-4 border-2 border-white/15 nav:hidden"
+        className="grid w-full grid-cols-4 gap-0.5 border-2 border-white/15 bg-white/15 nav:hidden"
       >
         {(Object.keys(languages) as Lang[]).map((code) => (
           <button
@@ -95,11 +100,11 @@ function LanguageSwitcher() {
             title={languages[code]}
             aria-checked={code === lang}
             onClick={() => setLang(code)}
-            className={`cursor-pointer border-white/15 py-2.5 text-sm font-bold uppercase not-last:border-r-2 ${
-              code === lang ? "bg-pumpkin text-black" : "text-muted hover:text-fg"
+            className={`cursor-pointer py-2.5 text-sm font-bold uppercase ${
+              code === lang ? "bg-pumpkin text-black" : "bg-surface text-muted hover:text-fg"
             }`}
           >
-            {code.split("_")[0]}
+            {languageCode(code)}
           </button>
         ))}
       </div>
@@ -113,15 +118,15 @@ function LanguageSwitcher() {
         className={`${squareButton} cursor-pointer gap-1.5 px-2.5 text-[0.85rem] font-bold uppercase`}
       >
         <GlobeIcon className="size-4" />
-        {lang.split("_")[0]}
+        {languageCode(lang)}
       </button>
       {open && (
         <ul
           role="menu"
-          className="absolute top-full right-0 z-30 mt-2 min-w-40 border-3 border-pumpkin bg-surface brutal-4"
+          className="absolute top-full right-0 z-30 mt-2 grid w-max grid-cols-2 border-3 border-pumpkin bg-surface brutal-4"
         >
           {(Object.keys(languages) as Lang[]).map((code) => (
-            <li key={code} role="none">
+            <li key={code} role="none" className="border-b border-white/10 odd:border-r">
               <button
                 type="button"
                 role="menuitemradio"
@@ -130,9 +135,9 @@ function LanguageSwitcher() {
                   setLang(code);
                   setOpen(false);
                 }}
-                className={`block w-full cursor-pointer border-b border-white/10 px-4 py-2.5 text-left text-[0.9rem] font-semibold last:border-b-0 hover:bg-pumpkin hover:text-black ${code === lang ? "bg-pumpkin text-black" : "text-fg"}`}
+                className={`block w-full cursor-pointer px-4 py-2.5 text-left text-[0.9rem] font-semibold whitespace-nowrap hover:bg-pumpkin hover:text-black ${code === lang ? "bg-pumpkin text-black" : "text-fg"}`}
               >
-                {languages[code]} ({code.split("_")[0].toUpperCase()})
+                {languages[code]} ({languageCode(code)})
               </button>
             </li>
           ))}
@@ -252,6 +257,15 @@ export function Header() {
 
           <div className="flex w-full flex-wrap items-center justify-center gap-2 pt-4 pb-1 nav:ml-auto nav:w-auto nav:p-0">
             <LanguageSwitcher />
+            <a
+              href={withBase("/sponsor/")}
+              aria-label={t.nav.panels.community.sponsor.label}
+              title={t.nav.panels.community.sponsor.label}
+              className={`${squareButton} gap-1.5 px-3 text-[0.85rem] font-bold hover:text-pumpkin`}
+            >
+              <HeartIcon className="size-4 text-pumpkin" />
+              <span>{t.nav.panels.community.sponsor.label}</span>
+            </a>
             <a href={GITHUB_URL} aria-label="GitHub" className={`${squareButton} w-10.5`}>
               <GitHubIcon className="size-5" />
             </a>

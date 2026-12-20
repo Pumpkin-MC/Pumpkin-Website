@@ -4,7 +4,6 @@
     "docs": "Docs",
     "community": "Community",
     "market": "Market",
-
     "tracker": "Tracker",
     "download": "Download",
     "language": "Language",
@@ -97,9 +96,13 @@
       "community": {
         "talk": "Talk",
         "follow": "Follow along",
+        "matrix": {
+          "label": "Matrix",
+          "hint": "Primary chat, dev talk, announcements."
+        },
         "discord": {
           "label": "Discord",
-          "hint": "Help, dev chat, announcements."
+          "hint": "Alternatively, bridged with Matrix."
         },
         "x": {
           "label": "X",
@@ -168,8 +171,8 @@
         "rest": "Built in, no proxy in front, no plugin to install."
       },
       {
-        "big": "9 languages",
-        "lead": "Write plugins in Rust, Kotlin, Python, Go, C#, C, D, Zig or TypeScript.",
+        "big": "10 languages",
+        "lead": "Write plugins in Rust, Java, Kotlin, Python, Go, C#, C, D, Zig or TypeScript.",
         "rest": "One API underneath, pick the language you already know."
       },
       {
@@ -237,8 +240,8 @@
         }
       },
       "pluginLanguages": {
-        "feature": "Plugin API in 9 languages",
-        "detail": "Rust, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
+        "feature": "Plugin API in 10 languages",
+        "detail": "Rust, Java, Kotlin, Python, Go, C#, C, D, Zig, TypeScript.",
         "notes": {}
       },
       "configuration": {
@@ -272,6 +275,16 @@
     "title": "Write plugins in",
     "market": "Or install one from the Market"
   },
+  "homeSponsors": {
+    "eyebrow": "Open source · GPL-3.0",
+    "title": "Backed by the community.",
+    "body": "Pumpkin is free forever with no paid tier. Sponsorships fund core development, CI builds, and marketplace hosting.",
+    "cta": "Sponsor Pumpkin",
+    "more": "+{count} more",
+    "count": "{count} active sponsors",
+    "infraLabel": "Code signing",
+    "becomeCorporate": "Become a founding corporate sponsor"
+  },
   "tryIt": {
     "title": "Try it on a spare machine.",
     "body": "It's one file. Run it next to your current server, point a client at it, and see what works for your world before you commit.",
@@ -298,6 +311,12 @@
     "issuesAndPrs": "Issues and PRs",
     "issues": "Issues",
     "registered": "Registered",
+    "review": "Review",
+    "reviewState": {
+      "current": "verified",
+      "stale": "needs re-review"
+    },
+    "changedSinceReview": "changed:",
     "browseTitle": "Piece by <hl>piece</hl>",
     "browseDescription": "Pick a category, then narrow it down by status or search.",
     "category": "Category",
@@ -322,7 +341,7 @@
       "entities": {
         "label": "Entities",
         "unit": "entities",
-        "description": "All 160 entity types in the 26.3-26.51 registry, with source reviews where available. Registry presence alone does not establish behaviour parity."
+        "description": "All 162 entity types in the 26.4-26.70 registry, with source reviews where available. Registry presence alone does not establish behaviour parity."
       },
       "blocks": {
         "label": "Blocks",
@@ -543,6 +562,8 @@
         "area_effect_cloud": "Area Effect Cloud",
         "experience_orb": "Experience Orb",
         "falling_block": "Falling Block",
+        "frostbite": "Frostbite",
+        "ice_ball": "Ice Ball",
         "item": "Item",
         "lightning_bolt": "Lightning Bolt",
         "ominous_item_spawner": "Ominous Item Spawner",
@@ -604,7 +625,7 @@
         "hay": "Hay Bale",
         "honey": "Honey",
         "hopper": "Hopper",
-        "huge_mushroom": "Huge Mushroom",
+        "huge_mushroom": "Huge Mushroom Blocks",
         "ice": "Ice & Frosted Ice",
         "infested": "Infested Blocks",
         "iron_bars": "Iron Bars",
@@ -621,6 +642,7 @@
         "magma": "Magma",
         "mangrove_roots": "Mangrove Roots",
         "spawner": "Monster Spawner",
+        "bonemealable_feature_placer": "Moss & Pale Moss",
         "mud": "Mud",
         "nether_portal": "Nether Portal",
         "netherrack": "Netherrack",
@@ -643,6 +665,7 @@
         "sniffer_egg": "Sniffer Egg",
         "snow": "Snow",
         "soul_sand": "Soul Sand",
+        "speleothem": "Speleothem",
         "sponge": "Sponge",
         "stairs": "Stairs",
         "stonecutter": "Stonecutter",
@@ -798,6 +821,7 @@
         "glowing_ink_sac": "Glow Ink Sac",
         "goat_horn": "Goat Horn",
         "honeycomb": "Honeycomb",
+        "ice_ball": "Ice Ball",
         "ink_sac": "Ink Sac",
         "knowledge_book": "Knowledge Book",
         "lead": "Lead",
@@ -904,7 +928,146 @@
       "pluginList": "List loaded plugins.",
       "ticksPerSecond": "Ticks per second.",
       "timing": "Timing helper.",
-      "raidDebugging": "Raid debugging."
+      "raidDebugging": "Raid debugging.",
+      "blazeCombatAndMovement": "Implements fireball volley attacks, airborne descent damping, pathfinding maluses, water-avoiding wander, and MoveTowardsRestrictionGoal.",
+      "boggedShearingAndCombat": "Implements shearing for mushrooms via Shearable, difficulty-scaled bow attacks, and poison-tipped arrow payloads via get_arrow.",
+      "breezeBrainCombat": "Implements Brain-based Breeze combat with wind-charge shooting, long-jump, slide movement, pose management, and projectile deflection.",
+      "caveSpiderCombatAndNavigation": "Implements difficulty-scaled poison, daylight-gated targeting, armadillo avoidance, LeapAtTargetGoal, and wall-climber navigation.",
+      "creakingHeartAndGaze": "Implements heart binding, chunk tickets, gaze-driven freezing with continuous movement/attack gating, home distance limits, and teardown effects.",
+      "creeperExplosionCloud": "Explosion handling explicitly omits the area-effect cloud for active potion effects.",
+      "drownedCombatAndNavigation": "Implements ranged trident attacks, amphibious water/ground navigation switching, beach/water seeking goals, and zombie nautilus jockey spawning.",
+      "elderGuardianCombat": "Implements guardian beam combat, aquatic swimming, and periodic Mining Fatigue curse application to nearby players.",
+      "endermanCombatAndBlocks": "Implements stare provocation, teleportation, water/rain damage, sunlight avoidance, and block carrying with death drops.",
+      "endermiteGoalsAndLifetime": "Implements powder-snow climbing, melee/revenge/wander/look goals, and the 2400-tick despawn timer.",
+      "evokerSpellsAndMovement": "Implements fang/vex/wololo spells, raid movement, revenge targeting, and player/creaking avoidance.",
+      "guardianBeamAndSwimming": "Implements guardian beam attack goal, spike/thorns damage, aquatic navigation/swimming control, and target selection.",
+      "hoglinConversionAndRetreat": "Conversion and attack launch exist. The goal/runtime paths do not implement the repellent/retreat activities shown by the vanilla AI.",
+      "huskCombatAndConversion": "Implements difficulty-scaled Hunger on unarmed melee hits, submerged conversion to zombie, camel husk jockey spawning, and inherited zombie goals.",
+      "illusionerCombatAndSpells": "Implements fixed-interval bow combat, Mirror and Blindness spell goals, spell tick persistence, and raid/patrol integration.",
+      "parchedBowCombat": "Implements inherited skeleton bow combat and overrides get_arrow to apply Weakness to fired arrows.",
+      "phantomFlightAndSpawning": "Implements circling and swooping flight AI, cat avoidance, insomnia-based natural spawning, and size-scaled damage.",
+      "piglinBrainBehavior": "Implements Brain-based Piglin AI including bartering, gold admiration, guarded-block anger, crossbow/melee combat, hunting, dancing, and overworld zombification.",
+      "piglinBruteBrainBehavior": "Implements Brain-based Piglin Brute AI, golden axe equipment, home memory, retaliation, and overworld zombification.",
+      "pillagerCombatAndMovement": "Implements crossbow combat, raid movement, revenge targeting, and creaking avoidance.",
+      "ravagerCombatAndRoar": "Implements raid combat, strong knockback, shield-block stunning, roar state/knockback, and immobile attack/stun/roar gating.",
+      "silverfishInfestation": "Implements infesting stone blocks, waking nearby infested blocks on damage, and vanilla melee/movement behaviour.",
+      "skeletonCombatAndSpawning": "Implements difficulty-dependent bow attack intervals, equipment reassessment on weapon change, and vanilla skeleton combat/spawning.",
+      "spiderGoalsAndNavigation": "Implements daylight-gated targeting, armadillo avoidance, LeapAtTargetGoal, and wall-climber navigation with climbing metadata sync.",
+      "strayBowCombat": "Implements inherited skeleton bow combat and overrides get_arrow to apply Slowness to fired arrows.",
+      "sulfurCubeMovementAndBlocks": "Implements sulfur cube jumping movement, body rotation/hydration, block-consumption conversion, shearing, and elastic entity bouncing.",
+      "vexChargeAndFlight": "Implements charging attack, owner/bound origin tracking, limited life ticks, flapping cadence, and no-clip flight.",
+      "vindicatorRaidAndTargeting": "Implements raid movement, melee combat, revenge targeting, creaking avoidance, and Johnny-named all-mob targeting.",
+      "wardenCombat": "Emergence and direct melee exist. Vibration listening, sniffing, anger-based target selection and sonic-boom combat are absent.",
+      "witchPotionsAndRaids": "Implements splash potion combat, self-healing potion drinking, raid participation, and injured-raider healing target selection.",
+      "witherSkeletonCombat": "Applies the Wither effect on melee hits, shoots flaming arrows, and is immune to Wither.",
+      "zoglinBrainBehavior": "Implements Brain-based Zoglin AI attacking all non-creeper/non-zoglin living entities, baby scaling, knockback melee, and hoglin conversion.",
+      "zombieCombatAndReinforcements": "Implements zombie melee, spear usage, village movement, reinforcements, door breaking, baby +50% speed modifier, and 2.5x baby XP multiplier.",
+      "zombieVillagerCuring": "Implements villager profession/gossip/trade persistence, weakness + golden apple curing with iron bars/bed acceleration, and village movement.",
+      "zombifiedPiglinCombat": "Implements anger targeting, group alerts, spear-use combat, and baby/jockey spawning.",
+      "witherSummoningAndCombat": "Implements Wither summoning, invulnerability countdown and explosion, three-head targeting, black/blue wither skulls, half-health armor, flight, and boss bar.",
+      "armadilloBrainBehavior": "Implements armadillo Brain AI, threat-proximity rolling/unrolling, periodic scute shedding, brushing, and breeding.",
+      "axolotlBrainBehavior": "Implements axolotl Brain AI, amphibious navigation, play-dead on damage, bucket pickup, and regeneration support.",
+      "batRoostAndFlight": "Implements roosting, hanging state transitions, erratic flight movement, and cave spawn rules.",
+      "beeCombatAndPollination": "Implements anger/sting combat, flower pollination, crop growth, and beehive/bee-nest entry and occupancy lifecycle.",
+      "camelRidingAndBreeding": "Implements two-rider mounting, sitting/standing pose transitions, dash cooldown/launch, and cactus breeding.",
+      "camelHuskVariant": "Shares the camel implementation with husk variant handling and riding.",
+      "catTamingAndHunting": "Implements ocelot-style sneaking/taming, sitting, bed/chest/owner relaxation goals, leap/melee prey attacks, and morning gifts.",
+      "copperGolemBehavior": "Implements copper golem Brain AI, chest-to-chest item sorting/transport, oxidation weathering, shearing/waxing, and statue conversion.",
+      "dolphinBehavior": "Implements water navigation, air-supply breathing goal, treasure leading, swimming-with-player Dolphin's Grace, and item play.",
+      "donkeyBehavior": "Implements taming/temper progression, saddle riding, chest inventory attachment, and breeding.",
+      "foxBehavior": "Implements stalking, crouching, pouncing, breeding/trust, defending trusted players, shelter seeking, daytime sleeping, powder-snow checks, and berry foraging.",
+      "frogBehavior": "Implements frog Brain AI, long-jump/swim/walk movement, tongue attacks with froglight drops, and frogspawn breeding.",
+      "goatBehavior": "Implements Brain-based ramming and long-jump activities, horn drops, screaming variants, and milking into a milk bucket.",
+      "happyGhastBehavior": "Implements Brain-based adult and ghastling AI, harness equipping, multi-passenger flying control, and vanilla follow/wander behaviour.",
+      "horseBehavior": "Implements taming/temper progression, saddle riding, jump charging, coat/marking variants, and breeding.",
+      "ironGolemBehavior": "Implements village patrol/return goals, village defense targeting, high-knockback melee, crackiness stages, and iron-ingot repair.",
+      "llamaBehavior": "Implements spit ranged combat, caravan following, carpet decoration, and tiered chest inventory.",
+      "muleBehavior": "Implements taming/temper progression, saddle riding, and chest inventory attachment.",
+      "nautilusBehavior": "Implements Brain-based underwater AI, smooth swimming controls, temptation, dashing, riding, and passenger effects.",
+      "ocelotBehavior": "Implements fish-trusting interaction, panic/avoidance, and leap/ocelot melee attacks against prey.",
+      "pandaBehavior": "Implements panda gene inheritance, bamboo-gated breeding, eating held items, rolling, sneezing, lying on back, and custom move control.",
+      "parrotBehavior": "Implements taming, cookie poisoning, flying navigation, mob sound imitation, and shoulder perching.",
+      "polarBearBehavior": "Implements warning standing state, melee combat, and cub-protection player targeting.",
+      "rabbitBehavior": "Implements hop move/jump controls, carrot crop raiding, variant handling, and killer bunny melee combat.",
+      "skeletonHorseBehavior": "Implements skeleton trap spawning, underwater riding, and horse movement.",
+      "snifferBehavior": "Implements sniffer Brain AI, autonomous sniffing/searching/digging cycle with loot table seed drops, explored positions, and breeding.",
+      "striderBehavior": "Implements lava-walking, shivering/suffocating cold state, saddle/warped-fungus riding and boosting, breeding, and jockey spawning.",
+      "tadpoleBehavior": "Implements water navigation, tadpole Brain AI, bucket pickup, and growth into biome-specific frog variants.",
+      "traderLlamaBehavior": "Implements spit ranged combat, caravan following, and wandering-trader defense targeting.",
+      "turtleBehavior": "Implements home-beach egg laying, amphibious navigation and move control, seagrass breeding, and lightning bowl drops.",
+      "wolfBehavior": "Implements taming, sitting, collar dyeing, pack retaliation, leap-at-target combat, and prey/skeleton interactions.",
+      "zombieHorseBehavior": "Implements riding, horse movement, and undead attributes.",
+      "zombieNautilusBehavior": "Implements Brain-based autonomous underwater movement and combat AI, temptation, dashing, riding, variants, daylight burning, and NBT persistence.",
+      "mannequinBehavior": "Implements player profile, skin layers, main hand, immovable state, poses, custom/default descriptions, implicit components, and NBT persistence.",
+      "villagerBehavior": "Implements villager Brain schedules, POI job-site claiming, profession leveling/trading, sleep, gossip, breeding, and iron golem summoning.",
+      "wanderingTraderBehavior": "Implements world spawning with trader llamas, trade offers, night invisibility/milk potion drinking, and wander goals.",
+      "dragonFireballBehavior": "Implements dragon fireball flight, deflection, impact splash particles, and dragon breath AreaEffectCloud spawning.",
+      "experienceBottleBehavior": "Implements thrown bottle projectile physics, splash particles, and experience orb spawning on impact.",
+      "fishingBobberBehavior": "Implements cast physics, entity hooking, water bite timer, and fishing loot table evaluation with luck/enchantment bonuses.",
+      "boatBehavior": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
+      "chestBoatBehavior": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
+      "commandBlockMinecartBehavior": "Implements dedicated CommandBlockMinecart with command/output storage, NBT persistence, editor packet updates, and activator-rail execution with cooldown.",
+      "spawnerMinecartBehavior": "Implements dedicated SpawnerMinecart with mob-spawner parameters, NBT persistence, delay countdown, and entity spawning ticks.",
+      "armorStandDamage": "Break handling explicitly omits equipment drops. Igniting/burning armor-stand damage tags are also not implemented.",
+      "cushionBehavior": "Sitting, color sync, break particles, and fire destruction are implemented, but dismounting still does not play the vanilla get-up sound.",
+      "leashKnotBehavior": "Registered in the entity factory with knot attachment, leash transfer, and break handling.",
+      "paintingSupport": "Painting drops are implemented. The remaining difference is that no hanging-entity tick checks wall support after placement.",
+      "itemBehavior": "Implements item stack merging, pickup delay, age despawning, and fluid buoyancy.",
+      "ominousItemSpawnerBehavior": "Implements countdown timer, tracked item sync, downward projectile and item spawning, NBT persistence, and explosion/fluid immunity.",
+      "beaconBehavior": "Pyramid level validation, periodic effect application, and GUI handling exist in BeaconBlockEntity, but BeaconBlock omits placed/broken block entity lifecycle hooks and beam occlusion checks.",
+      "bedBehavior": "Implements sleeping, occupied-bed checks, stand-up placement, and waking sleeping villagers when a player interacts with an occupied bed.",
+      "beehiveBehavior": "Implements honey level harvesting, shearing, bee occupancy storage, nectar timers, and ticking bee release.",
+      "campfireBehavior": "Implements cooking, smoke/signal states, extinguishing, entity fire damage, and ignition by burning projectiles.",
+      "chestBehavior": "Implements single/double chest inventory, trapped chest redstone output, and top obstruction checks including sitting cats.",
+      "chiseledBookshelfBehavior": "Implements book storage, slot-targeted insertion/removal, comparator output, sounds, and Used item statistic tracking.",
+      "conduitBehavior": "Implements prismarine frame validation, activation state, Conduit Power aura, and hostile mob attacks.",
+      "creakingHeartBehavior": "Implements Uprooted/Dormant/Awake state transitions, ticking CreakingHeartBlockEntity, Creaking spawning/linking, and resin clump spreading.",
+      "dirtPathBehavior": "Obstructed scheduled conversion to dirt and the fence-gate exception are implemented. Entity upward displacement on dirt conversion remains a TODO.",
+      "dragonEggBehavior": "Implements gravity falling and interaction/attack teleportation within world bounds.",
+      "driedGhastBehavior": "Implements waterlogged hydration stages, ambient sounds/particles, and happy ghastling spawning.",
+      "enderChestBehavior": "Implements personal ender chest inventory, lid sync, obstruction checks, and angering nearby piglins when opened.",
+      "farmlandBehavior": "Water fluid hydration, rain hydration, crop check, fence-gate exception, and trampling are implemented. Entity upward displacement on dirt conversion remains a TODO.",
+      "frogspawnBehavior": "Implements water-surface placement, scheduled hatching into 2-5 tadpoles, and entity fall breaking.",
+      "mushroomBlockBehavior": "Implements directional pore face updates, rotation, and mirroring for mushroom blocks and stems.",
+      "infestedBehavior": "Implements Silk Touch / block_drops checks and spawns a full SilverfishEntity with merge animation on break.",
+      "jukeboxBehavior": "Implements disc playback, ejection, redstone/comparator output, statistics, and BlockChange game events on insertion and stop.",
+      "lodestoneCompassBinding": "Compass binding via LodestoneTrackerImpl is implemented in CompassItem::use_on_block.",
+      "mossBoneMeal": "Implements bone meal vegetation patch generation for moss and pale moss blocks.",
+      "noteBlockBehavior": "Implements instrument selection from below block, note cycling, redstone trigger, and mob head sound playback.",
+      "potentSulfurBehavior": "Implements dry/wet/dormant/erupting/continuous states and geyser block entity ticking.",
+      "shulkerBoxBehavior": "Inventory, placement, comparator output, blocked-lid checks, and closing-animation open blocking are implemented. Container open/close game event emissions remain TODO.",
+      "structureBlockBehavior": "Implements structure block configuration, update packets, corner detection, and redstone/action-triggered structure capture, save, and placement.",
+      "vaultBehavior": "Key validation, state transitions, and configured loot table rolling are implemented. VaultBlockEntity still has no tick state machine and rewarded_players is not persisted to NBT.",
+      "fireBehavior": "Implements fire spread, burnout, rain extinguishing, and environment-attribute driven increased fire burnout.",
+      "sculkCatalystBehavior": "Placement state and scheduled-tick bloom reset are implemented. Death listener and sculk-spreading block entity remain unimplemented.",
+      "sculkShriekerBehavior": "Direct player stepping, warning levels, Darkness application, and Warden spawning are implemented, but world game events do not dispatch vibrations to shriekers.",
+      "pistonHeadBehavior": "Implements base validation, survival/creative break propagation, and neighbor state updates.",
+      "pistonBehavior": "Implements extension, sticky retraction, piston spitting, slime/honey entity pushing/dragging, game events, and moving-piston NBT persistence of pushed_block_state.",
+      "bigDripleafBehavior": "Implements entity tilt scheduling, projectile hit tilting, redstone lock, bone meal growth, and waterlogging.",
+      "lilyPadBehavior": "Implements water/ice placement support and boat/raft collision breaking.",
+      "paleHangingMossBehavior": "Implements hanging support checks, tip state propagation, and bone meal column extension.",
+      "gourdStemBehavior": "Implements light-gated random-tick growth, gourd fruit placement, and bone meal.",
+      "seaPickleBehavior": "Implements cluster placement, waterlogged state, and coral-top bone meal spread.",
+      "sugarCaneBehavior": "Implements adjacent water/frosted-ice support checks and random-tick vertical growth.",
+      "activatorRailBehavior": "Implements rail placement, curve/slope shaping, waterlogging, and vanilla 8-rail power propagation.",
+      "bellBehavior": "Implements directional ringing, synced block events, and BlockChange game event emission.",
+      "daylightDetectorBehavior": "Implements sky-light signal calculation, inverted mode toggling, and scheduled updates.",
+      "dispenserBehavior": "Implements projectiles, buckets, fire charges, flint and steel, shears, saddles, TNT, shulker boxes, armor, boats, bone meal, chest-on-equine, and armadillo brush dispensing.",
+      "sculkSensorBehavior": "Implements redstone signal output, calibrated directional filtering, phase cooldown ticks, occlusion checks, and World::post_game_event vibration dispatch.",
+      "tripwireBehavior": "Entity detection, hook updates, spectator filtering, and Shear game event emission are implemented. Shears durability deduction and trap-avoiding entity filtering remain TODOs.",
+      "tripwireHookBehavior": "Implements string line pairing, redstone signal output, and attach/detach/activate/deactivate game events.",
+      "fishingRodBehavior": "Implements bobber casting, retrieval, hooked entity pulling, and fishing loot table rolls.",
+      "maceBehavior": "Implements piecewise smash damage scaling, Density and Breach enchantment hooks, AoE knockback, fall-reset impulse context, and landing particles.",
+      "compassBehavior": "Implements lodestone binding on right-click and inventory tick validation that clears the tracked target when the lodestone block is removed.",
+      "elytraBehavior": "Implements equip behavior, glide initiation validation, and flight durability wear.",
+      "goatHornBehavior": "Implements instrument sound playback, active hand state, InstrumentPlay game event emission, Used statistic tracking, and cooldown enforcement.",
+      "nameTagBehavior": "Applies custom names to living entities and sets mob persistence.",
+      "computeCommand": "Implements /compute number-provider evaluation command.",
+      "perfCommand": "Implements /perf start and stop profiling metrics capture command.",
+      "posteffectCommand": "Implements /posteffect add, remove, and list shader commands.",
+      "swingCommand": "Implements /swing arm animation command for target entities.",
+      "sculkComponents": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, redstone output, and cooldown ticks are implemented. Sculk shriekers still only trigger from direct stepping rather than vibration dispatch.",
+      "pistonRedstone": "Extension, sticky retraction, piston spitting, slime/honey entity pushing/dragging, game events, and moving-piston NBT persistence are implemented. Piston head removal still omits breaking player context."
     },
     "items": {
       "fireballShooting": "Fireball shooting",
@@ -944,7 +1107,916 @@
       "structureSettings": "Settings screen and NBT persistence",
       "structureExecution": "Structure capture/save/load execution",
       "pistonBaseRemoval": "Remove an extended piston base when its head is broken",
-      "pistonBreakingPlayer": "Pass the breaking player through to base removal"
+      "pistonBreakingPlayer": "Pass the breaking player through to base removal",
+      "blazeFireballAttack": "Fireball attacks, player targeting and airborne descent damping",
+      "blazeReturnHome": "Return towards a restricted/home area (`MoveTowardsRestrictionGoal`)",
+      "skeletonInheritedBow": "Inherited skeleton bow attack and equipment",
+      "boggedShearing": "Shearing interaction (`minecraft:shearing/bogged`)",
+      "boggedPoisonArrow": "Poison-tipped arrow payload",
+      "breezeMovement": "Basic movement and player targeting",
+      "breezeWindChargeCombat": "Wind-charge combat, jumping, sliding, and projectile deflection",
+      "caveSpiderPoison": "Difficulty-scaled poison on melee hit and `SpiderTargetGoal`",
+      "spiderAvoidArmadillos": "`AvoidEntityGoal` for armadillos",
+      "spiderLeapAndClimb": "`LeapAtTargetGoal` and wall-climber navigation",
+      "creakingHeartBinding": "Heart binding, gaze detection, and teardown effects",
+      "creakingFrozenState": "Continuous frozen-state movement and attack gating",
+      "creeperExplosion": "Fuse, ignition, charged state and explosion",
+      "creeperPotionCloud": "Spawn a potion-effect cloud after exploding",
+      "drownedInheritedMelee": "Inherited zombie melee and targeting",
+      "drownedTrident": "Trident attacks and underwater-specific movement",
+      "elderGuardianBeam": "Beam attack goal and aquatic swimming",
+      "elderGuardianMiningFatigue": "Periodic Mining Fatigue curse application",
+      "endermanChase": "Stare/player chase, anger reset and validated teleportation",
+      "endermanBlockDrop": "Sunlight avoidance and dropping the carried block on death",
+      "endermiteLifetime": "Melee, player targeting and lifetime persistence",
+      "endermiteDespawn": "Powder-snow escape, revenge targeting and persistence-aware lifetime",
+      "evokerSpellGoals": "Fang/summon/wololo spell goals and raid movement",
+      "evokerAvoidAndRetaliate": "Avoid nearby players and retaliate against attackers",
+      "guardianBeamAttack": "Beam attack goal (`GuardianAttackGoal`) and synced target ID",
+      "guardianMovement": "Aquatic movement, walk target valuation, and combat retaliation",
+      "hoglinLaunch": "Melee launch and conversion to zoglin",
+      "hoglinRetreat": "Repellent avoidance and retreat behaviour",
+      "huskInheritedBehavior": "Inherited zombie behaviour and baby/NBT handling",
+      "huskHunger": "Hunger on attacks and submerged conversion to zombie",
+      "illusionerRaid": "Raid movement and ally checks",
+      "illusionerSpells": "Ranged bow combat and Mirror/Blindness spell casting",
+      "parchedWeaknessArrow": "Weakness-tipped arrow payload",
+      "phantomLook": "Look behaviour and zero gravity",
+      "phantomSwoop": "Circling flight and sweeping attacks",
+      "piglinCombat": "Crossbow/melee combat, baby state, and overworld zombification",
+      "piglinBartering": "Bartering, gold admiration, guarded-block anger, and Brain activities",
+      "piglinBruteCombat": "Golden axe combat, retaliation, and home position memory",
+      "piglinBruteZombification": "Overworld zombification and Brain activities",
+      "pillagerCrossbow": "Crossbow charging/shooting, patrol and raid movement",
+      "pillagerAvoidAndRetaliate": "Avoid creaking entities and retaliate against attackers",
+      "ravagerRaid": "Raid movement and melee combat",
+      "ravagerStun": "Stun, roar, and shield-block handlers",
+      "silverfishMelee": "Melee combat and walk target valuation",
+      "silverfishBurrow": "Burrowing into stone and waking friends in infested blocks",
+      "skeletonBowInterval": "Difficulty-dependent bow attack interval and equipment reassessment",
+      "skeletonWeaponSwitch": "Melee/ranged weapon switching and daylight burning",
+      "spiderDaylightTargeting": "Daylight-neutral targeting (`SpiderTargetGoal`)",
+      "straySlownessArrow": "Slowness-tipped arrow payload",
+      "sulfurCubeBounce": "Jumping movement, hydration, and elastic bouncing",
+      "sulfurCubeShearing": "Block consumption, body item storage, and shearing",
+      "vexCharge": "Charging attack and no-clip flight",
+      "vexLifetime": "Owner/bound origin tracking, limited life, and flapping cadence",
+      "vindicatorRaid": "Raid movement, melee combat, and creaking avoidance",
+      "vindicatorJohnny": "Johnny-named all-mob targeting (`JohnnyAttackGoal`)",
+      "wardenEmergence": "Emergence, darkness, melee and direct player targeting",
+      "wardenSonicBoom": "Vibration/anger-driven targeting, sniffing and sonic boom",
+      "witchPotionAttack": "Splash potion throwing and self-healing potions",
+      "witchHealing": "Injured-raider healing target selection and cooldown",
+      "witherSkeletonEquipment": "Inherited skeleton movement and shared equipment spawning",
+      "witherSkeletonWither": "Apply Wither after a successful melee attack",
+      "zoglinKnockback": "Melee knockback attack and baby state",
+      "zoglinTargeting": "Brain-based all-mob target selection",
+      "zombieAttack": "Zombie attack, sun burn, water conversion, and 2.5x baby XP reward",
+      "zombieBabySpeed": "Baby +50% speed attribute modifier",
+      "zombieVillagerConversion": "Villager data, curing and conversion acceleration",
+      "zombieVillagerMovement": "Movement through villages",
+      "zombifiedPiglinAnger": "Anger targeting, universal reset, revenge and group alerts",
+      "zombifiedPiglinSpear": "Spear-specific attack behaviour",
+      "witherSummoning": "Summoning structure, invulnerability countdown, and boss bar",
+      "witherSkulls": "Three-head targeting, black/blue skulls, flight, and half-health armor",
+      "allayDuplication": "Duplication and dancing state",
+      "allayItemDelivery": "Item collection and delivery",
+      "allayNoteBlock": "Note block following",
+      "allayBrain": "Brain migration",
+      "armadilloScutes": "Scute shedding, brushing, and breeding",
+      "armadilloRolling": "Trigger rolling from nearby threats",
+      "axolotlBucket": "Variants, breeding, and bucket interaction",
+      "axolotlPlayDead": "Water navigation and trigger playing dead on damage",
+      "batSteering": "Roosting, airborne steering, wakeup and sound handling",
+      "batNoAI": "Honour NoAI for flying/roosting AI",
+      "beeSting": "Anger, sting combat, and flight movement",
+      "beeHive": "Hive entry/exit, pollination and crop growth",
+      "camelSaddle": "Breed/tempt goals and saddle/dash state",
+      "camelPose": "Sitting/standing transitions and pose timing",
+      "catTaming": "Taming, breeding, owner following and prey selection",
+      "catHunting": "Sit/lie-on-block behaviour, leaping and executing prey attacks",
+      "fishBucket": "Bucket pickup",
+      "aquaticNavigation": "Water-bound navigation",
+      "fishPanicAndAvoidance": "`PanicGoal` and `AvoidEntityGoal`",
+      "fishSwimming": "`FishSwimGoal`",
+      "fishSchooling": "`FollowFlockLeaderGoal` schooling",
+      "copperGolemStates": "Copper golem states, waxing, scraping, and statue conversion",
+      "copperGolemSorting": "Chest-to-chest item sorting and oxidation ticking",
+      "dolphinCombat": "Food interaction, melee and revenge",
+      "dolphinActivities": "Air seeking, fish-guided treasure search and item play",
+      "packAnimalMounting": "Mounting, saddle/chest flags and feeding",
+      "packAnimalTaming": "Untamed-riding taming cycle, chest inventory and ridden movement control",
+      "foxHuntingAndTrust": "Stalking, crouching, pouncing, breeding/trust, and defending trusted players",
+      "foxShelterAndForaging": "Shelter seeking, sleeping, powder-snow awareness, and berry foraging",
+      "frogVariants": "Variants, feeding and generic movement",
+      "frogAttacksAndBreeding": "Tongue attack, breeding/egg laying and frog-specific jumping",
+      "glowSquidSpawning": "Deep water spawn rules",
+      "squidRandomMovement": "`SquidRandomMovementGoal`",
+      "squidFleeing": "`SquidFleeGoal`",
+      "squidInkCloud": "Ink cloud",
+      "goatActivities": "Ramming and long-jump Brain activities (`goat/ai.rs`)",
+      "goatMilking": "Milking interaction returning `Item::MILK_BUCKET`",
+      "happyGhastLifecycle": "Adult/ghastling lifecycle and harness equipment",
+      "happyGhastFlight": "Brain-based AI and multi-passenger flying control",
+      "horseMounting": "Mounting, saddle state, feeding and breeding",
+      "horseTaming": "Untamed-riding taming cycle and ridden movement control",
+      "ironGolemCombat": "Melee, neutral anger, flower offering and attack animation",
+      "ironGolemVillageDefense": "Village-defence targeting",
+      "llamaCombatAndBreeding": "Spit attacks, taming/chest state, feeding and breeding",
+      "llamaCaravan": "Caravan following and functional chest inventory",
+      "nautilusRiding": "Riding, dashing, cooldowns, and passenger effects",
+      "nautilusSwimming": "Autonomous underwater Brain AI and smooth swimming controls",
+      "ocelotTargets": "Temptation, player avoidance, breeding and chicken targets",
+      "ocelotHunting": "Leap/prey attack execution and trusting interaction",
+      "pandaInheritance": "Panda genes, variants, and offspring inheritance",
+      "pandaActivities": "Gene-driven eating, rolling, sneezing and bamboo-gated breeding",
+      "parrotPoisoning": "Poisonous-food interaction and generic movement",
+      "parrotMovement": "Taming, owner following, shoulder landing and flying movement",
+      "polarBearCombat": "Adult fox targets, melee and neutral anger",
+      "polarBearCubDefense": "Protect nearby cubs from players",
+      "pufferfishPuffing": "`PufferfishPuffGoal`",
+      "rabbitBreeding": "Feeding, breeding, variants and avoidance",
+      "rabbitCropRaiding": "Crop raiding and rabbit hopping control",
+      "skeletonHorseState": "Mounting, saddle and age/NBT state",
+      "skeletonHorseTrap": "Skeleton trap activation and horse riding control",
+      "snifferState": "Sniffer states, breeding, and NBT persistence",
+      "snifferDigging": "Automatic sniff/search/dig cycle",
+      "squidSpawning": "Water spawn rules",
+      "striderTemperature": "Lava-walking and cold shivering/suffocating state",
+      "striderRiding": "Saddle/warped-fungus riding, breeding, and spawn rules",
+      "tadpoleGrowth": "Food growth acceleration and generic water-finding",
+      "tadpoleSwimming": "Water-bound swimming and conversion into a frog",
+      "turtleEggState": "Feeding, breeding and egg state fields",
+      "turtleMigration": "Egg laying, home return and long-distance swimming",
+      "wolfTaming": "Taming, owner following/defence and neutral anger",
+      "wolfSittingAndLeaping": "Stay seated when ordered and leap attacks",
+      "zombieHorseMounting": "Mounting, saddle and sun-protection slot",
+      "zombieHorseMovement": "Horse riding control and vanilla horse-specific movement",
+      "zombieNautilusRiding": "Water-bound navigation, temptation, dashing, riding, variants, and daylight burning",
+      "zombieNautilusCombat": "Autonomous underwater Brain AI and combat",
+      "mannequinFactory": "Dedicated `MannequinEntity` wired in entity factory",
+      "mannequinAppearance": "Profile, layers, description, poses, and NBT persistence",
+      "villagerRoutine": "Trading, work/restock, sleep/wakeup and reputation/gossip",
+      "villagerSchedule": "Breeding and meeting/activity schedule parity",
+      "wanderingTraderActivities": "Trades, potion use, wandering and entity NBT",
+      "wanderingTraderSpawning": "Natural spawning, llama escort and active spawn-state persistence",
+      "dragonFireballFactory": "Dedicated `DragonFireballEntity` wired in entity factory",
+      "dragonFireballImpact": "Impact splash event and dragon breath cloud spawning",
+      "experienceBottleUse": "Consumption, throwing sound and experience creation",
+      "experienceBottleImpact": "Thrown bottle projectile and impact-triggered experience",
+      "fishingCastAndReel": "Casting, reeling and catch handling",
+      "fishingLoot": "Fishing loot tables and their luck/enchantment context",
+      "boatDamageAndPaddling": "Damage state and paddling",
+      "boatBuoyancy": "Vanilla water-status and buoyancy controller (`float_boat`)",
+      "chestBoatInventory": "Damage state, paddling, and 27-slot chest inventory",
+      "minecartMovement": "Shared rail movement and damage handling",
+      "commandBlockMinecartCommands": "Command storage, editing and activator-rail execution",
+      "spawnerMinecartSpawning": "Spawner state, delay and entity spawning",
+      "armorStandPlacement": "Placement/state and damage/break handling",
+      "armorStandDrops": "Equipment drops and fire-specific damage handling",
+      "cushionEffects": "Sitting sound, color persistence, break particles, and fire destruction",
+      "cushionDismount": "Vanilla get-up sound on dismount",
+      "leashKnotAttachment": "Fence interaction and leash attachment",
+      "leashKnotFactory": "Restore the specialised knot behaviour through the entity factory",
+      "paintingPlacement": "Placement fitting, variant metadata/NBT and break drops",
+      "paintingSupportChecks": "Periodic support validation and breaking after support removal",
+      "itemMerging": "Component-aware merging and stack limits",
+      "itemPickup": "Pickup delay and despawn handling",
+      "itemResistance": "Damage-type resistance and container-content spills",
+      "ominousItemSpawnerFactory": "Dedicated `OminousItemSpawnerEntity` wired in entity factory",
+      "ominousItemSpawnerCountdown": "Countdown ticking and item/projectile spawning",
+      "beaconBaseAndEffects": "Pyramid base validation, periodic effect application, and GUI screen",
+      "beaconLifecycleAndBeam": "Block placement/removal block entity wiring and sky beam occlusion checks",
+      "bedSleepAndRespawn": "Sleeping, respawn point, and occupied-bed checks",
+      "bedWakeVillager": "Waking a sleeping villager from an occupied bed",
+      "beehiveHarvest": "Honey level updates, shearing, and bottle harvesting",
+      "beehiveOccupancy": "Bee entry/release and ticking hive lifecycle",
+      "campfireCooking": "Placement, cooking inventory and collision damage",
+      "campfireProjectileIgnition": "Ignition from burning projectile impact",
+      "chestInventory": "Single/double inventory, opening and comparator output",
+      "chestCatObstruction": "Prevent opening with a sitting cat above",
+      "chiseledBookshelfSlots": "Slot-targeted book storage and comparator output",
+      "chiseledBookshelfStatistic": "Increment the used-block statistic on inserting a book",
+      "conduitWaterlogging": "Waterlogged placement and block-entity NBT",
+      "conduitActivation": "Frame activation, conduit-power application and hostile targeting",
+      "creakingHeartLogs": "Flanking Pale Oak log detection and state transitions",
+      "creakingHeartSpawning": "Ticking block entity, Creaking spawning/linking, and resin spreading",
+      "dirtPathConversion": "Scheduled dirt conversion and fence-gate support check",
+      "dirtConversionPush": "Push entities up when converting to dirt",
+      "dragonEggFalling": "Delayed falling after placement and neighbour changes",
+      "dragonEggTeleport": "Teleport interaction",
+      "driedGhastStates": "Block behaviour and state transitions",
+      "enderChestInventory": "Personal inventory and lid animation",
+      "enderChestPiglinAnger": "Guarded-block interaction angering nearby piglins",
+      "farmlandHydration": "Water/rain hydration, crop detection, fence-gate check, and trampling",
+      "infestedDropChecks": "Silk Touch and `block_drops` game rule checks",
+      "infestedSilverfish": "Spawns `SilverfishEntity` via `from_type` with merge animation",
+      "jukeboxPlayback": "Disc playback, state updates, and comparator notifications",
+      "jukeboxInsertion": "`GameEvent::BlockChange` on disc insertion",
+      "lodestoneBindingSound": "Lodestone compass binding and sound",
+      "noteBlockMobHead": "Mob-head placement on the top face",
+      "noteBlockInstrument": "Instrument selection from neighbouring blocks",
+      "shulkerBoxOpening": "Inventory, placement, comparator output, blocked-lid checks, and closing-animation gating",
+      "shulkerBoxEvents": "Emit `CONTAINER_OPEN` / `CONTAINER_CLOSE` game events",
+      "structureBlockState": "Structure block modes, NBT state, and update packet",
+      "vaultRewards": "Key validation, state changes, sounds, and loot table rolls",
+      "vaultPersistence": "Vault tick cycle and `rewarded_players` NBT persistence",
+      "fireSpread": "Fire spread, flammability, and extinguishing",
+      "fireBurnout": "Environment-attribute driven increased fire burnout",
+      "sculkCatalystBloom": "Placement state and scheduled bloom reset",
+      "sculkCatalystSpread": "Death listener and sculk spread block entity",
+      "sculkShriekerActivation": "Step activation, warning levels, Darkness effect, and Warden summoning",
+      "sculkShriekerVibrations": "Vibration game-event listener activation",
+      "pistonMovement": "Extension, sticky retraction, piston spitting, and slime/honey entity pushing",
+      "pistonPushedBlockState": "Moving-piston NBT persistence of `pushed_block_state`",
+      "bigDripleafTilt": "Entity-triggered tilt, reset and redstone handling",
+      "bigDripleafProjectile": "Projectile-triggered tilt",
+      "lilyPadBoat": "Water/ice support and boat collision breakage",
+      "lilyPadRaft": "Fluid-state support and raft collision breakage",
+      "gourdStemGrowth": "Growth, fruit placement and bonemeal",
+      "gourdStemLight": "Light-level gating of random growth",
+      "seaPickleSpread": "Stacking, waterlogging and bonemeal spread",
+      "seaPickleSpreadRange": "Vanilla bonemeal spread footprint",
+      "sugarCaneGrowth": "Age-based growth, height limit and support updates",
+      "sugarCaneWater": "Fluid-aware adjacent water support",
+      "activatorRailPower": "Connected-rail power propagation and neighbour updates",
+      "activatorRailPowerLimit": "Vanilla rail power-extension boundary",
+      "bellRinging": "Interaction/projectile/redstone ringing",
+      "bellEvents": "Activation game events",
+      "daylightDetectorSignal": "Sky brightness and sun-angle signal calculation",
+      "daylightDetectorInversion": "Inverted mode and 0–15 clamping",
+      "daylightDetectorUpdates": "20-tick updates and neighbour notification",
+      "dispenserEquipment": "Projectiles, buckets, ignition, shears, TNT, shulkers, and armor",
+      "dispenserUtility": "Bone meal, boat, chest-on-equine, and brush dispensing",
+      "sculkSensorFiltering": "Redstone output, calibrated filtering, and cooldown ticks",
+      "sculkSensorVibrations": "Vibration dispatch from `World::post_game_event` with occlusion",
+      "tripwireDetection": "Entity detection, hook updates, spectator check, and `GameEvent::Shear`",
+      "tripwireShears": "Shears item durability and `canAvoidTraps` entity filter",
+      "tripwireHookAttachment": "Attachment, redstone output and transition sounds",
+      "tripwireHookEvents": "Activation/deactivation/attachment game events",
+      "maceSmash": "Smash classification, density bonus, sounds and fall reset",
+      "maceDamage": "Vanilla piecewise smash damage formula",
+      "compassBinding": "Lodestone binding on right-click (`LodestoneTrackerImpl`)",
+      "compassValidation": "Inventory tick verification of tracked lodestone block",
+      "elytraGliding": "Gliding flag, pose and movement statistics",
+      "elytraValidation": "Validate glide-capable equipment before starting flight",
+      "goatHornSound": "Instrument sound, active hand, and `InstrumentPlay` game event",
+      "goatHornCooldown": "Use cooldown enforcement",
+      "nameTagNaming": "Custom-name application and consumption",
+      "nameTagPersistence": "Make named mobs persistent",
+      "computeRegistration": "Registered `/compute` command with provider evaluation",
+      "perfRegistration": "Registered `/perf start|stop` command",
+      "posteffectRegistration": "Registered `/posteffect` command",
+      "swingRegistration": "Registered `/swing` command",
+      "sculkComponentsOutput": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, and redstone output",
+      "sculkComponentsShrieker": "Vibration dispatch to sculk shriekers",
+      "pistonRedstoneMovement": "Extension, sticky retraction, piston spitting, slime/honey pushing, and moving-piston NBT",
+      "pistonRedstoneRemoval": "Preserve breaking player context when removing piston base via head"
+    }
+  },
+  "download": {
+    "title": "Download Pumpkin",
+    "lede": "Self-contained executable. No Java required. Just download, run, and play.",
+    "pluginManager": "Looking for the plugin manager?",
+    "installPpm": "Install ppm (Pumpkin Package Manager) ↓",
+    "channel": "Release channel",
+    "channels": {
+      "stable": "Stable",
+      "nightly": "Nightly"
+    },
+    "nightlyWarning": "Nightly builds come straight from recent commits and skip the release process. Expect bugs and back up your world first.",
+    "generated": "Generated {date}.",
+    "detected": "Detected on this device",
+    "mostCommon": "Most common download",
+    "downloadFor": "Download for {system}",
+    "downloadNightlyFor": "Download nightly for {system}",
+    "allFiles": "All files",
+    "releaseNotes": "Release notes",
+    "nightlyRelease": "Nightly release page",
+    "olderVersions": "Older versions",
+    "allReleases": "All releases",
+    "releaseFiles": "Release files",
+    "system": "System",
+    "architecture": "Architecture",
+    "file": "File",
+    "download": "Download",
+    "thisDevice": "This device",
+    "downloadFile": "Download {file}",
+    "downloadNightlyFile": "Download nightly {file}",
+    "signing": "Releases are digitally signed using SignPath. Free code signing provided by <signpath>SignPath.io</signpath>, certificate by <foundation>SignPath Foundation</foundation>.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyInstall": "Copy install command",
+    "copiedInstall": "Copied install command",
+    "copyPpmInstall": "Copy ppm install command",
+    "copiedPpmInstall": "Copied ppm install command",
+    "installHint": "For macOS, Linux and other Unix-like systems. Installs into <code>./pumpkin-server</code>.",
+    "ppmInstallHint": "Runs <code>ppm self-install</code> to automatically install the binary to <code>~/.local/bin</code> (or <code>/usr/local/bin</code>).",
+    "ppm": {
+      "eyebrow": "Official Package Manager",
+      "title": "Pumpkin Package Manager (ppm)",
+      "github": "GitHub Repository",
+      "marketplace": "Marketplace",
+      "description": "<ppm>ppm</ppm> is the official CLI tool and package manager for Pumpkin Minecraft server plugins. Search and install WebAssembly plugins from the marketplace, keep them updated, or scaffold new plugin projects with an interactive wizard.",
+      "search": "Search marketplace plugins by keyword or category",
+      "install": "Download & install .wasm plugin into server",
+      "new": "Scaffold a new plugin in Rust, Python, Go, etc.",
+      "standalone": "Standalone binaries:",
+      "allReleases": "All ppm releases →"
+    },
+    "afterDownloading": "After downloading",
+    "steps": [
+      {
+        "title": "Download the file",
+        "body": "Grab the file for your system above, or use the install script on macOS and Linux. It's a single executable, there is no installer and no Java to set up."
+      },
+      {
+        "title": "Run it",
+        "body": "Double-click the executable, or start it from a terminal. Your server is running a few milliseconds later."
+      },
+      {
+        "title": "Connect",
+        "body": "Java Edition players join on port <code>25565</code>, Bedrock Edition players on port <code>19132</code>. Both can be in the same world."
+      },
+      {
+        "title": "Configure",
+        "body": "Check the <docs>configuration docs</docs> for every option, or ask on <matrix>Matrix</matrix> (or alternatively <discord>Discord</discord>) if something doesn't start."
+      },
+      {
+        "title": "Add plugins",
+        "body": "Manage WebAssembly plugins using the official package manager. Install with <ppm>ppm</ppm> or browse community creations on the <market>Marketplace</market>."
+      }
+    ],
+    "quickStart": "Quick start guide",
+    "matrixHelp": "Get help on Matrix",
+    "discordHelp": "Alternatively, Discord",
+    "sponsorTitle": "Pumpkin is 100% free & GPL-3.0.",
+    "sponsorBody": "Help fund faster vanilla parity, CI builds, and marketplace hosting.",
+    "sponsorCta": "Sponsor development",
+    "thankYouTitle": "Thanks for downloading Pumpkin!",
+    "thankYouBody": "If Pumpkin helps your server, consider sponsoring our monthly goal—or check out the <docs>Quick start guide</docs> while you set up.",
+    "terminal": {
+      "label": "Animated Pumpkin startup demo",
+      "running": "running",
+      "idle": "idle"
+    }
+  },
+  "developers": {
+    "hero": {
+      "overline": "No NMS. No reflection. No version-specific hacks.",
+      "title": "Build plugins without the pain",
+      "description": "Just clean, type-safe APIs. Write in the language you already use, and Pumpkin loads the result as a WebAssembly plugin.",
+      "docs": "Plugin docs",
+      "source": "Source on GitHub"
+    },
+    "picker": {
+      "title": "Pick your language",
+      "language": "Plugin language",
+      "firstStep": "First step of {count} in the {language} guide.",
+      "noGuide": "{language} has no written guide yet.",
+      "open": "Open the guide"
+    },
+    "comparison": {
+      "title": "Same feature, <hl>two APIs</hl>",
+      "description": "Send a welcome message, then ask for confirmation with a Java dialog or a Bedrock form. On Spigot that means reflection into NMS and a second plugin. On Pumpkin it's one branch.",
+      "api": "Choose an API",
+      "reflectionCalls": "{count} reflection calls",
+      "spigot": {
+        "badge": "Spigot + Reflection NMS + Geyser API (Java)",
+        "facts": [
+          "Needs the Geyser API",
+          "Breaks on version bumps"
+        ]
+      },
+      "pumpkin": {
+        "badge": "Pumpkin Native API (Rust)",
+        "facts": [
+          "No extra dependencies",
+          "Checked at compile time"
+        ]
+      }
+    },
+    "featuresTitle": "What the API gives you",
+    "features": [
+      {
+        "title": "Every player, one plugin",
+        "body": "Native Java + Bedrock support. Multi-version built in.",
+        "rest": "Write once, reach everyone."
+      },
+      {
+        "title": "Typed commands and events",
+        "body": "Register commands and hook typed plugin events",
+        "rest": "without reflection, NMS, or version-specific hacks."
+      },
+      {
+        "title": "Async by default",
+        "body": "Built on Tokio. No main thread bottleneck.",
+        "rest": "Heavy tasks don't freeze the server."
+      },
+      {
+        "title": "Memory safe",
+        "body": "Rust guarantees.",
+        "rest": "No null pointers, no memory leaks, no data races."
+      }
+    ],
+    "quickStart": {
+      "title": "Quick <hl>start</hl>",
+      "description": "Pick a language. Each guide goes from an empty folder to a plugin file Pumpkin can load.",
+      "walkthrough": "The full walkthrough is in <docs>{documentation}</docs>."
+    },
+    "ready": {
+      "title": "Ready to build?",
+      "description": "The docs cover events, commands and the rest of the API. Matrix (or alternatively Discord) is where to ask when they don't.",
+      "getStarted": "Get started",
+      "matrix": "Ask on Matrix",
+      "discord": "Alternatively, Discord"
+    },
+    "guides": {
+      "terminal": "Terminal",
+      "projectLayout": "Project layout",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyCommand": "Copy command",
+      "copiedCommand": "Copied command",
+      "copyLabel": "Copy {label}",
+      "copiedLabel": "Copied {label}",
+      "firstSteps": {
+        "java": "Apply the <code>org.pumpkinmc.plugin.java</code> Gradle plugin from <api>pumpkin-api-java</api> (JDK 17+).",
+        "c": "Start by downloading the <sdk>wasi-sdk</sdk>, then compile with its clang.",
+        "d": "Install <ldc>LDC</ldc> 1.43 or later with the addon-wasi package, plus <dub>DUB</dub>.",
+        "typescript": "No written guide yet. The API lives in <api>pumpkin-api-ts</api>."
+      },
+      "rust": {
+        "docsLabel": "the Rust documentation",
+        "steps": {
+          "create": "Creating a new project",
+          "toolchain": "Installing the toolchain",
+          "crate": "Initializing a new crate",
+          "configure": "Configuring the crate"
+        },
+        "text": {
+          "build": "Pumpkin plugins use the Cargo build system.",
+          "template": "The complete code for this plugin can be found as a <template>template on GitHub</template>.",
+          "target": "Before we can compile a plugin, we have to have the <code>wasm32-wasip2</code> target installed. You can install the target by running:",
+          "folder": "First we need to create a new project folder. You can do this by running this command in the folder you created:",
+          "cargo": "After adding this, we want to create a new directory called <code>.cargo</code> and add in a <code>config.toml</code> file with the following contents:",
+          "tree": "Altogether your new folder structure should look like this:",
+          "cdylib": "Since Pumpkin plugins are loaded at runtime as dynamic libraries, we need to tell Cargo to build this crate as one.",
+          "deps": "Next we need to add some basic dependencies. Since Pumpkin is still in early development, the internal crates aren't published to crates.io, so we need to tell Cargo to download the dependencies directly from GitHub."
+        }
+      },
+      "java": {
+        "docsLabel": "the Java documentation",
+        "steps": {
+          "install": "Setting up the project",
+          "create": "Creating your first plugin",
+          "build": "Building the plugin"
+        },
+        "text": {
+          "needs": "You will need JDK 17 or later and Gradle. The <api>pumpkin-api-java</api> Gradle plugin handles compilation and WebAssembly component packaging automatically—no Rust or <code>wasm-tools</code> required.",
+          "settings": "In <code>settings.gradle.kts</code>, resolve plugins from the Gradle Plugin Portal and Maven Central:",
+          "gradle": "In <code>build.gradle.kts</code>, apply the <code>org.pumpkinmc.plugin.java</code> plugin and set your plugin class:",
+          "source": "Create your plugin class in <code>src/main/java/example/ExamplePlugin.java</code>:",
+          "build": "Compile the plugin into a WebAssembly component with Gradle:",
+          "output": "This will produce <code>build/my-java-plugin.wasm</code> ready to be loaded into Pumpkin."
+        }
+      },
+      "python": {
+        "docsLabel": "the Python documentation",
+        "steps": {
+          "install": "Installation",
+          "create": "Creating your first plugin",
+          "build": "Building the plugin"
+        },
+        "text": {
+          "install": "First, you need to install the <code>pumpkin-api-py</code> library:",
+          "file": "Create a file named <code>main.py</code> and add the following content:",
+          "build": "Build your plugin into a WebAssembly component using the provided build tool:",
+          "output": "This will generate a <code>my_plugin.wasm</code> file that you can place in the plugins folder of your Pumpkin server."
+        }
+      },
+      "csharp": {
+        "docsLabel": "the C# documentation",
+        "steps": {
+          "install": "Installation",
+          "create": "Creating your first plugin",
+          "build": "Building the plugin"
+        },
+        "text": {
+          "sdk": "You will need the <code>.NET SDK</code> and the WASI workload to compile C# plugins for Pumpkin.",
+          "library": "Create a new class library and add the following code:",
+          "build": "Compile the plugin to WebAssembly using the WASI runtime identifier:",
+          "output": "This will generate a <code>.wasm</code> file in your output directory that can be loaded by Pumpkin."
+        }
+      },
+      "c": {
+        "docsLabel": "the GitHub repository",
+        "steps": {
+          "install": "Installation",
+          "create": "Creating your first plugin",
+          "build": "Building the plugin"
+        },
+        "text": {
+          "sdk": "You will need the <code>wasi-sdk</code> to compile C/C++ plugins for Pumpkin. Download the latest release from the <sdk>wasi-sdk repository</sdk>.",
+          "repo": "The complete code for this plugin can be found in the <repo>pumpkin-api-c repository</repo>.",
+          "file": "Create a file named <code>main.c</code> and add the following content:",
+          "clang": "To compile this plugin into a WebAssembly component, use <code>clang</code> from the <code>wasi-sdk</code>:",
+          "output": "This will generate a <code>my_plugin.wasm</code> file that can be loaded by Pumpkin."
+        }
+      },
+      "go": {
+        "docsLabel": "the Go documentation",
+        "steps": {
+          "install": "Installation",
+          "create": "Creating your first plugin",
+          "build": "Building the plugin"
+        },
+        "text": {
+          "tools": "You will need <go>Go 1.23 or later</go> and <code>tinygo</code> to compile Go plugins for Pumpkin.",
+          "file": "Create a file named <code>main.go</code> and add the following content:",
+          "build": "Compile the plugin to WebAssembly using <code>tinygo</code>:",
+          "output": "This will generate a <code>my_plugin.wasm</code> file that can be loaded by Pumpkin."
+        }
+      },
+      "kotlin": {
+        "docsLabel": "the Kotlin documentation",
+        "steps": {
+          "install": "Installation",
+          "create": "Creating your first plugin",
+          "build": "Building the plugin"
+        },
+        "text": {
+          "needs": "You will need a number of things installed.",
+          "rust": "Rust (only default/host toolchain)",
+          "wasmTools": "wasm-tools",
+          "make": "<code>make</code> (e.g. <make>GNU Make</make>)",
+          "template": "Unlike most of the other APIs, this one is actually a template instead. Clone it and rename.",
+          "rename": "Then change the <code>rootProject.name</code> in <code>settings.gradle.kts</code>, and the <code>PROJECT_NAME</code> in <code>Makefile</code>. They must both match. Whatever you name the project is going to be the filename of the Wasm produced.",
+          "prepared": "The template already has some code prepared. <code>src/wasmWasiMain/kotlin/plugin/Plugin.kt</code> contains:",
+          "makeCommand": "Compile the plugin to WebAssembly by running the <code>Makefile</code>:",
+          "slow": "This will take a while the first time as it builds some Rust dependencies from source.",
+          "output": "Once it is done, <code>my_kotlin_plugin.wasm</code> (or whatever your Gradle project name is) will appear in <code>build</code>, ready to load into Pumpkin."
+        }
+      },
+      "d": {
+        "docsLabel": "the D documentation",
+        "steps": {
+          "install": "Installation",
+          "create": "Creating your first plugin",
+          "build": "Building the plugin"
+        },
+        "text": {
+          "needs": "You will need <ldc>LDC</ldc> 1.43 or later with the <code>addon-wasi</code> package installed, and <dub>DUB</dub>.",
+          "package": "The bindings come from the <api>pumpkin-api-d</api> package. Declare it in a <code>dub.json</code> next to your plugin:",
+          "source": "Then put the plugin itself in <code>source/app.d</code>:",
+          "dub": "Compile the plugin into a WebAssembly component targeting <code>wasm32-wasip2</code> with DUB:",
+          "output": "<code>my-d-plugin.wasm</code> appears in the project root, ready to load into Pumpkin."
+        }
+      },
+      "zig": {
+        "docsLabel": "the Zig documentation",
+        "steps": {
+          "install": "Setting up the project",
+          "create": "Creating your first plugin",
+          "build": "Building the plugin"
+        },
+        "text": {
+          "needs": "You will need <zig>Zig</zig> 0.16.0 or later and <tools>wasm-tools</tools> in your <code>PATH</code>.",
+          "fetch": "Fetch and add the <api>pumpkin-api-zig</api> package as a dependency:",
+          "buildFile": "Create a <code>build.zig</code> file in the root of your project:",
+          "source": "Create your plugin source code in <code>src/main.zig</code>:",
+          "build": "Compile the plugin into a WebAssembly component:",
+          "output": "This will produce <code>zig-out/my-zig-plugin.wasm</code> ready to be loaded into Pumpkin."
+        }
+      },
+      "typescript": {
+        "docsLabel": "the pumpkin-api-ts repository",
+        "intro": "There is no written quick start for TypeScript yet. The API and its setup instructions live in the <repo>pumpkin-api-ts repository</repo>."
+      }
+    }
+  },
+  "sponsor": {
+    "title": "Fund Pumpkin",
+    "description": "Pumpkin is 100% free, GPL-3.0, and built in the open. Your sponsorship funds core engineering time, CI & marketplace infrastructure, and faster vanilla parity.",
+    "manage": "Manage sponsorship →",
+    "activeCount": "{count} active sponsors",
+    "popular": "Popular",
+    "impact": [
+      {
+        "title": "Faster vanilla parity",
+        "body": "Funds focused engineering on redstone, entities, world generation, and protocol updates tracked on our <tracker>parity tracker</tracker>."
+      },
+      {
+        "title": "Infrastructure & Market",
+        "body": "Covers multi-platform CI runners, market.pumpkinmc.org, ppm package hosting, and open telemetry servers."
+      },
+      {
+        "title": "100% free & GPL-3.0",
+        "body": "Keeps Pumpkin independent and community-owned—no open-core paywalls, no proprietary enterprise tier."
+      }
+    ],
+    "milestone": {
+      "eyebrow": "Sponsorship milestone",
+      "reached": "Goal reached",
+      "progress": "{current} / {goal} per month",
+      "goalOnly": "Goal: {goal} / month",
+      "remaining": "{amount} / month left to reach this goal",
+      "items": {
+        "dedicatedCi": {
+          "title": "Infrastructure, CI & Maintainer Support",
+          "description": "Covers Market & telemetry hosting, dedicated CI runners for faster multi-platform builds, and sustainable maintainer time."
+        }
+      }
+    },
+    "community": {
+      "title": "Community Supporter Tiers",
+      "description": "Monthly membership with digital perks and directory recognition."
+    },
+    "oneTime": {
+      "title": "One-Time Supporter Tier",
+      "description": "Single payment with website credits listing and supporter recognition—no recurring subscription.",
+      "cta": "Select one-time tier"
+    },
+    "crypto": {
+      "title": "Support with Cryptocurrency",
+      "description": "Send BTC, ETH, LTC, or XMR directly to our project wallets.",
+      "copy": "Copy address",
+      "copied": "Copied!",
+      "qrAlt": "{coin} wallet QR code"
+    },
+    "perMonth": "per month",
+    "monthlyPrice": "{amount} / month",
+    "selectTier": "Select tier",
+    "selectTierLabel": "Select {tier} tier for {amount} per month",
+    "tiers": {
+      "bronze": "Bronze",
+      "silver": "Silver",
+      "gold": "Gold",
+      "platinum": "Platinum",
+      "titanium": "Titanium",
+      "diamond": "Diamond",
+      "corporateBronze": "Corporate Bronze",
+      "corporateSilver": "Corporate Silver",
+      "corporateGold": "Corporate Gold",
+      "corporatePlatinum": "Corporate Platinum"
+    },
+    "monthlyPerks": {
+      "bronze": "Credits listing & Discord role",
+      "silver": "Credits listing, link & Discord role",
+      "gold": "Gold credits, link & Discord role",
+      "platinum": "Priority credits, avatar & link",
+      "titanium": "Featured credits, avatar & link",
+      "diamond": "Top-tier credits, avatar & link"
+    },
+    "corporate": {
+      "title": "Corporate Sponsorship",
+      "description": "Built for Minecraft hosting providers, game studios, and Rust/Wasm tooling teams. Put your brand in front of server admins and developers.",
+      "select": "Select package",
+      "selectLabel": "Select {tier} package for {amount} per month",
+      "invoiceNote": "Need an invoice, annual billing, or a custom partnership package?",
+      "contact": "Talk to the team on Matrix →"
+    },
+    "corporatePerks": {
+      "corporateBronze": "Logo & link on Sponsor page and GitHub README",
+      "corporateSilver": "Homepage showcase, Sponsor page & GitHub README",
+      "corporateGold": "Featured on Homepage, Docs, Sponsor page & README",
+      "corporatePlatinum": "Top-tier placement across Homepage, Docs, Download & README"
+    },
+    "founding": {
+      "eyebrow": "Founding corporate sponsor",
+      "title": "Be the first company to back Pumpkin.",
+      "body": "Founding corporate sponsors receive prime visibility across pumpkinmc.org, our docs, and the GitHub repository.",
+      "cta": "View corporate tiers"
+    },
+    "infra": {
+      "title": "Infrastructure & In-Kind Partners",
+      "signpath": "Free digital code signing and certificate for official Pumpkin releases."
+    },
+    "partners": {
+      "title": "Partners & Sponsors",
+      "description": "These companies and community members actively support Pumpkin development.",
+      "pastDescription": "These companies and community members previously supported Pumpkin development.",
+      "list": "Sponsor list",
+      "active": "Active",
+      "past": "Past Sponsors",
+      "private": "Private sponsor",
+      "loadError": "Unable to load sponsors from the server at this time. Please try again later.",
+      "loading": "Loading sponsors...",
+      "noCurrent": "No current sponsors yet. You could be the first.",
+      "noPast": "No past sponsors."
+    },
+    "terms": {
+      "title": "Terms of Sale, Billing & Fulfillment Policy",
+      "digital": "<b>Digital Fulfillment:</b> Digital perks—including Discord community supporter roles, website credit listings, and corporate logo/link placements—are provisioned digitally upon successful payment completion. If your digital perks require manual setup or Discord sync, access is confirmed within 24 hours.",
+      "corporate": "<b>Corporate Sponsorship Guidelines:</b> Corporate sponsorship tiers include logo placement and outbound link credits on pumpkinmc.org. All brand assets and links are subject to review for community guidelines. Pumpkin reserves the right to decline or request modification of assets that violate these standards.",
+      "billing": "<b>Billing & Cancellation:</b> Monthly sponsorships are billed on a recurring cycle and can be modified or cancelled at any time through the <portal>Stripe Customer Portal</portal>. Cancellations take effect at the conclusion of the active billing period.",
+      "refund": "<b>Refund Policy:</b> Due to the immediate delivery of digital perks, community roles, and directory placement, payments are non-refundable once activated, except as required by applicable law.",
+      "signing": "<b>Code signing:</b> Free code signing provided by <signpath>SignPath.io</signpath>, certificate by <foundation>SignPath Foundation</foundation>. Pumpkin releases are digitally signed using SignPath."
+    }
+  },
+  "contributors": {
+    "title": "Built by its contributors",
+    "description": "Pumpkin is built by an amazing community of open source contributors. Every commit below is someone's spare time.",
+    "contributors": "contributors",
+    "commits": "commits",
+    "contributorLabel": "{name}, {count} commits",
+    "mostCommits": "Most commits",
+    "everyoneElse": "Everyone else",
+    "people": "{count} people",
+    "loading": "Loading contributors...",
+    "loadError": "Failed to load contributors. Please try again later.",
+    "rateLimitReset": "GitHub API rate limit reached. Resets at {time}. Please try again later.",
+    "rateLimitSoon": "GitHub API rate limit reached. Resets soon. Please try again later.",
+    "fullList": "The full list is always on <github>GitHub</github>.",
+    "contributeTitle": "Want to contribute?",
+    "contributeDescription": "Join our community and help build the fastest Minecraft server ever.",
+    "guide": "Contributing guide",
+    "github": "View on GitHub",
+    "matrix": "Join Matrix",
+    "discord": "Alternatively, Discord"
+  },
+  "stats": {
+    "live": "Live telemetry",
+    "title": "Ecosystem telemetry",
+    "description": "Real-time network telemetry, global node distribution, hardware infrastructure, and community server analytics across Pumpkin and Vine deployments.",
+    "timeRange": "Time range",
+    "lastPolled": "Last polled",
+    "connecting": "connecting...",
+    "refresh": "Refresh",
+    "apiDocs": "API docs",
+    "unavailable": "Telemetry is unreachable right now. The page retries every minute.",
+    "loading": "Loading...",
+    "ranges": {
+      "24h": {
+        "label": "24H",
+        "long": "last 24 hours"
+      },
+      "7d": {
+        "label": "7D",
+        "long": "last 7 days"
+      },
+      "30d": {
+        "label": "30D",
+        "long": "last 30 days"
+      },
+      "90d": {
+        "label": "90D",
+        "long": "last 90 days"
+      },
+      "all": {
+        "label": "All",
+        "long": "all time"
+      }
+    },
+    "kpi": {
+      "activeServers": "Active servers · {range}",
+      "peakPlayers": "Peak players · {range}",
+      "liveNow": "{count} live now · Pumpkin {pumpkin} · Vine {vine}",
+      "onlineNow": "{count} online now",
+      "countries": "Countries",
+      "mostServers": "Most servers in {country}",
+      "plugins": "Tracked plugins",
+      "mostUsed": "Most used: {plugin}"
+    },
+    "activity": {
+      "title": "Activity over time",
+      "description": "Concurrent players and online servers, {range}.",
+      "metric": "Metric",
+      "noData": "No telemetry trend data available.",
+      "showTable": "Show data table",
+      "hideTable": "Hide data table",
+      "time": "Time",
+      "chartLabel": "{series}, {range}. Use the arrow keys to read values.",
+      "seriesJoiner": " and "
+    },
+    "series": {
+      "onlinePlayers": "Online players",
+      "peakPlayers": "Peak players",
+      "pumpkinServers": "Pumpkin servers",
+      "vineServers": "Vine servers"
+    },
+    "summary": {
+      "peak": "Peak",
+      "average": "Average",
+      "low": "Low",
+      "latest": "Latest"
+    },
+    "metrics": {
+      "players": "Players",
+      "servers": "Servers"
+    },
+    "map": {
+      "title": "Where servers run",
+      "description": "Geographic distribution of active servers and player traffic. Click a country to find it in the list.",
+      "metric": "Map metric",
+      "fewer": "Fewer",
+      "moreServers": "More servers",
+      "morePlayers": "More players",
+      "topLocation": "Top location",
+      "regions": "Regions",
+      "reportedPlayers": "Reported players",
+      "playersPerServer": "Players per server",
+      "loading": "Loading map...",
+      "error": "The map could not be loaded.",
+      "tooltip": "{servers} servers · {players} players",
+      "noReporting": "No reporting servers"
+    },
+    "geoDetail": "{servers} servers · {players} players",
+    "countries": {
+      "title": "Countries",
+      "description": "Servers and player traffic by host country.",
+      "sort": "Sort countries by",
+      "empty": "No geolocation data reported."
+    },
+    "plugins": {
+      "title": "Popular plugins",
+      "description": "Most adopted plugins across reporting servers.",
+      "empty": "No plugin telemetry reported.",
+      "detail": "{count} servers · {percent}"
+    },
+    "players": {
+      "title": "Players",
+      "description": "Server online mode ratio and anonymous player client breakdown summed across reporting servers.",
+      "breakdown": "Player breakdown",
+      "edition": "Java / Bedrock",
+      "editionDescription": "Java Edition vs. Bedrock Edition clients summed across active servers.",
+      "online": "Online mode",
+      "onlineDescription": "Mojang and Xbox Live authentication vs. offline or proxy mode across active servers.",
+      "view": "View distance",
+      "viewDescription": "Client chunk render distances configured by connected players.",
+      "empty": "No data reported yet.",
+      "clientBrands": "Client brands",
+      "clientBrandsDescription": "Minecraft launchers and mod loaders reported by connected clients.",
+      "clientBrandsEmpty": "No client brand data reported yet.",
+      "locales": "Player locales",
+      "localesDescription": "Preferred language settings configured by connected players.",
+      "localesEmpty": "No player locale data reported yet."
+    },
+    "systems": {
+      "title": "Systems & hardware",
+      "description": "Operating systems, CPU architectures, software versions, and memory footprints reported by server hosts.",
+      "os": "Operating systems",
+      "arch": "CPU architecture",
+      "software": "Software versions",
+      "minecraft": "Minecraft versions",
+      "serverMemory": "Allocated server memory",
+      "hostMemory": "Host machine memory",
+      "pluginLanguages": "Plugin languages",
+      "pluginLanguagesDescription": "Binding languages used by active plugins across reporting servers.",
+      "pluginLanguagesEmpty": "No plugin language data reported.",
+      "cpus": "Server CPUs",
+      "cpusDescription": "The processors reported most often.",
+      "empty": "No data reported.",
+      "rustNative": "Rust (Native)"
+    },
+    "distribution": {
+      "showLess": "Show less",
+      "showMore": "Show {count} more"
+    },
+    "privacy": {
+      "title": "Privacy-preserving open telemetry",
+      "body": "Pumpkin and Vine telemetry is completely transparent, non-identifying, and privacy-first. We collect aggregated system metrics (OS, CPU architecture, memory range, software versions, authentication mode, and anonymous player client settings without usernames, IPs, or raw UUIDs) to help benchmark performance, optimize multi-threading, and prioritize Minecraft version compatibility. To learn more or integrate your own tools, visit our <docs>Telemetry API documentation</docs> or inspect the telemetry modules in our <github>GitHub repository</github>."
+    }
+  },
+  "notFound": {
+    "title": "This page does not exist.",
+    "description": "The link may be old, or the page moved when the site was rebuilt. These are the places most people are looking for.",
+    "home": "Back to the homepage",
+    "download": "Download Pumpkin",
+    "docs": "Read the docs"
+  },
+  "metadata": {
+    "home": {
+      "title": "Pumpkin - Blazingly Fast Minecraft Server",
+      "description": "Pumpkin: The fastest, most efficient Minecraft server software. Written in Rust."
+    },
+    "download": {
+      "title": "Download Pumpkin - Blazingly Fast Minecraft Server",
+      "description": "Download the latest release of Pumpkin, the fastest Minecraft server."
+    },
+    "developers": {
+      "title": "For Developers - Pumpkin",
+      "description": "Why developers love building on Pumpkin. Typed commands, mutable events, Java + Bedrock support, and more."
+    },
+    "sponsor": {
+      "title": "Sponsorship - Pumpkin",
+      "description": "Become a sponsor to support Pumpkin development and unlock community perks and brand placement."
+    },
+    "contributors": {
+      "title": "Contributors - Pumpkin",
+      "description": "Meet the amazing people who contribute to Pumpkin, the fastest Minecraft server."
+    },
+    "stats": {
+      "title": "Telemetry & Stats - Pumpkin",
+      "description": "Live ecosystem telemetry, server health, hardware distribution, global world map, and community statistics for Pumpkin and Vine."
+    },
+    "tracker": {
+      "title": "Vanilla Parity - Pumpkin",
+      "description": "How close Pumpkin is to vanilla: which entities, blocks, items and commands are implemented, which are partial, and which are still on the list."
+    },
+    "notFound": {
+      "title": "Page not found - Pumpkin",
+      "description": "This page does not exist on pumpkinmc.org."
     }
   },
   "footer": {

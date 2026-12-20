@@ -5,9 +5,11 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "npm run typecheck && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "build": "npm run check:i18n && npm run typecheck && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
-    "test": "node --experimental-strip-types --experimental-test-module-mocks --test scripts/*.test.mjs"
+    "check:i18n": "node scripts/check-locales.mjs",
+    "test": "node --experimental-strip-types --experimental-test-module-mocks --test scripts/*.test.mjs",
+    "test:tracker": "node --test scripts/tracker-*.test.mjs"
   },
   "dependencies": {
     "jsvectormap": "^1.7.0",
@@ -17,15 +19,15 @@
     "three": "^0.186.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.186.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "shiki": "^4.5.0",
-    "tailwindcss": "^4.3.3",
+    "@vitejs/plugin-react": "^6.3.1",
+    "shiki": "^4.6.1",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.1"
   }
 }

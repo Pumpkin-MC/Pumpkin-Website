@@ -7,12 +7,13 @@ import {
   GITHUB_ORG_URL,
   GITHUB_URL,
   MARKET_URL,
+  MATRIX_URL,
   X_URL,
   YOUTUBE_URL,
   type NamedLink,
 } from "../links";
 import { withBase } from "../lib/url";
-import { DiscordIcon, GitHubIcon, XIcon, YouTubeIcon } from "./icons";
+import { DiscordIcon, GitHubIcon, MatrixIcon, XIcon, YouTubeIcon } from "./icons";
 
 /** Builds the footer link columns for the current language. */
 function getColumns(t: Messages): { heading: string; links: NamedLink[] }[] {
@@ -65,6 +66,7 @@ const creditLink = "underline underline-offset-3 hover:text-pumpkin";
 
 const socials = [
   { label: "GitHub", href: GITHUB_URL, Icon: GitHubIcon },
+  { label: "Matrix", href: MATRIX_URL, Icon: MatrixIcon },
   { label: "Discord", href: DISCORD_URL, Icon: DiscordIcon },
   { label: "X", href: X_URL, Icon: XIcon },
   { label: "YouTube", href: YOUTUBE_URL, Icon: YouTubeIcon },

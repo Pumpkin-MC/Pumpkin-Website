@@ -3,7 +3,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
-import { assess, declaredIds, fingerprint, sourceRoot } from "./tracker-evidence.mjs";
+import { assess, codeFingerprint, declaredIds, fingerprint, normalizeRust, sourceRoot } from "./tracker-evidence.mjs";
 
 function fixture(t) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "tracker-evidence-"));
@@ -56,20 +56,43 @@ test("unchanged reviewed files keep the scoped assessment", (t) => {
   assert.deepEqual(entry.items, audit.items);
 });
 
-test("source changes expire a review and hide outdated findings", (t) => {
+test("code changes expire a review without discarding prior status or checklist", (t) => {
   const { root, source, audit } = fixture(t);
-  fs.appendFileSync(path.join(root, source), "// new attack goal\n");
+  fs.appendFileSync(path.join(root, source), "fn extra() {}\n");
   const entry = assess({ id: "mob" }, audit, root);
-  assert.equal(entry.status, "unknown");
+  assert.equal(entry.status, "partial");
+  assert.equal(entry.note, audit.note);
+  assert.deepEqual(entry.items, audit.items);
   assert.equal(entry.review.current, false);
-  assert.equal(entry.items, undefined);
+  assert.deepEqual(entry.review.changedFiles, [source]);
   assert.equal(entry.evidence, undefined);
 });
 
-test("removed dependencies expire a review", (t) => {
+test("comment and formatting edits do not expire a review with codeSha256", (t) => {
+  const { root, source, audit } = fixture(t);
+  audit.files[0].codeSha256 = codeFingerprint(path.join(root, source));
+  fs.writeFileSync(path.join(root, source), "// doc comment\nfn   new() /* /* nested */ */ {\n}\n");
+  const entry = assess({ id: "mob" }, audit, root);
+  assert.equal(entry.status, "partial");
+  assert.equal(entry.review.current, true);
+  assert.deepEqual(entry.evidence, audit.evidence);
+});
+
+test("normalizeRust preserves string literals containing comment-like tokens", () => {
+  const a = 'let s = "http://example.com /* not a comment */"; let r = r#"// keep"#;\n';
+  const b = '/* strip me */ let   s = "http://example.com /* not a comment */"; // strip\nlet r = r#"// keep"#;';
+  assert.equal(normalizeRust(a), normalizeRust(b));
+});
+
+test("removed dependencies expire a review and reset status to unknown", (t) => {
   const { root, source, audit } = fixture(t);
   fs.unlinkSync(path.join(root, source));
-  assert.equal(assess({ id: "mob" }, audit, root).review.current, false);
+  const entry = assess({ id: "mob" }, audit, root);
+  assert.equal(entry.status, "unknown");
+  assert.equal(entry.items, undefined);
+  assert.equal(entry.evidence, undefined);
+  assert.equal(entry.review.current, false);
+  assert.deepEqual(entry.review.changedFiles, [source]);
 });
 
 test("malformed audits fail rather than publish ungrounded assessments", (t) => {

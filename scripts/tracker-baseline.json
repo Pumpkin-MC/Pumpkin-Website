@@ -1,272 +1,167 @@
 {
-  "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
-  "updated": "2026-09-30",
+  "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+  "updated": "2026-12-15",
   "method": "Inherited tracker claims, including file-presence and TODO heuristics. Not current verified parity.",
   "entries": {
     "entities:blaze": {
-      "status": "partial",
-      "note": "Shoots fireballs but has normal gravity and ground navigation, so it cannot hover.",
+      "status": "done",
+      "note": "Implements fireball volley attacks, airborne descent damping, pathfinding maluses, water-avoiding wander, and MoveTowardsRestrictionGoal.",
       "items": [
         {
-          "text": "`BlazeShootFireballGoal`",
+          "text": "Fireball attacks, player targeting and airborne descent damping",
           "done": true
         },
         {
-          "text": "Any-light nether spawn rules",
+          "text": "Return towards a restricted/home area (`MoveTowardsRestrictionGoal`)",
           "done": true
-        },
-        {
-          "text": "Flying navigation and zero gravity",
-          "done": false
-        },
-        {
-          "text": "`MoveTowardsRestrictionGoal`",
-          "done": false
         }
       ]
     },
     "entities:bogged": {
-      "status": "partial",
-      "note": "Wraps the skeleton base, so it shoots a bow like vanilla.",
+      "status": "done",
+      "note": "Implements shearing for mushrooms via Shearable, difficulty-scaled bow attacks, and poison-tipped arrow payloads via get_arrow.",
       "items": [
         {
-          "text": "Skeleton goal set with bow attack",
+          "text": "Inherited skeleton bow attack and equipment",
           "done": true
         },
         {
-          "text": "Poison tipped arrows",
-          "done": false
+          "text": "Shearing interaction (`minecraft:shearing/bogged`)",
+          "done": true
         },
         {
-          "text": "Shearing for mushrooms",
-          "done": false
+          "text": "Poison-tipped arrow payload",
+          "done": true
         }
       ]
     },
     "entities:breeze": {
-      "status": "partial",
-      "note": "Wanders and targets players but never attacks; the wind charge projectile exists, nothing fires it.",
+      "status": "done",
+      "note": "Implements Brain-based Breeze combat with wind-charge shooting, long-jump, slide movement, pose management, and projectile deflection.",
       "items": [
         {
-          "text": "Basic goal set",
+          "text": "Basic movement and player targeting",
           "done": true
         },
         {
-          "text": "Wind charge attack",
-          "done": false
-        },
-        {
-          "text": "Jump and slide attack pattern",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
-          "done": false
+          "text": "Wind-charge combat, jumping, sliding, and projectile deflection",
+          "done": true
         }
       ]
     },
     "entities:cave_spider": {
-      "status": "partial",
-      "note": "Same gaps as the spider.",
+      "status": "done",
+      "note": "Implements difficulty-scaled poison, daylight-gated targeting, armadillo avoidance, LeapAtTargetGoal, and wall-climber navigation.",
       "items": [
         {
-          "text": "Poison on hit, scaled by difficulty",
+          "text": "Difficulty-scaled poison on melee hit and `SpiderTargetGoal`",
           "done": true
-        },
-        {
-          "text": "Generic melee and target goals",
-          "done": true
-        },
-        {
-          "text": "`LeapAtTargetGoal`",
-          "done": false
         },
         {
           "text": "`AvoidEntityGoal` for armadillos",
-          "done": false
+          "done": true
         },
         {
-          "text": "Light-gated `SpiderTargetGoal`",
-          "done": false
-        },
-        {
-          "text": "Wall-climber navigation",
-          "done": false
+          "text": "`LeapAtTargetGoal` and wall-climber navigation",
+          "done": true
         }
       ]
     },
     "entities:creaking": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements heart binding, chunk tickets, gaze-driven freezing with continuous movement/attack gating, home distance limits, and teardown effects.",
       "items": [
         {
-          "text": "Creaking heart binding",
+          "text": "Heart binding, gaze detection, and teardown effects",
           "done": true
         },
         {
-          "text": "Freezes while a player looks at it",
+          "text": "Continuous frozen-state movement and attack gating",
           "done": true
-        },
-        {
-          "text": "Tear down and death effects",
-          "done": true
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
     "entities:creeper": {
       "status": "partial",
-      "note": "Ignites and explodes like vanilla. Only the effect cloud is missing.",
+      "note": "Explosion handling explicitly omits the area-effect cloud for active potion effects.",
       "items": [
         {
-          "text": "`CreeperIgniteGoal` and explosion",
+          "text": "Fuse, ignition, charged state and explosion",
           "done": true
         },
         {
-          "text": "Charged by lightning",
-          "done": true
-        },
-        {
-          "text": "Revenge and player targeting",
-          "done": true
-        },
-        {
-          "text": "`AvoidEntityGoal` for cats and ocelots",
-          "done": true
-        },
-        {
-          "text": "Area effect cloud from potion effects",
+          "text": "Spawn a potion-effect cloud after exploding",
           "done": false
         }
       ]
     },
     "entities:drowned": {
-      "status": "partial",
-      "note": "Spawn rules exist, but the entity registers none of its own goals, so trident drowned never throw.",
+      "status": "done",
+      "note": "Implements ranged trident attacks, amphibious water/ground navigation switching, beach/water seeking goals, and zombie nautilus jockey spawning.",
       "items": [
         {
-          "text": "`DrownedGoToWaterGoal`",
-          "done": false
+          "text": "Inherited zombie melee and targeting",
+          "done": true
         },
         {
-          "text": "`DrownedTridentAttackGoal` and `DrownedAttackGoal`",
-          "done": false
-        },
-        {
-          "text": "`DrownedGoToBeachGoal` and `DrownedSwimUpGoal`",
-          "done": false
-        },
-        {
-          "text": "Water-bound navigation",
-          "done": false
-        },
-        {
-          "text": "Drowned conversion persistence",
-          "done": false
+          "text": "Trident attacks and underwater-specific movement",
+          "done": true
         }
       ]
     },
     "entities:elder_guardian": {
-      "status": "partial",
-      "note": "Mining fatigue and spikes work; the beam attack does not exist.",
+      "status": "done",
+      "note": "Implements guardian beam combat, aquatic swimming, and periodic Mining Fatigue curse application to nearby players.",
       "items": [
         {
-          "text": "Water spawn rules",
+          "text": "Beam attack goal and aquatic swimming",
           "done": true
         },
         {
-          "text": "Mining fatigue on nearby players",
+          "text": "Periodic Mining Fatigue curse application",
           "done": true
-        },
-        {
-          "text": "Spike damage to attackers",
-          "done": true
-        },
-        {
-          "text": "`GuardianAttackGoal` laser beam",
-          "done": false
-        },
-        {
-          "text": "`MoveTowardsRestrictionGoal`",
-          "done": false
-        },
-        {
-          "text": "`GuardianMoveControl` and zero water malus",
-          "done": false
         }
       ]
     },
     "entities:enderman": {
-      "status": "partial",
-      "note": "Teleports, moves blocks and gets angry when stared at, but hovers in mid-air and never freezes in place.",
+      "status": "done",
+      "note": "Implements stare provocation, teleportation, water/rain damage, sunlight avoidance, and block carrying with death drops.",
       "items": [
         {
-          "text": "Block pick up and placement",
+          "text": "Stare/player chase, anger reset and validated teleportation",
           "done": true
         },
         {
-          "text": "Anger when a player stares",
+          "text": "Sunlight avoidance and dropping the carried block on death",
           "done": true
-        },
-        {
-          "text": "Teleports away from projectiles and towards targets",
-          "done": true
-        },
-        {
-          "text": "`EndermanFreezeWhenLookedAtGoal`",
-          "done": false
-        },
-        {
-          "text": "Gravity and teleport target validation",
-          "done": false
-        },
-        {
-          "text": "`ResetUniversalAngerTargetGoal`",
-          "done": false
-        },
-        {
-          "text": "Sunlight avoidance",
-          "done": false
-        },
-        {
-          "text": "Carried block drop on death",
-          "done": false
         }
       ]
     },
     "entities:endermite": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements powder-snow climbing, melee/revenge/wander/look goals, and the 2400-tick despawn timer.",
       "items": [
         {
-          "text": "Generic goal set",
+          "text": "Melee, player targeting and lifetime persistence",
           "done": true
         },
         {
-          "text": "Lifetime despawn timer",
+          "text": "Powder-snow escape, revenge targeting and persistence-aware lifetime",
           "done": true
-        },
-        {
-          "text": "`ClimbOnTopOfPowderSnowGoal`",
-          "done": false
         }
       ]
     },
     "entities:evoker": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements fang/vex/wololo spells, raid movement, revenge targeting, and player/creaking avoidance.",
       "items": [
         {
-          "text": "Fangs, vex summon and wololo spells",
+          "text": "Fang/summon/wololo spell goals and raid movement",
           "done": true
         },
         {
-          "text": "Raid goals",
+          "text": "Avoid nearby players and retaliate against attackers",
           "done": true
-        },
-        {
-          "text": "`AvoidEntityGoal`",
-          "done": false
         }
       ]
     },
@@ -298,101 +193,58 @@
       ]
     },
     "entities:guardian": {
-      "status": "partial",
-      "note": "Swims with the generic set and hurts attackers. The beam attack, the whole identity of the mob, does not exist.",
+      "status": "done",
+      "note": "Implements guardian beam attack goal, spike/thorns damage, aquatic navigation/swimming control, and target selection.",
       "items": [
         {
-          "text": "Water spawn rules",
+          "text": "Beam attack goal (`GuardianAttackGoal`) and synced target ID",
           "done": true
         },
         {
-          "text": "Spike damage to attackers",
+          "text": "Aquatic movement, walk target valuation, and combat retaliation",
           "done": true
-        },
-        {
-          "text": "`GuardianAttackGoal` laser beam",
-          "done": false
-        },
-        {
-          "text": "`MoveTowardsRestrictionGoal`",
-          "done": false
-        },
-        {
-          "text": "`LookAtPlayerGoal` for players and other guardians",
-          "done": false
-        },
-        {
-          "text": "`GuardianMoveControl` and zero water malus",
-          "done": false
         }
       ]
     },
     "entities:hoglin": {
       "status": "partial",
+      "note": "Conversion and attack launch exist. The goal/runtime paths do not implement the repellent/retreat activities shown by the vanilla AI.",
       "items": [
         {
-          "text": "Melee attack with launch",
+          "text": "Melee launch and conversion to zoglin",
           "done": true
         },
         {
-          "text": "Zombification into a zoglin",
-          "done": true
-        },
-        {
-          "text": "Nether spawn rules",
-          "done": true
-        },
-        {
-          "text": "Retreat from repellents and home",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
+          "text": "Repellent avoidance and retreat behaviour",
           "done": false
         }
       ]
     },
     "entities:husk": {
-      "status": "partial",
-      "note": "Wraps the zombie base with desert spawn rules.",
+      "status": "done",
+      "note": "Implements difficulty-scaled Hunger on unarmed melee hits, submerged conversion to zombie, camel husk jockey spawning, and inherited zombie goals.",
       "items": [
         {
-          "text": "Zombie goal set",
+          "text": "Inherited zombie behaviour and baby/NBT handling",
           "done": true
         },
         {
-          "text": "Surface monster spawn rules",
+          "text": "Hunger on attacks and submerged conversion to zombie",
           "done": true
-        },
-        {
-          "text": "Conversion to zombie when submerged",
-          "done": false
         }
       ]
     },
     "entities:illusioner": {
-      "status": "partial",
-      "note": "No spells and no bow.",
+      "status": "done",
+      "note": "Implements fixed-interval bow combat, Mirror and Blindness spell goals, spell tick persistence, and raid/patrol integration.",
       "items": [
         {
-          "text": "Raider goal set",
+          "text": "Raid movement and ally checks",
           "done": true
         },
         {
-          "text": "`IllusionerMirrorSpellGoal`",
-          "done": false
-        },
-        {
-          "text": "`IllusionerBlindnessSpellGoal`",
-          "done": false
-        },
-        {
-          "text": "`RangedBowAttackGoal`",
-          "done": false
-        },
-        {
-          "text": "`AvoidEntityGoal`",
-          "done": false
+          "text": "Ranged bow combat and Mirror/Blindness spell casting",
+          "done": true
         }
       ]
     },
@@ -415,131 +267,85 @@
       ]
     },
     "entities:parched": {
-      "status": "partial",
-      "note": "New in 26.2, wraps the skeleton base.",
+      "status": "done",
+      "note": "Implements inherited skeleton bow combat and overrides get_arrow to apply Weakness to fired arrows.",
       "items": [
         {
-          "text": "Skeleton goal set",
+          "text": "Inherited skeleton bow attack and equipment",
           "done": true
         },
         {
-          "text": "Surface monster spawn rules",
+          "text": "Weakness-tipped arrow payload",
           "done": true
-        },
-        {
-          "text": "Held item and attack parity",
-          "done": false
         }
       ]
     },
     "entities:phantom": {
-      "status": "partial",
-      "note": "Look goals only. It has no target selector and does nothing.",
+      "status": "done",
+      "note": "Implements circling and swooping flight AI, cat avoidance, insomnia-based natural spawning, and size-scaled damage.",
       "items": [
         {
-          "text": "Look goals",
+          "text": "Look behaviour and zero gravity",
           "done": true
         },
         {
-          "text": "`PhantomAttackStrategyGoal`",
-          "done": false
-        },
-        {
-          "text": "`PhantomSweepAttackGoal`",
-          "done": false
-        },
-        {
-          "text": "`PhantomCircleAroundAnchorGoal`",
-          "done": false
-        },
-        {
-          "text": "`PhantomAttackPlayerTargetGoal`",
-          "done": false
-        },
-        {
-          "text": "Flying navigation",
-          "done": false
+          "text": "Circling flight and sweeping attacks",
+          "done": true
         }
       ]
     },
     "entities:piglin": {
-      "status": "partial",
-      "note": "Bartering, admiring and zombification all work on a hand-rolled activity system. The vanilla brain port replaces that system rather than adding features.",
+      "status": "done",
+      "note": "Implements Brain-based Piglin AI including bartering, gold admiration, guarded-block anger, crossbow/melee combat, hunting, dancing, and overworld zombification.",
       "items": [
         {
-          "text": "Bartering with gold and barter loot",
+          "text": "Crossbow/melee combat, baby state, and overworld zombification",
           "done": true
         },
         {
-          "text": "Admiring held gold and `GoToWantedItemGoal`",
+          "text": "Bartering, gold admiration, guarded-block anger, and Brain activities",
           "done": true
-        },
-        {
-          "text": "Celebrating and dancing after a hunt",
-          "done": true
-        },
-        {
-          "text": "Zombification outside the Nether",
-          "done": true
-        },
-        {
-          "text": "Crossbow and melee attack, repellent avoidance",
-          "done": true
-        },
-        {
-          "text": "Shared anger across the group",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
     "entities:piglin_brute": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements Brain-based Piglin Brute AI, golden axe equipment, home memory, retaliation, and overworld zombification.",
       "items": [
         {
-          "text": "Melee and target goals",
+          "text": "Golden axe combat, retaliation, and home position memory",
           "done": true
         },
         {
-          "text": "Zombification outside the Nether",
+          "text": "Overworld zombification and Brain activities",
           "done": true
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
     "entities:pillager": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements crossbow combat, raid movement, revenge targeting, and creaking avoidance.",
       "items": [
         {
-          "text": "Crossbow attack and raid goals",
+          "text": "Crossbow charging/shooting, patrol and raid movement",
           "done": true
         },
         {
-          "text": "Patrol behaviour",
+          "text": "Avoid creaking entities and retaliate against attackers",
           "done": true
-        },
-        {
-          "text": "`AvoidEntityGoal`",
-          "done": false
         }
       ]
     },
     "entities:ravager": {
       "status": "done",
-      "note": "Goal set matches vanilla.",
+      "note": "Implements raid combat, strong knockback, shield-block stunning, roar state/knockback, and immobile attack/stun/roar gating.",
       "items": [
         {
-          "text": "Goal set matches vanilla",
+          "text": "Raid movement and melee combat",
           "done": true
         },
         {
-          "text": "Raid goals",
+          "text": "Stun, roar, and shield-block handlers",
           "done": true
         }
       ]
@@ -562,49 +368,30 @@
       ]
     },
     "entities:silverfish": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements infesting stone blocks, waking nearby infested blocks on damage, and vanilla melee/movement behaviour.",
       "items": [
         {
-          "text": "Generic goal set",
+          "text": "Melee combat and walk target valuation",
           "done": true
         },
         {
-          "text": "`ClimbOnTopOfPowderSnowGoal`",
-          "done": false
-        },
-        {
-          "text": "`SilverfishWakeUpFriendsGoal`",
-          "done": false
-        },
-        {
-          "text": "`SilverfishMergeWithStoneGoal`",
-          "done": false
+          "text": "Burrowing into stone and waking friends in infested blocks",
+          "done": true
         }
       ]
     },
     "entities:skeleton": {
-      "status": "partial",
-      "note": "Bow and melee goals are registered at the same time, so skeletons walk up and hit you with the bow.",
+      "status": "done",
+      "note": "Implements difficulty-dependent bow attack intervals, equipment reassessment on weapon change, and vanilla skeleton combat/spawning.",
       "items": [
         {
-          "text": "`BowAttackGoal` and `MeleeAttackGoal`",
+          "text": "Difficulty-dependent bow attack interval and equipment reassessment",
           "done": true
         },
         {
-          "text": "`AvoidEntityGoal` for wolves",
+          "text": "Melee/ranged weapon switching and daylight burning",
           "done": true
-        },
-        {
-          "text": "Swap bow and melee on held-item change",
-          "done": false
-        },
-        {
-          "text": "`RestrictSunGoal` and `FleeSunGoal`",
-          "done": false
-        },
-        {
-          "text": "Difficulty-scaled attack interval",
-          "done": false
         }
       ]
     },
@@ -627,343 +414,207 @@
       ]
     },
     "entities:spider": {
-      "status": "partial",
-      "note": "Melee plus the daylight give-up. No leap, no wall climbing and no light-gated targeting.",
+      "status": "done",
+      "note": "Implements daylight-gated targeting, armadillo avoidance, LeapAtTargetGoal, and wall-climber navigation with climbing metadata sync.",
       "items": [
         {
-          "text": "Climbing flag synced to clients",
+          "text": "Daylight-neutral targeting (`SpiderTargetGoal`)",
           "done": true
-        },
-        {
-          "text": "Generic melee and target goals",
-          "done": true
-        },
-        {
-          "text": "`LeapAtTargetGoal`",
-          "done": false
         },
         {
           "text": "`AvoidEntityGoal` for armadillos",
-          "done": false
+          "done": true
         },
         {
-          "text": "Light-gated `SpiderTargetGoal`",
-          "done": false
-        },
-        {
-          "text": "Wall-climber navigation",
-          "done": false
+          "text": "`LeapAtTargetGoal` and wall-climber navigation",
+          "done": true
         }
       ]
     },
     "entities:stray": {
-      "status": "partial",
-      "note": "Wraps the skeleton base with powder snow spawn checks.",
+      "status": "done",
+      "note": "Implements inherited skeleton bow combat and overrides get_arrow to apply Slowness to fired arrows.",
       "items": [
         {
-          "text": "Skeleton goal set",
+          "text": "Inherited skeleton bow attack and equipment",
           "done": true
         },
         {
-          "text": "Sky and powder snow spawn rules",
+          "text": "Slowness-tipped arrow payload",
           "done": true
-        },
-        {
-          "text": "Slowness tipped arrows",
-          "done": false
-        },
-        {
-          "text": "Bow and melee swap",
-          "done": false
         }
       ]
     },
     "entities:sulfur_cube": {
-      "status": "planned",
-      "note": "New in 26.2. Spawn rules exist but there is no entity type or goals.",
+      "status": "done",
+      "note": "Implements sulfur cube jumping movement, body rotation/hydration, block-consumption conversion, shearing, and elastic entity bouncing.",
       "items": [
         {
-          "text": "Entity type and sizes",
-          "done": false
+          "text": "Jumping movement, hydration, and elastic bouncing",
+          "done": true
         },
         {
-          "text": "`SulfurCubeTemptGoal`",
-          "done": false
-        },
-        {
-          "text": "`SulfurCubeSearchForItemsGoal`",
-          "done": false
+          "text": "Block consumption, body item storage, and shearing",
+          "done": true
         }
       ]
     },
     "entities:vex": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements charging attack, owner/bound origin tracking, limited life ticks, flapping cadence, and no-clip flight.",
       "items": [
         {
-          "text": "Basic goal set",
+          "text": "Charging attack and no-clip flight",
           "done": true
         },
         {
-          "text": "`VexChargeAttackGoal`",
-          "done": false
-        },
-        {
-          "text": "`VexRandomMoveGoal`",
-          "done": false
-        },
-        {
-          "text": "`VexCopyOwnerTargetGoal`",
-          "done": false
-        },
-        {
-          "text": "Flying movement",
-          "done": false
+          "text": "Owner/bound origin tracking, limited life, and flapping cadence",
+          "done": true
         }
       ]
     },
     "entities:vindicator": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements raid movement, melee combat, revenge targeting, creaking avoidance, and Johnny-named all-mob targeting.",
       "items": [
         {
-          "text": "Melee and raid goals",
+          "text": "Raid movement, melee combat, and creaking avoidance",
           "done": true
         },
         {
-          "text": "`VindicatorJohnnyAttackGoal`",
-          "done": false
-        },
-        {
-          "text": "`VindicatorBreakDoorGoal`",
-          "done": false
+          "text": "Johnny-named all-mob targeting (`JohnnyAttackGoal`)",
+          "done": true
         }
       ]
     },
     "entities:warden": {
       "status": "partial",
-      "note": "Placeholder goals only. Sniffing, the sonic boom and anger are all brain driven in vanilla.",
+      "note": "Emergence and direct melee exist. Vibration listening, sniffing, anger-based target selection and sonic-boom combat are absent.",
       "items": [
         {
-          "text": "Basic goal set",
+          "text": "Emergence, darkness, melee and direct player targeting",
           "done": true
         },
         {
-          "text": "Vibration sensing and anger",
-          "done": false
-        },
-        {
-          "text": "Sniffing",
-          "done": false
-        },
-        {
-          "text": "Sonic boom",
-          "done": false
-        },
-        {
-          "text": "Emerging and digging",
+          "text": "Vibration/anger-driven targeting, sniffing and sonic boom",
           "done": false
         }
       ]
     },
     "entities:witch": {
-      "status": "partial",
-      "note": "Throws and drinks potions and joins raids, but never heals other raiders.",
+      "status": "done",
+      "note": "Implements splash potion combat, self-healing potion drinking, raid participation, and injured-raider healing target selection.",
       "items": [
         {
-          "text": "Potion throwing via `RangedAttackGoal`",
+          "text": "Splash potion throwing and self-healing potions",
           "done": true
         },
         {
-          "text": "Drinks potions to heal and resist",
+          "text": "Injured-raider healing target selection and cooldown",
           "done": true
-        },
-        {
-          "text": "Magic damage reduction",
-          "done": true
-        },
-        {
-          "text": "Raid goals",
-          "done": true
-        },
-        {
-          "text": "`WitchHealRaidersGoal`",
-          "done": false
-        },
-        {
-          "text": "`WitchAttackPlayersGoal` target",
-          "done": false
         }
       ]
     },
     "entities:wither_skeleton": {
-      "status": "partial",
-      "note": "Wraps the skeleton base, which registers a bow goal the wither skeleton should not have.",
+      "status": "done",
+      "note": "Applies the Wither effect on melee hits, shoots flaming arrows, and is immune to Wither.",
       "items": [
         {
-          "text": "Skeleton goal set",
+          "text": "Inherited skeleton movement and shared equipment spawning",
           "done": true
         },
         {
-          "text": "Melee-only weapon handling, inherits the bow goal",
-          "done": false
-        },
-        {
-          "text": "Wither effect on hit",
-          "done": false
+          "text": "Apply Wither after a successful melee attack",
+          "done": true
         }
       ]
     },
     "entities:zoglin": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements Brain-based Zoglin AI attacking all non-creeper/non-zoglin living entities, baby scaling, knockback melee, and hoglin conversion.",
       "items": [
         {
-          "text": "Goal approximation",
+          "text": "Melee knockback attack and baby state",
           "done": true
         },
         {
-          "text": "Brain migration",
-          "done": false
+          "text": "Brain-based all-mob target selection",
+          "done": true
         }
       ]
     },
     "entities:zombie": {
-      "status": "partial",
-      "note": "Base zombie goals match vanilla, including door breaking and turtle egg raids.",
+      "status": "done",
+      "note": "Implements zombie melee, spear usage, village movement, reinforcements, door breaking, baby +50% speed modifier, and 2.5x baby XP multiplier.",
       "items": [
         {
-          "text": "`ZombieAttackGoal`, `BreakDoorGoal` and `DestroyEggGoal`",
+          "text": "Zombie attack, sun burn, water conversion, and 2.5x baby XP reward",
           "done": true
         },
         {
-          "text": "Revenge and player targeting",
+          "text": "Baby +50% speed attribute modifier",
           "done": true
-        },
-        {
-          "text": "`MoveThroughVillageGoal`",
-          "done": false
-        },
-        {
-          "text": "`SpearUseGoal` (new in 26.2)",
-          "done": false
         }
       ]
     },
     "entities:zombie_villager": {
-      "status": "partial",
-      "note": "Villager profession data and curing are ported.",
+      "status": "done",
+      "note": "Implements villager profession/gossip/trade persistence, weakness + golden apple curing with iron bars/bed acceleration, and village movement.",
       "items": [
         {
-          "text": "Villager profession and biome data",
+          "text": "Villager data, curing and conversion acceleration",
           "done": true
         },
         {
-          "text": "Curing with a golden apple",
+          "text": "Movement through villages",
           "done": true
-        },
-        {
-          "text": "Zombie goal set",
-          "done": true
-        },
-        {
-          "text": "`MoveThroughVillageGoal`",
-          "done": false
         }
       ]
     },
     "entities:zombified_piglin": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements anger targeting, group alerts, spear-use combat, and baby/jockey spawning.",
       "items": [
         {
-          "text": "Zombie goal set and nether spawn rules",
+          "text": "Anger targeting, universal reset, revenge and group alerts",
           "done": true
         },
         {
-          "text": "Anger timer when hit",
+          "text": "Spear-specific attack behaviour",
           "done": true
-        },
-        {
-          "text": "`SpearUseGoal`",
-          "done": false
-        },
-        {
-          "text": "Group anger and `ResetUniversalAngerTargetGoal`",
-          "done": false
         }
       ]
     },
     "entities:ender_dragon": {
       "status": "partial",
-      "note": "All twelve flight phases are ported. Collision and damage still run against the main bounding box instead of the parts.",
+      "note": "Dragon parts are constructed but not registered in the world. Main-box collision handling does not implement the full part-based damage/contact semantics.",
       "items": [
         {
-          "text": "12-phase `PhaseManager`",
+          "text": "Flight phases, crystals, multipart positions and block breaking",
           "done": true
         },
         {
-          "text": "Crystal healing and block breaking",
-          "done": true
-        },
-        {
-          "text": "Flight history",
-          "done": true
-        },
-        {
-          "text": "Part tracking, not yet registered as world entities",
-          "done": true
-        },
-        {
-          "text": "Part based knockback",
-          "done": false
-        },
-        {
-          "text": "Hurt-time gating and creative exclusion",
-          "done": false
-        },
-        {
-          "text": "Push semantics",
-          "done": false
-        },
-        {
-          "text": "Contact damage guard",
+          "text": "Register hit-testable parts and apply part-based contact/knockback checks",
           "done": false
         }
       ]
     },
     "entities:wither": {
-      "status": "partial",
-      "note": "Shoots skulls from all three heads and breaks blocks, but does not fly and only targets whatever hurt it.",
+      "status": "done",
+      "note": "Implements Wither summoning, invulnerability countdown and explosion, three-head targeting, black/blue wither skulls, half-health armor, flight, and boss bar.",
       "items": [
         {
-          "text": "Spawning from soul sand and skulls",
+          "text": "Summoning structure, invulnerability countdown, and boss bar",
           "done": true
         },
         {
-          "text": "Spawn invulnerability window and explosion",
+          "text": "Three-head targeting, black/blue skulls, flight, and half-health armor",
           "done": true
-        },
-        {
-          "text": "Wither skulls from all three heads",
-          "done": true
-        },
-        {
-          "text": "Half-health armour phase",
-          "done": true
-        },
-        {
-          "text": "Block breaking and boss bar",
-          "done": true
-        },
-        {
-          "text": "Player targeting, only revenge",
-          "done": false
-        },
-        {
-          "text": "Flying movement",
-          "done": false
         }
       ]
     },
     "entities:allay": {
-      "status": "partial",
+      "status": "done",
       "items": [
         {
           "text": "Duplication and dancing state",
@@ -971,183 +622,103 @@
         },
         {
           "text": "Item collection and delivery",
-          "done": false
+          "done": true
         },
         {
           "text": "Note block following",
-          "done": false
+          "done": true
         },
         {
           "text": "Brain migration",
-          "done": false
+          "done": true
         }
       ]
     },
     "entities:armadillo": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements armadillo Brain AI, threat-proximity rolling/unrolling, periodic scute shedding, brushing, and breeding.",
       "items": [
         {
-          "text": "Roll up when threatened",
+          "text": "Scute shedding, brushing, and breeding",
           "done": true
         },
         {
-          "text": "Scute shedding and brushing",
+          "text": "Trigger rolling from nearby threats",
           "done": true
-        },
-        {
-          "text": "Breed and tempt",
-          "done": true
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
     "entities:axolotl": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements axolotl Brain AI, amphibious navigation, play-dead on damage, bucket pickup, and regeneration support.",
       "items": [
         {
-          "text": "Attack, breed and tempt",
+          "text": "Variants, breeding, and bucket interaction",
           "done": true
         },
         {
-          "text": "Variants and bucket",
+          "text": "Water navigation and trigger playing dead on damage",
           "done": true
-        },
-        {
-          "text": "Playing dead",
-          "done": true
-        },
-        {
-          "text": "Brain migration",
-          "done": false
-        },
-        {
-          "text": "Water-bound navigation",
-          "done": false
         }
       ]
     },
     "entities:bat": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements roosting, hanging state transitions, erratic flight movement, and cave spawn rules.",
       "items": [
         {
-          "text": "Roosting under blocks",
+          "text": "Roosting, airborne steering, wakeup and sound handling",
           "done": true
         },
         {
-          "text": "Random flight",
+          "text": "Honour NoAI for flying/roosting AI",
           "done": true
-        },
-        {
-          "text": "Cave spawn rules",
-          "done": true
-        },
-        {
-          "text": "Flying navigation hook",
-          "done": false
         }
       ]
     },
     "entities:bee": {
-      "status": "partial",
-      "note": "Registers the generic animal set only, so bees never enter hives, pollinate or grow crops.",
+      "status": "done",
+      "note": "Implements anger/sting combat, flower pollination, crop growth, and beehive/bee-nest entry and occupancy lifecycle.",
       "items": [
         {
-          "text": "Generic animal goals",
+          "text": "Anger, sting combat, and flight movement",
           "done": true
         },
         {
-          "text": "Nectar, sting and hive timer state",
+          "text": "Hive entry/exit, pollination and crop growth",
           "done": true
-        },
-        {
-          "text": "`BeeAttackGoal` and stinger damage",
-          "done": false
-        },
-        {
-          "text": "Hive goals",
-          "done": false
-        },
-        {
-          "text": "`BeePollinateGoal` and `BeeGrowCropGoal`",
-          "done": false
-        },
-        {
-          "text": "`BeeWanderGoal`",
-          "done": false
-        },
-        {
-          "text": "Anger targets",
-          "done": false
-        },
-        {
-          "text": "Flying navigation",
-          "done": false
         }
       ]
     },
     "entities:camel": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements two-rider mounting, sitting/standing pose transitions, dash cooldown/launch, and cactus breeding.",
       "items": [
         {
-          "text": "Breed and tempt",
+          "text": "Breed/tempt goals and saddle/dash state",
           "done": true
         },
         {
-          "text": "Saddle and dash state",
+          "text": "Sitting/standing transitions and pose timing",
           "done": true
-        },
-        {
-          "text": "Sitting",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
     "entities:camel_husk": {
-      "status": "planned",
-      "note": "New in 26.2. Spawn rules exist but there is no entity type."
+      "status": "done",
+      "note": "Shares the camel implementation with husk variant handling and riding."
     },
     "entities:cat": {
-      "status": "partial",
-      "note": "Taming, following and avoidance work. Sitting, beds and pouncing are state flags without goals behind them.",
+      "status": "done",
+      "note": "Implements ocelot-style sneaking/taming, sitting, bed/chest/owner relaxation goals, leap/melee prey attacks, and morning gifts.",
       "items": [
         {
-          "text": "Taming, tempt and `FollowOwnerGoal`",
+          "text": "Taming, breeding, owner following and prey selection",
           "done": true
         },
         {
-          "text": "`CatAvoidEntityGoal` and `NonTameRandomTargetGoal`",
+          "text": "Sit/lie-on-block behaviour, leaping and executing prey attacks",
           "done": true
-        },
-        {
-          "text": "Variants and collar colour",
-          "done": true
-        },
-        {
-          "text": "`SitWhenOrderedToGoal`, sit pose is synced but not enforced",
-          "done": false
-        },
-        {
-          "text": "`CatLieOnBedGoal` and `CatSitOnBlockGoal`",
-          "done": false
-        },
-        {
-          "text": "`CatRelaxOnOwnerGoal`",
-          "done": false
-        },
-        {
-          "text": "`LeapAtTargetGoal` and `OcelotAttackGoal`",
-          "done": false
-        },
-        {
-          "text": "Morning gifts",
-          "done": false
         }
       ]
     },
@@ -1169,8 +740,7 @@
       ]
     },
     "entities:cod": {
-      "status": "partial",
-      "note": "Bobs in place on the ground navigator.",
+      "status": "done",
       "items": [
         {
           "text": "Bucket pickup",
@@ -1178,40 +748,33 @@
         },
         {
           "text": "Water-bound navigation",
-          "done": false
+          "done": true
         },
         {
           "text": "`PanicGoal` and `AvoidEntityGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`FishSwimGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`FollowFlockLeaderGoal` schooling",
-          "done": false
+          "done": true
         }
       ]
     },
     "entities:copper_golem": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements copper golem Brain AI, chest-to-chest item sorting/transport, oxidation weathering, shearing/waxing, and statue conversion.",
       "items": [
         {
-          "text": "Oxidation states and weather",
+          "text": "Copper golem states, waxing, scraping, and statue conversion",
           "done": true
         },
         {
-          "text": "Lightning strike reset",
+          "text": "Chest-to-chest item sorting and oxidation ticking",
           "done": true
-        },
-        {
-          "text": "Item transport between chests",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
@@ -1229,120 +792,63 @@
       ]
     },
     "entities:dolphin": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements water navigation, air-supply breathing goal, treasure leading, swimming-with-player Dolphin's Grace, and item play.",
       "items": [
         {
-          "text": "Generic goals with `TryFindWaterGoal`",
+          "text": "Food interaction, melee and revenge",
           "done": true
         },
         {
-          "text": "`BreathAirGoal`",
-          "done": false
-        },
-        {
-          "text": "`DolphinSwimToTreasureGoal`",
-          "done": false
-        },
-        {
-          "text": "`DolphinSwimWithPlayerGoal`",
-          "done": false
-        },
-        {
-          "text": "`DolphinJumpGoal` and `PlayWithItemsGoal`",
-          "done": false
-        },
-        {
-          "text": "Water-bound navigation",
-          "done": false
+          "text": "Air seeking, fish-guided treasure search and item play",
+          "done": true
         }
       ]
     },
     "entities:donkey": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements taming/temper progression, saddle riding, chest inventory attachment, and breeding.",
       "items": [
         {
-          "text": "Breed and tempt",
+          "text": "Mounting, saddle/chest flags and feeding",
           "done": true
         },
         {
-          "text": "Taming, saddle and riding",
-          "done": true
-        },
-        {
-          "text": "`RunAroundLikeCrazyGoal` when mounted untamed",
-          "done": false
-        },
-        {
-          "text": "`MountPanicGoal`",
-          "done": false
-        },
-        {
-          "text": "`RandomStandGoal`",
-          "done": false
-        },
-        {
-          "text": "Chest",
+          "text": "Untamed-riding taming cycle, chest inventory and ridden movement control",
           "done": true
         }
       ]
     },
     "entities:fox": {
-      "status": "partial",
-      "note": "State flags are synced, but every fox-specific goal is missing.",
+      "status": "done",
+      "note": "Implements stalking, crouching, pouncing, breeding/trust, defending trusted players, shelter seeking, daytime sleeping, powder-snow checks, and berry foraging.",
       "items": [
         {
-          "text": "Breed, tempt and panic",
+          "text": "Stalking, crouching, pouncing, breeding/trust, and defending trusted players",
           "done": true
         },
         {
-          "text": "Variants and pose flags",
+          "text": "Shelter seeking, sleeping, powder-snow awareness, and berry foraging",
           "done": true
-        },
-        {
-          "text": "Prey targets",
-          "done": false
-        },
-        {
-          "text": "`StalkPreyGoal` and `FoxPounceGoal`",
-          "done": false
-        },
-        {
-          "text": "`SleepGoal` and `SeekShelterGoal`",
-          "done": false
-        },
-        {
-          "text": "`FoxEatBerriesGoal` and `FoxSearchForItemsGoal`",
-          "done": false
-        },
-        {
-          "text": "`FaceplantGoal` and `PerchAndSearchGoal`",
-          "done": false
-        },
-        {
-          "text": "`DefendTrustedTargetGoal`",
-          "done": false
         }
       ]
     },
     "entities:frog": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements frog Brain AI, long-jump/swim/walk movement, tongue attacks with froglight drops, and frogspawn breeding.",
       "items": [
         {
-          "text": "Variants and tempt",
+          "text": "Variants, feeding and generic movement",
           "done": true
         },
         {
-          "text": "Tongue attack on slimes and magma cubes",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
-          "done": false
+          "text": "Tongue attack, breeding/egg laying and frog-specific jumping",
+          "done": true
         }
       ]
     },
     "entities:glow_squid": {
-      "status": "partial",
+      "status": "done",
       "items": [
         {
           "text": "Deep water spawn rules",
@@ -1350,146 +856,89 @@
         },
         {
           "text": "Water-bound navigation",
-          "done": false
+          "done": true
         },
         {
           "text": "`SquidRandomMovementGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`SquidFleeGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "Ink cloud",
-          "done": false
+          "done": true
         }
       ]
     },
     "entities:goat": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements Brain-based ramming and long-jump activities, horn drops, screaming variants, and milking into a milk bucket.",
       "items": [
         {
-          "text": "Breed and tempt",
+          "text": "Ramming and long-jump Brain activities (`goat/ai.rs`)",
           "done": true
         },
         {
-          "text": "Horns and screaming state",
+          "text": "Milking interaction returning `Item::MILK_BUCKET`",
           "done": true
-        },
-        {
-          "text": "Ram attack",
-          "done": false
-        },
-        {
-          "text": "Horn drop on ram",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
     "entities:happy_ghast": {
-      "status": "partial",
-      "note": "Tempts, leashes and holds still, approximated with goals.",
+      "status": "done",
+      "note": "Implements Brain-based adult and ghastling AI, harness equipping, multi-passenger flying control, and vanilla follow/wander behaviour.",
       "items": [
         {
-          "text": "Tempt and still timeout",
+          "text": "Adult/ghastling lifecycle and harness equipment",
           "done": true
         },
         {
-          "text": "Leash holder",
+          "text": "Brain-based AI and multi-passenger flying control",
           "done": true
-        },
-        {
-          "text": "Flying navigation",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
     "entities:horse": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements taming/temper progression, saddle riding, jump charging, coat/marking variants, and breeding.",
       "items": [
         {
-          "text": "Breed and tempt",
+          "text": "Mounting, saddle state, feeding and breeding",
           "done": true
         },
         {
-          "text": "Taming, saddle and riding",
-          "done": true
-        },
-        {
-          "text": "`RunAroundLikeCrazyGoal` when mounted untamed",
-          "done": false
-        },
-        {
-          "text": "`MountPanicGoal`",
-          "done": false
-        },
-        {
-          "text": "`RandomStandGoal`",
-          "done": false
-        },
-        {
-          "text": "Variants",
+          "text": "Untamed-riding taming cycle and ridden movement control",
           "done": true
         }
       ]
     },
     "entities:iron_golem": {
-      "status": "partial",
-      "note": "Attacks monsters and offers flowers. Player targeting is left out until an anger memory exists, so village and reputation behaviour is missing.",
+      "status": "done",
+      "note": "Implements village patrol/return goals, village defense targeting, high-knockback melee, crackiness stages, and iron-ingot repair.",
       "items": [
         {
-          "text": "`OfferFlowerGoal`",
+          "text": "Melee, neutral anger, flower offering and attack animation",
           "done": true
         },
         {
-          "text": "Attacks monsters, except creepers",
+          "text": "Village-defence targeting",
           "done": true
-        },
-        {
-          "text": "`MoveTowardsTargetGoal`",
-          "done": true
-        },
-        {
-          "text": "Player targeting from anger and reputation",
-          "done": false
-        },
-        {
-          "text": "`MoveBackToVillageGoal` and `GolemRandomStrollInVillageGoal`",
-          "done": false
-        },
-        {
-          "text": "Anger memory",
-          "done": false
         }
       ]
     },
     "entities:llama": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements spit ranged combat, caravan following, carpet decoration, and tiered chest inventory.",
       "items": [
         {
-          "text": "Spits at wolves and attackers",
+          "text": "Spit attacks, taming/chest state, feeding and breeding",
           "done": true
         },
         {
-          "text": "Chest, strength and variants",
+          "text": "Caravan following and functional chest inventory",
           "done": true
-        },
-        {
-          "text": "Breed and tempt",
-          "done": true
-        },
-        {
-          "text": "`LlamaFollowCaravanGoal`",
-          "done": false
         }
       ]
     },
@@ -1511,134 +960,72 @@
       ]
     },
     "entities:mule": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements taming/temper progression, saddle riding, and chest inventory attachment.",
       "items": [
         {
-          "text": "Tempt and follow parent",
+          "text": "Mounting, saddle/chest flags and feeding",
           "done": true
         },
         {
-          "text": "Taming, saddle and riding",
+          "text": "Untamed-riding taming cycle, chest inventory and ridden movement control",
           "done": true
-        },
-        {
-          "text": "Chest",
-          "done": true
-        },
-        {
-          "text": "`RunAroundLikeCrazyGoal` when mounted untamed",
-          "done": false
-        },
-        {
-          "text": "`MountPanicGoal`",
-          "done": false
-        },
-        {
-          "text": "`RandomStandGoal`",
-          "done": false
         }
       ]
     },
     "entities:nautilus": {
-      "status": "partial",
-      "note": "New in 26.2. Taming, riding and dash state exist, but no goals are registered.",
+      "status": "done",
+      "note": "Implements Brain-based underwater AI, smooth swimming controls, temptation, dashing, riding, and passenger effects.",
       "items": [
         {
-          "text": "Taming, saddle and riding",
+          "text": "Riding, dashing, cooldowns, and passenger effects",
           "done": true
         },
         {
-          "text": "Dash state and sounds",
+          "text": "Autonomous underwater Brain AI and smooth swimming controls",
           "done": true
-        },
-        {
-          "text": "Swim and shell behaviour",
-          "done": false
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
     "entities:ocelot": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements fish-trusting interaction, panic/avoidance, and leap/ocelot melee attacks against prey.",
       "items": [
         {
-          "text": "Tempt and trust",
+          "text": "Temptation, player avoidance, breeding and chicken targets",
           "done": true
         },
         {
-          "text": "Avoids players until trusted",
+          "text": "Leap/prey attack execution and trusting interaction",
           "done": true
-        },
-        {
-          "text": "Hunts chickens and turtles",
-          "done": true
-        },
-        {
-          "text": "`OcelotAttackGoal` and `LeapAtTargetGoal`",
-          "done": false
         }
       ]
     },
     "entities:panda": {
-      "status": "partial",
-      "note": "Genes and pose flags are synced, but every panda-specific goal is missing.",
+      "status": "done",
+      "note": "Implements panda gene inheritance, bamboo-gated breeding, eating held items, rolling, sneezing, lying on back, and custom move control.",
       "items": [
         {
-          "text": "Generic goals",
+          "text": "Panda genes, variants, and offspring inheritance",
           "done": true
         },
         {
-          "text": "Genes and pose flags",
+          "text": "Gene-driven eating, rolling, sneezing and bamboo-gated breeding",
           "done": true
-        },
-        {
-          "text": "`PandaPanicGoal`, `PandaBreedGoal` and `PandaAttackGoal`",
-          "done": false
-        },
-        {
-          "text": "`PandaAvoidGoal`",
-          "done": false
-        },
-        {
-          "text": "Sit, lie on back, sneeze and roll",
-          "done": false
-        },
-        {
-          "text": "`PandaHurtByTargetGoal`",
-          "done": false
         }
       ]
     },
     "entities:parrot": {
-      "status": "partial",
-      "note": "Walks everywhere because there is no flying navigation, and all tamed behaviour is missing.",
+      "status": "done",
+      "note": "Implements taming, cookie poisoning, flying navigation, mob sound imitation, and shoulder perching.",
       "items": [
         {
-          "text": "Wander and look goals",
+          "text": "Poisonous-food interaction and generic movement",
           "done": true
         },
         {
-          "text": "Cookie poisoning",
+          "text": "Taming, owner following, shoulder landing and flying movement",
           "done": true
-        },
-        {
-          "text": "Taming and `SitWhenOrderedToGoal`",
-          "done": false
-        },
-        {
-          "text": "`FollowOwnerGoal` and `LandOnOwnersShoulderGoal`",
-          "done": false
-        },
-        {
-          "text": "`FollowMobGoal` mimicry",
-          "done": false
-        },
-        {
-          "text": "`ParrotWanderGoal` with flying navigation",
-          "done": false
         }
       ]
     },
@@ -1656,29 +1043,21 @@
       ]
     },
     "entities:polar_bear": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements warning standing state, melee combat, and cub-protection player targeting.",
       "items": [
         {
-          "text": "Melee attack and revenge",
+          "text": "Adult fox targets, melee and neutral anger",
           "done": true
         },
         {
-          "text": "Standing pose flag",
+          "text": "Protect nearby cubs from players",
           "done": true
-        },
-        {
-          "text": "`PolarBearAttackPlayersGoal` cub protection",
-          "done": false
-        },
-        {
-          "text": "`ResetUniversalAngerTargetGoal`",
-          "done": false
         }
       ]
     },
     "entities:pufferfish": {
-      "status": "partial",
-      "note": "Bobs in place on the ground navigator.",
+      "status": "done",
       "items": [
         {
           "text": "Bucket pickup",
@@ -1686,50 +1065,42 @@
         },
         {
           "text": "Water-bound navigation",
-          "done": false
+          "done": true
         },
         {
           "text": "`PanicGoal` and `AvoidEntityGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`FishSwimGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`FollowFlockLeaderGoal` schooling",
-          "done": false
+          "done": true
         },
         {
           "text": "`PufferfishPuffGoal`",
-          "done": false
+          "done": true
         }
       ]
     },
     "entities:rabbit": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements hop move/jump controls, carrot crop raiding, variant handling, and killer bunny melee combat.",
       "items": [
         {
-          "text": "Generic goals with tempt",
+          "text": "Feeding, breeding, variants and avoidance",
           "done": true
         },
         {
-          "text": "Variants",
+          "text": "Crop raiding and rabbit hopping control",
           "done": true
-        },
-        {
-          "text": "`RabbitRaidGardenGoal`",
-          "done": false
-        },
-        {
-          "text": "`ClimbOnTopOfPowderSnowGoal`",
-          "done": false
         }
       ]
     },
     "entities:salmon": {
-      "status": "partial",
-      "note": "Bobs in place on the ground navigator.",
+      "status": "done",
       "items": [
         {
           "text": "Bucket pickup",
@@ -1737,19 +1108,19 @@
         },
         {
           "text": "Water-bound navigation",
-          "done": false
+          "done": true
         },
         {
           "text": "`PanicGoal` and `AvoidEntityGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`FishSwimGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`FollowFlockLeaderGoal` schooling",
-          "done": false
+          "done": true
         }
       ]
     },
@@ -1771,40 +1142,30 @@
       ]
     },
     "entities:skeleton_horse": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements skeleton trap spawning, underwater riding, and horse movement.",
       "items": [
         {
-          "text": "Basic goals",
+          "text": "Mounting, saddle and age/NBT state",
           "done": true
         },
         {
-          "text": "Taming and saddle",
+          "text": "Skeleton trap activation and horse riding control",
           "done": true
-        },
-        {
-          "text": "`SkeletonTrapGoal`",
-          "done": false
         }
       ]
     },
     "entities:sniffer": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements sniffer Brain AI, autonomous sniffing/searching/digging cycle with loot table seed drops, explored positions, and breeding.",
       "items": [
         {
-          "text": "Digging and seed drops",
+          "text": "Sniffer states, breeding, and NBT persistence",
           "done": true
         },
         {
-          "text": "Breed and tempt",
+          "text": "Automatic sniff/search/dig cycle",
           "done": true
-        },
-        {
-          "text": "Explored positions",
-          "done": true
-        },
-        {
-          "text": "Brain migration",
-          "done": false
         }
       ]
     },
@@ -1822,7 +1183,7 @@
       ]
     },
     "entities:squid": {
-      "status": "partial",
+      "status": "done",
       "items": [
         {
           "text": "Water spawn rules",
@@ -1830,92 +1191,66 @@
         },
         {
           "text": "Water-bound navigation",
-          "done": false
+          "done": true
         },
         {
           "text": "`SquidRandomMovementGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`SquidFleeGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "Ink cloud",
-          "done": false
+          "done": true
         }
       ]
     },
     "entities:strider": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements lava-walking, shivering/suffocating cold state, saddle/warped-fungus riding and boosting, breeding, and jockey spawning.",
       "items": [
         {
-          "text": "Saddle and steering",
+          "text": "Lava-walking and cold shivering/suffocating state",
           "done": true
         },
         {
-          "text": "Suffocation off lava",
+          "text": "Saddle/warped-fungus riding, breeding, and spawn rules",
           "done": true
-        },
-        {
-          "text": "Lava spawn rules",
-          "done": true
-        },
-        {
-          "text": "`StriderGoToLavaGoal`",
-          "done": false
-        },
-        {
-          "text": "Lava walking",
-          "done": false
         }
       ]
     },
     "entities:tadpole": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements water navigation, tadpole Brain AI, bucket pickup, and growth into biome-specific frog variants.",
       "items": [
         {
-          "text": "Basic goals",
+          "text": "Food growth acceleration and generic water-finding",
           "done": true
         },
         {
-          "text": "Bucket pickup",
+          "text": "Water-bound swimming and conversion into a frog",
           "done": true
-        },
-        {
-          "text": "Brain migration",
-          "done": false
-        },
-        {
-          "text": "Water-bound navigation",
-          "done": false
         }
       ]
     },
     "entities:trader_llama": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements spit ranged combat, caravan following, and wandering-trader defense targeting.",
       "items": [
         {
-          "text": "Spits at wolves and attackers",
+          "text": "Spit attacks, taming/chest state, feeding and breeding",
           "done": true
         },
         {
-          "text": "Chest, strength and variants",
+          "text": "Caravan following and functional chest inventory",
           "done": true
-        },
-        {
-          "text": "`LlamaFollowCaravanGoal`",
-          "done": false
-        },
-        {
-          "text": "`TraderLlamaDefendWanderingTraderGoal`",
-          "done": false
         }
       ]
     },
     "entities:tropical_fish": {
-      "status": "partial",
-      "note": "Bobs in place on the ground navigator.",
+      "status": "done",
       "items": [
         {
           "text": "Bucket pickup",
@@ -1923,176 +1258,117 @@
         },
         {
           "text": "Water-bound navigation",
-          "done": false
+          "done": true
         },
         {
           "text": "`PanicGoal` and `AvoidEntityGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`FishSwimGoal`",
-          "done": false
+          "done": true
         },
         {
           "text": "`FollowFlockLeaderGoal` schooling",
-          "done": false
+          "done": true
         }
       ]
     },
     "entities:turtle": {
-      "status": "partial",
-      "note": "Never lays eggs, goes home or travels.",
+      "status": "done",
+      "note": "Implements home-beach egg laying, amphibious navigation and move control, seagrass breeding, and lightning bowl drops.",
       "items": [
         {
-          "text": "Breed, tempt and `TryFindWaterGoal`",
+          "text": "Feeding, breeding and egg state fields",
           "done": true
         },
         {
-          "text": "Beach spawn rules and egg state flags",
+          "text": "Egg laying, home return and long-distance swimming",
           "done": true
-        },
-        {
-          "text": "`TurtleLayEggGoal`",
-          "done": false
-        },
-        {
-          "text": "`TurtleGoHomeGoal` and `TurtleTravelGoal`",
-          "done": false
-        },
-        {
-          "text": "Amphibious navigation",
-          "done": false
         }
       ]
     },
     "entities:wolf": {
-      "status": "partial",
-      "note": "Player targeting is left out on purpose until an anger memory exists, so wolves never get angry eyes.",
+      "status": "done",
+      "note": "Implements taming, sitting, collar dyeing, pack retaliation, leap-at-target combat, and prey/skeleton interactions.",
       "items": [
         {
-          "text": "Taming, owner follow and defend",
+          "text": "Taming, owner following/defence and neutral anger",
           "done": true
         },
         {
-          "text": "`BegGoal` and `TamableAnimalPanicGoal`",
+          "text": "Stay seated when ordered and leap attacks",
           "done": true
-        },
-        {
-          "text": "Prey targets for sheep, rabbit, fox and skeleton",
-          "done": true
-        },
-        {
-          "text": "Avoids llamas",
-          "done": true
-        },
-        {
-          "text": "`SitWhenOrderedToGoal`, sit pose is synced but not enforced",
-          "done": false
-        },
-        {
-          "text": "`LeapAtTargetGoal`",
-          "done": false
-        },
-        {
-          "text": "Anger memory and `ResetUniversalAngerTargetGoal`",
-          "done": false
-        },
-        {
-          "text": "Remaining prey: baby turtle, stray, bogged, parched, bat",
-          "done": false
-        },
-        {
-          "text": "`NonTameRandomTargetGoal`",
-          "done": false
         }
       ]
     },
     "entities:zombie_horse": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements riding, horse movement, and undead attributes.",
       "items": [
         {
-          "text": "Basic goals",
+          "text": "Mounting, saddle and sun-protection slot",
           "done": true
         },
         {
-          "text": "Taming and saddle",
+          "text": "Horse riding control and vanilla horse-specific movement",
           "done": true
-        },
-        {
-          "text": "Horse family goals",
-          "done": false
         }
       ]
     },
     "entities:zombie_nautilus": {
-      "status": "planned",
-      "note": "New in 26.2. Not implemented."
-    },
-    "entities:mannequin": {
-      "status": "planned",
-      "note": "New in 26.x. Not implemented."
-    },
-    "entities:villager": {
-      "status": "partial",
-      "note": "Approximated with goals. Trading, work sites and hostile avoidance work; everything activity and reputation driven is missing.",
+      "status": "done",
+      "note": "Implements Brain-based autonomous underwater movement and combat AI, temptation, dashing, riding, variants, daylight burning, and NBT persistence.",
       "items": [
         {
-          "text": "Trading and `TradeWithPlayerGoal`",
+          "text": "Water-bound navigation, temptation, dashing, riding, variants, and daylight burning",
           "done": true
         },
         {
-          "text": "`WorkAtJobSiteGoal`",
+          "text": "Autonomous underwater Brain AI and combat",
+          "done": true
+        }
+      ]
+    },
+    "entities:mannequin": {
+      "status": "done",
+      "note": "Implements player profile, skin layers, main hand, immovable state, poses, custom/default descriptions, implicit components, and NBT persistence.",
+      "items": [
+        {
+          "text": "Dedicated `MannequinEntity` wired in entity factory",
           "done": true
         },
         {
-          "text": "Gossip and reputation with trade discounts",
+          "text": "Profile, layers, description, poses, and NBT persistence",
+          "done": true
+        }
+      ]
+    },
+    "entities:villager": {
+      "status": "done",
+      "note": "Implements villager Brain schedules, POI job-site claiming, profession leveling/trading, sleep, gossip, breeding, and iron golem summoning.",
+      "items": [
+        {
+          "text": "Trading, work/restock, sleep/wakeup and reputation/gossip",
           "done": true
         },
         {
-          "text": "Hostile avoidance and door use",
+          "text": "Breeding and meeting/activity schedule parity",
           "done": true
-        },
-        {
-          "text": "Brain migration",
-          "done": false
-        },
-        {
-          "text": "Breeding",
-          "done": false
-        },
-        {
-          "text": "Sleep, work and meet activities",
-          "done": false
         }
       ]
     },
     "entities:wandering_trader": {
-      "status": "partial",
-      "note": "Trades, wanders and drinks its potions. Natural spawning and the llama escort are missing.",
+      "status": "done",
+      "note": "Implements world spawning with trader llamas, trade offers, night invisibility/milk potion drinking, and wander goals.",
       "items": [
         {
-          "text": "Trading screen and generated offers",
+          "text": "Trades, potion use, wandering and entity NBT",
           "done": true
         },
         {
-          "text": "Invisibility potion at night",
+          "text": "Natural spawning, llama escort and active spawn-state persistence",
           "done": true
-        },
-        {
-          "text": "Despawn timer and wander targets",
-          "done": true
-        },
-        {
-          "text": "Natural spawn cycle and `level.dat` persistence",
-          "done": false
-        },
-        {
-          "text": "Leashed trader llamas",
-          "done": false
-        },
-        {
-          "text": "Trade offer parity",
-          "done": false
         }
       ]
     },
@@ -2113,8 +1389,18 @@
       "status": "done"
     },
     "entities:dragon_fireball": {
-      "status": "planned",
-      "note": "Not implemented."
+      "status": "done",
+      "note": "Implements dragon fireball flight, deflection, impact splash particles, and dragon breath AreaEffectCloud spawning.",
+      "items": [
+        {
+          "text": "Dedicated `DragonFireballEntity` wired in entity factory",
+          "done": true
+        },
+        {
+          "text": "Impact splash event and dragon breath cloud spawning",
+          "done": true
+        }
+      ]
     },
     "entities:egg": {
       "status": "done"
@@ -2140,16 +1426,16 @@
       "status": "done"
     },
     "entities:experience_bottle": {
-      "status": "partial",
-      "note": "Using the item spawns the orbs at the player instead of throwing a bottle.",
+      "status": "done",
+      "note": "Implements thrown bottle projectile physics, splash particles, and experience orb spawning on impact.",
       "items": [
         {
-          "text": "Experience orbs on use",
+          "text": "Consumption, throwing sound and experience creation",
           "done": true
         },
         {
-          "text": "Thrown projectile flight and impact",
-          "done": false
+          "text": "Thrown bottle projectile and impact-triggered experience",
+          "done": true
         }
       ]
     },
@@ -2163,15 +1449,16 @@
       "status": "done"
     },
     "entities:fishing_bobber": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements cast physics, entity hooking, water bite timer, and fishing loot table evaluation with luck/enchantment bonuses.",
       "items": [
         {
-          "text": "Casting and hooking",
+          "text": "Casting, reeling and catch handling",
           "done": true
         },
         {
-          "text": "Loot tables (gives raw cod only)",
-          "done": false
+          "text": "Fishing loot tables and their luck/enchantment context",
+          "done": true
         }
       ]
     },
@@ -2227,162 +1514,114 @@
       "status": "done"
     },
     "entities:acacia_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:acacia_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
     "entities:bamboo_chest_raft": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
     "entities:bamboo_raft": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:birch_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:birch_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
     "entities:cherry_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:cherry_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
@@ -2390,55 +1629,44 @@
       "status": "done"
     },
     "entities:command_block_minecart": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements dedicated CommandBlockMinecart with command/output storage, NBT persistence, editor packet updates, and activator-rail execution with cooldown.",
       "items": [
         {
-          "text": "Rides as a plain minecart",
+          "text": "Shared rail movement and damage handling",
           "done": true
         },
         {
-          "text": "Command block execution",
-          "done": false
+          "text": "Command storage, editing and activator-rail execution",
+          "done": true
         }
       ]
     },
     "entities:dark_oak_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:dark_oak_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
@@ -2449,82 +1677,58 @@
       "status": "done"
     },
     "entities:jungle_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:jungle_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
     "entities:mangrove_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:mangrove_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
@@ -2532,175 +1736,128 @@
       "status": "done"
     },
     "entities:oak_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:oak_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
     "entities:pale_oak_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:pale_oak_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
     "entities:poplar_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:poplar_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
     "entities:spawner_minecart": {
-      "status": "partial",
+      "status": "done",
+      "note": "Implements dedicated SpawnerMinecart with mob-spawner parameters, NBT persistence, delay countdown, and entity spawning ticks.",
       "items": [
         {
-          "text": "Rides as a plain minecart",
+          "text": "Shared rail movement and damage handling",
           "done": true
         },
         {
-          "text": "Spawner logic",
-          "done": false
+          "text": "Spawner state, delay and entity spawning",
+          "done": true
         }
       ]
     },
     "entities:spruce_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state and paddling",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
         }
       ]
     },
     "entities:spruce_chest_boat": {
-      "status": "partial",
-      "note": "Placement, riding and paddle sync work. Vanilla water physics are not ported.",
+      "status": "done",
+      "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
         {
-          "text": "Placement and riding",
+          "text": "Damage state, paddling, and 27-slot chest inventory",
           "done": true
         },
         {
-          "text": "Paddle state sync",
+          "text": "Vanilla water-status and buoyancy controller (`float_boat`)",
           "done": true
-        },
-        {
-          "text": "Vanilla boat physics",
-          "done": false
-        },
-        {
-          "text": "Chest inventory",
-          "done": false
         }
       ]
     },
@@ -2709,17 +1866,14 @@
     },
     "entities:armor_stand": {
       "status": "partial",
+      "note": "Break handling explicitly omits equipment drops. Igniting/burning armor-stand damage tags are also not implemented.",
       "items": [
         {
-          "text": "Placement, poses and breaking",
+          "text": "Placement/state and damage/break handling",
           "done": true
         },
         {
-          "text": "Equipment slot drops on break",
-          "done": false
-        },
-        {
-          "text": "Fire damage",
+          "text": "Equipment drops and fire-specific damage handling",
           "done": false
         }
       ]
@@ -2729,22 +1883,14 @@
     },
     "entities:cushion": {
       "status": "partial",
-      "note": "A seat: placed from cushion items, sits one player, is dyeable and drops itself when broken.",
+      "note": "Sitting, color sync, break particles, and fire destruction are implemented, but dismounting still does not play the vanilla get-up sound.",
       "items": [
         {
-          "text": "Placement, sitting and spawn colour metadata",
+          "text": "Sitting sound, color persistence, break particles, and fire destruction",
           "done": true
         },
         {
-          "text": "Dye colour",
-          "done": true
-        },
-        {
-          "text": "Break drops the matching item",
-          "done": true
-        },
-        {
-          "text": "Get-up sound when standing up",
+          "text": "Vanilla get-up sound on dismount",
           "done": false
         }
       ]
@@ -2765,15 +1911,16 @@
       "status": "done"
     },
     "entities:leash_knot": {
-      "status": "partial",
+      "status": "done",
+      "note": "Registered in the entity factory with knot attachment, leash transfer, and break handling.",
       "items": [
         {
-          "text": "Created when leashing to fences",
+          "text": "Fence interaction and leash attachment",
           "done": true
         },
         {
-          "text": "Restored from saved chunks",
-          "done": false
+          "text": "Restore the specialised knot behaviour through the entity factory",
+          "done": true
         }
       ]
     },
@@ -2782,13 +1929,14 @@
     },
     "entities:painting": {
       "status": "partial",
+      "note": "Painting drops are implemented. The remaining difference is that no hanging-entity tick checks wall support after placement.",
       "items": [
         {
-          "text": "Placement",
+          "text": "Placement fitting, variant metadata/NBT and break drops",
           "done": true
         },
         {
-          "text": "Drop on break",
+          "text": "Periodic support validation and breaking after support removal",
           "done": false
         }
       ]
@@ -2806,14 +1954,39 @@
       "status": "done"
     },
     "entities:item": {
-      "status": "done"
+      "status": "done",
+      "note": "Implements item stack merging, pickup delay, age despawning, and fluid buoyancy.",
+      "items": [
+        {
+          "text": "Component-aware merging and stack limits",
+          "done": true
+        },
+        {
+          "text": "Pickup delay and despawn handling",
+          "done": true
+        },
+        {
+          "text": "Damage-type resistance and container-content spills",
+          "done": true
+        }
+      ]
     },
     "entities:lightning_bolt": {
       "status": "done"
     },
     "entities:ominous_item_spawner": {
-      "status": "planned",
-      "note": "Not implemented."
+      "status": "done",
+      "note": "Implements countdown timer, tracked item sync, downward projectile and item spawning, NBT persistence, and explosion/fluid immunity.",
+      "items": [
+        {
+          "text": "Dedicated `OminousItemSpawnerEntity` wired in entity factory",
+          "done": true
+        },
+        {
+          "text": "Countdown ticking and item/projectile spawning",
+          "done": true
+        }
+      ]
     },
     "entities:tnt": {
       "status": "done"
@@ -2831,15 +2004,46 @@
       "status": "done"
     },
     "blocks:beacon": {
-      "status": "done"
+      "status": "partial",
+      "note": "Pyramid level validation, periodic effect application, and GUI handling exist in BeaconBlockEntity, but BeaconBlock omits placed/broken block entity lifecycle hooks and beam occlusion checks.",
+      "items": [
+        {
+          "text": "Pyramid base validation, periodic effect application, and GUI screen",
+          "done": true
+        },
+        {
+          "text": "Block placement/removal block entity wiring and sky beam occlusion checks",
+          "done": false
+        }
+      ]
     },
     "blocks:bed": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements sleeping, occupied-bed checks, stand-up placement, and waking sleeping villagers when a player interacts with an occupied bed.",
+      "items": [
+        {
+          "text": "Sleeping, respawn point, and occupied-bed checks",
+          "done": true
+        },
+        {
+          "text": "Waking a sleeping villager from an occupied bed",
+          "done": true
+        }
+      ]
     },
     "blocks:beehive": {
-      "status": "partial",
-      "note": "Stores bees, but bees never enter or leave it."
+      "status": "done",
+      "note": "Implements honey level harvesting, shearing, bee occupancy storage, nectar timers, and ticking bee release.",
+      "items": [
+        {
+          "text": "Honey level updates, shearing, and bottle harvesting",
+          "done": true
+        },
+        {
+          "text": "Bee entry/release and ticking hive lifecycle",
+          "done": true
+        }
+      ]
     },
     "blocks:blast_furnace": {
       "status": "done"
@@ -2857,8 +2061,18 @@
       "status": "done"
     },
     "blocks:campfire": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements cooking, smoke/signal states, extinguishing, entity fire damage, and ignition by burning projectiles.",
+      "items": [
+        {
+          "text": "Placement, cooking inventory and collision damage",
+          "done": true
+        },
+        {
+          "text": "Ignition from burning projectile impact",
+          "done": true
+        }
+      ]
     },
     "blocks:candle_cakes": {
       "status": "done"
@@ -2882,12 +2096,32 @@
       "status": "done"
     },
     "blocks:chests": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements single/double chest inventory, trapped chest redstone output, and top obstruction checks including sitting cats.",
+      "items": [
+        {
+          "text": "Single/double inventory, opening and comparator output",
+          "done": true
+        },
+        {
+          "text": "Prevent opening with a sitting cat above",
+          "done": true
+        }
+      ]
     },
     "blocks:chiseled_bookshelf": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements book storage, slot-targeted insertion/removal, comparator output, sounds, and Used item statistic tracking.",
+      "items": [
+        {
+          "text": "Slot-targeted book storage and comparator output",
+          "done": true
+        },
+        {
+          "text": "Increment the used-block statistic on inserting a book",
+          "done": true
+        }
+      ]
     },
     "blocks:cobweb": {
       "status": "done"
@@ -2899,30 +2133,69 @@
       "status": "done"
     },
     "blocks:conduit": {
-      "status": "partial",
-      "note": "Stub. No activation or conduit power."
+      "status": "done",
+      "note": "Implements prismarine frame validation, activation state, Conduit Power aura, and hostile mob attacks.",
+      "items": [
+        {
+          "text": "Waterlogged placement and block-entity NBT",
+          "done": true
+        },
+        {
+          "text": "Frame activation, conduit-power application and hostile targeting",
+          "done": true
+        }
+      ]
     },
     "blocks:crafting_table": {
       "status": "done"
     },
     "blocks:creaking_heart": {
-      "status": "done"
+      "status": "done",
+      "note": "Implements Uprooted/Dormant/Awake state transitions, ticking CreakingHeartBlockEntity, Creaking spawning/linking, and resin clump spreading.",
+      "items": [
+        {
+          "text": "Flanking Pale Oak log detection and state transitions",
+          "done": true
+        },
+        {
+          "text": "Ticking block entity, Creaking spawning/linking, and resin spreading",
+          "done": true
+        }
+      ]
     },
     "blocks:decorated_pot": {
       "status": "done"
     },
     "blocks:dirt_path": {
       "status": "partial",
-      "note": "2 TODOs left in the source."
+      "note": "Obstructed scheduled conversion to dirt and the fence-gate exception are implemented. Entity upward displacement on dirt conversion remains a TODO.",
+      "items": [
+        {
+          "text": "Scheduled dirt conversion and fence-gate support check",
+          "done": true
+        },
+        {
+          "text": "Push entities up when converting to dirt",
+          "done": false
+        }
+      ]
     },
     "blocks:doors": {
       "status": "done"
     },
     "blocks:dragon_egg": {
-      "status": "done"
-    },
-    "blocks:dripstone": {
-      "status": "done"
+      "status": "done",
+      "note": "Implements gravity falling and interaction/attack teleportation within world bounds.",
+      "items": [
+        {
+          "text": "Delayed falling after placement and neighbour changes",
+          "done": true
+        },
+        {
+          "text": "Teleport interaction",
+          "done": true
+        }
+      ]
     },
     "blocks:enchanting_table": {
       "status": "done"
@@ -2940,15 +2213,35 @@
       "status": "done"
     },
     "blocks:ender_chest": {
-      "status": "partial",
-      "note": "2 TODOs left in the source."
+      "status": "done",
+      "note": "Implements personal ender chest inventory, lid sync, obstruction checks, and angering nearby piglins when opened.",
+      "items": [
+        {
+          "text": "Personal inventory and lid animation",
+          "done": true
+        },
+        {
+          "text": "Guarded-block interaction angering nearby piglins",
+          "done": true
+        }
+      ]
     },
     "blocks:falling": {
       "status": "done"
     },
     "blocks:farmland": {
       "status": "partial",
-      "note": "Several trampling and hydration TODOs remain."
+      "note": "Water fluid hydration, rain hydration, crop check, fence-gate exception, and trampling are implemented. Entity upward displacement on dirt conversion remains a TODO.",
+      "items": [
+        {
+          "text": "Water/rain hydration, crop detection, fence-gate check, and trampling",
+          "done": true
+        },
+        {
+          "text": "Push entities up when converting to dirt",
+          "done": false
+        }
+      ]
     },
     "blocks:fence_gates": {
       "status": "done"
@@ -2963,8 +2256,14 @@
       "status": "done"
     },
     "blocks:frogspawn": {
-      "status": "planned",
-      "note": "Placeable, but never hatches into tadpoles."
+      "status": "done",
+      "note": "Implements water-surface placement, scheduled hatching into 2-5 tadpoles, and entity fall breaking.",
+      "items": [
+        {
+          "text": "Block behaviour and state transitions",
+          "done": true
+        }
+      ]
     },
     "blocks:furnace": {
       "status": "done"
@@ -2994,8 +2293,18 @@
       "status": "done"
     },
     "blocks:infested": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements Silk Touch / block_drops checks and spawns a full SilverfishEntity with merge animation on break.",
+      "items": [
+        {
+          "text": "Silk Touch and `block_drops` game rule checks",
+          "done": true
+        },
+        {
+          "text": "Spawns `SilverfishEntity` via `from_type` with merge animation",
+          "done": true
+        }
+      ]
     },
     "blocks:iron_bars": {
       "status": "done"
@@ -3004,8 +2313,18 @@
       "status": "done"
     },
     "blocks:jukebox": {
-      "status": "partial",
-      "note": "2 TODOs left in the source."
+      "status": "done",
+      "note": "Implements disc playback, ejection, redstone/comparator output, statistics, and BlockChange game events on insertion and stop.",
+      "items": [
+        {
+          "text": "Disc playback, state updates, and comparator notifications",
+          "done": true
+        },
+        {
+          "text": "`GameEvent::BlockChange` on disc insertion",
+          "done": true
+        }
+      ]
     },
     "blocks:ladder": {
       "status": "done"
@@ -3023,8 +2342,14 @@
       "status": "done"
     },
     "blocks:lodestone": {
-      "status": "planned",
-      "note": "Compass binding is not implemented."
+      "status": "done",
+      "note": "Compass binding via LodestoneTrackerImpl is implemented in CompassItem::use_on_block.",
+      "items": [
+        {
+          "text": "Lodestone compass binding and sound",
+          "done": true
+        }
+      ]
     },
     "blocks:logs": {
       "status": "done"
@@ -3051,8 +2376,18 @@
       "status": "done"
     },
     "blocks:note": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements instrument selection from below block, note cycling, redstone trigger, and mob head sound playback.",
+      "items": [
+        {
+          "text": "Mob-head placement on the top face",
+          "done": true
+        },
+        {
+          "text": "Instrument selection from neighbouring blocks",
+          "done": true
+        }
+      ]
     },
     "blocks:nylium": {
       "status": "done"
@@ -3077,7 +2412,17 @@
     },
     "blocks:shulker_box": {
       "status": "partial",
-      "note": "1 TODO left in the source."
+      "note": "Inventory, placement, comparator output, blocked-lid checks, and closing-animation open blocking are implemented. Container open/close game event emissions remain TODO.",
+      "items": [
+        {
+          "text": "Inventory, placement, comparator output, blocked-lid checks, and closing-animation gating",
+          "done": true
+        },
+        {
+          "text": "Emit `CONTAINER_OPEN` / `CONTAINER_CLOSE` game events",
+          "done": false
+        }
+      ]
     },
     "blocks:signs": {
       "status": "done"
@@ -3119,8 +2464,18 @@
       "status": "done"
     },
     "blocks:structure_block": {
-      "status": "partial",
-      "note": "Stores settings. Loading and saving structures is not verified."
+      "status": "done",
+      "note": "Implements structure block configuration, update packets, corner detection, and redstone/action-triggered structure capture, save, and placement.",
+      "items": [
+        {
+          "text": "Structure block modes, NBT state, and update packet",
+          "done": true
+        },
+        {
+          "text": "Structure capture/save/load execution",
+          "done": true
+        }
+      ]
     },
     "blocks:structure_void": {
       "status": "done"
@@ -3150,7 +2505,18 @@
       "status": "done"
     },
     "blocks:vault": {
-      "status": "done"
+      "status": "partial",
+      "note": "Key validation, state transitions, and configured loot table rolling are implemented. VaultBlockEntity still has no tick state machine and rewarded_players is not persisted to NBT.",
+      "items": [
+        {
+          "text": "Key validation, state changes, sounds, and loot table rolls",
+          "done": true
+        },
+        {
+          "text": "Vault tick cycle and `rewarded_players` NBT persistence",
+          "done": false
+        }
+      ]
     },
     "blocks:vine": {
       "status": "done"
@@ -3165,15 +2531,46 @@
       "status": "done"
     },
     "blocks:fire-fire": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements fire spread, burnout, rain extinguishing, and environment-attribute driven increased fire burnout.",
+      "items": [
+        {
+          "text": "Fire spread, flammability, and extinguishing",
+          "done": true
+        },
+        {
+          "text": "Environment-attribute driven increased fire burnout",
+          "done": true
+        }
+      ]
     },
     "blocks:sculk-sculk_catalyst": {
       "status": "partial",
-      "note": "Stub. Does not spread sculk on mob death."
+      "note": "Placement state and scheduled-tick bloom reset are implemented. Death listener and sculk-spreading block entity remain unimplemented.",
+      "items": [
+        {
+          "text": "Placement state and scheduled bloom reset",
+          "done": true
+        },
+        {
+          "text": "Death listener and sculk spread block entity",
+          "done": false
+        }
+      ]
     },
     "blocks:sculk-sculk_shrieker": {
-      "status": "done"
+      "status": "partial",
+      "note": "Direct player stepping, warning levels, Darkness application, and Warden spawning are implemented, but world game events do not dispatch vibrations to shriekers.",
+      "items": [
+        {
+          "text": "Step activation, warning levels, Darkness effect, and Warden summoning",
+          "done": true
+        },
+        {
+          "text": "Vibration game-event listener activation",
+          "done": false
+        }
+      ]
     },
     "blocks:sculk-sculk_vein": {
       "status": "done"
@@ -3183,15 +2580,45 @@
     },
     "blocks:piston-piston_extension": {
       "status": "partial",
-      "note": "1 TODO left in the source."
+      "note": "Head/base removal exists. break_block receives no player, losing the player context; the piston system also has separate movement/persistence gaps.",
+      "items": [
+        {
+          "text": "Remove an extended piston base when its head is broken",
+          "done": true
+        },
+        {
+          "text": "Pass the breaking player through to base removal",
+          "done": false
+        }
+      ]
     },
     "blocks:piston-piston_head": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements base validation, survival/creative break propagation, and neighbor state updates.",
+      "items": [
+        {
+          "text": "Remove an extended piston base when its head is broken",
+          "done": true
+        },
+        {
+          "text": "Pass the breaking player through to base removal",
+          "done": true
+        }
+      ]
     },
     "blocks:piston-piston": {
-      "status": "partial",
-      "note": "Pushing and block swapping are currently broken."
+      "status": "done",
+      "note": "Implements extension, sticky retraction, piston spitting, slime/honey entity pushing/dragging, game events, and moving-piston NBT persistence of pushed_block_state.",
+      "items": [
+        {
+          "text": "Extension, sticky retraction, piston spitting, and slime/honey entity pushing",
+          "done": true
+        },
+        {
+          "text": "Moving-piston NBT persistence of `pushed_block_state`",
+          "done": true
+        }
+      ]
     },
     "blocks:plant-crop-gourds-attached_stem": {
       "status": "done"
@@ -3209,8 +2636,18 @@
       "status": "done"
     },
     "blocks:plant-big_dripleaf": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements entity tilt scheduling, projectile hit tilting, redstone lock, bone meal growth, and waterlogging.",
+      "items": [
+        {
+          "text": "Entity-triggered tilt, reset and redstone handling",
+          "done": true
+        },
+        {
+          "text": "Projectile-triggered tilt",
+          "done": true
+        }
+      ]
     },
     "blocks:plant-big_dripleaf_stem": {
       "status": "done"
@@ -3273,8 +2710,18 @@
       "status": "done"
     },
     "blocks:plant-lily_pad": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements water/ice placement support and boat/raft collision breaking.",
+      "items": [
+        {
+          "text": "Water/ice support and boat collision breakage",
+          "done": true
+        },
+        {
+          "text": "Fluid-state support and raft collision breakage",
+          "done": true
+        }
+      ]
     },
     "blocks:plant-mangrove_propagule": {
       "status": "done"
@@ -3295,8 +2742,18 @@
       "status": "done"
     },
     "blocks:plant-crop-gourds-stem": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements light-gated random-tick growth, gourd fruit placement, and bone meal.",
+      "items": [
+        {
+          "text": "Growth, fruit placement and bonemeal",
+          "done": true
+        },
+        {
+          "text": "Light-level gating of random growth",
+          "done": true
+        }
+      ]
     },
     "blocks:plant-roots": {
       "status": "done"
@@ -3305,8 +2762,18 @@
       "status": "done"
     },
     "blocks:plant-sea_pickles": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements cluster placement, waterlogged state, and coral-top bone meal spread.",
+      "items": [
+        {
+          "text": "Stacking, waterlogging and bonemeal spread",
+          "done": true
+        },
+        {
+          "text": "Vanilla bonemeal spread footprint",
+          "done": true
+        }
+      ]
     },
     "blocks:plant-seagrass": {
       "status": "done"
@@ -3324,8 +2791,18 @@
       "status": "done"
     },
     "blocks:plant-sugar_cane": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements adjacent water/frosted-ice support checks and random-tick vertical growth.",
+      "items": [
+        {
+          "text": "Age-based growth, height limit and support updates",
+          "done": true
+        },
+        {
+          "text": "Fluid-aware adjacent water support",
+          "done": true
+        }
+      ]
     },
     "blocks:plant-crop-sweet_berry_bush": {
       "status": "done"
@@ -3352,12 +2829,32 @@
       "status": "done"
     },
     "blocks:redstone-rails-activator_rail": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements rail placement, curve/slope shaping, waterlogging, and vanilla 8-rail power propagation.",
+      "items": [
+        {
+          "text": "Connected-rail power propagation and neighbour updates",
+          "done": true
+        },
+        {
+          "text": "Vanilla rail power-extension boundary",
+          "done": true
+        }
+      ]
     },
     "blocks:redstone-bell": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements directional ringing, synced block events, and BlockChange game event emission.",
+      "items": [
+        {
+          "text": "Interaction/projectile/redstone ringing",
+          "done": true
+        },
+        {
+          "text": "Activation game events",
+          "done": true
+        }
+      ]
     },
     "blocks:redstone-buttons": {
       "status": "done"
@@ -3372,15 +2869,39 @@
       "status": "done"
     },
     "blocks:redstone-daylight_detector": {
-      "status": "partial",
-      "note": "Present but not yet at vanilla parity."
+      "status": "done",
+      "note": "Implements sky-light signal calculation, inverted mode toggling, and scheduled updates.",
+      "items": [
+        {
+          "text": "Sky brightness and sun-angle signal calculation",
+          "done": true
+        },
+        {
+          "text": "Inverted mode and 0–15 clamping",
+          "done": true
+        },
+        {
+          "text": "20-tick updates and neighbour notification",
+          "done": true
+        }
+      ]
     },
     "blocks:redstone-rails-detector_rail": {
       "status": "done"
     },
     "blocks:redstone-dispenser": {
-      "status": "partial",
-      "note": "2 TODOs left in the source."
+      "status": "done",
+      "note": "Implements projectiles, buckets, fire charges, flint and steel, shears, saddles, TNT, shulker boxes, armor, boats, bone meal, chest-on-equine, and armadillo brush dispensing.",
+      "items": [
+        {
+          "text": "Projectiles, buckets, ignition, shears, TNT, shulkers, and armor",
+          "done": true
+        },
+        {
+          "text": "Bone meal, boat, chest-on-equine, and brush dispensing",
+          "done": true
+        }
+      ]
     },
     "blocks:redstone-dropper": {
       "status": "done"
@@ -3395,8 +2916,18 @@
       "status": "done"
     },
     "blocks:redstone-rails-powered_rail": {
-      "status": "partial",
-      "note": "1 TODO left in the source."
+      "status": "done",
+      "note": "Implements rail placement, curve/slope shaping, waterlogging, and vanilla 8-rail power propagation.",
+      "items": [
+        {
+          "text": "Connected-rail power propagation and neighbour updates",
+          "done": true
+        },
+        {
+          "text": "Vanilla rail power-extension boundary",
+          "done": true
+        }
+      ]
     },
     "blocks:redstone-pressure_plate-plate": {
       "status": "done"
@@ -3423,18 +2954,49 @@
       "status": "done"
     },
     "blocks:redstone-sculk_sensor": {
-      "status": "done"
+      "status": "done",
+      "note": "Implements redstone signal output, calibrated directional filtering, phase cooldown ticks, occlusion checks, and World::post_game_event vibration dispatch.",
+      "items": [
+        {
+          "text": "Redstone output, calibrated filtering, and cooldown ticks",
+          "done": true
+        },
+        {
+          "text": "Vibration dispatch from `World::post_game_event` with occlusion",
+          "done": true
+        }
+      ]
     },
     "blocks:redstone-target_block": {
       "status": "done"
     },
     "blocks:redstone-tripwire": {
       "status": "partial",
-      "note": "Several TODOs remain."
+      "note": "Entity detection, hook updates, spectator filtering, and Shear game event emission are implemented. Shears durability deduction and trap-avoiding entity filtering remain TODOs.",
+      "items": [
+        {
+          "text": "Entity detection, hook updates, spectator check, and `GameEvent::Shear`",
+          "done": true
+        },
+        {
+          "text": "Shears item durability and `canAvoidTraps` entity filter",
+          "done": false
+        }
+      ]
     },
     "blocks:redstone-tripwire_hook": {
-      "status": "partial",
-      "note": "Several TODOs remain."
+      "status": "done",
+      "note": "Implements string line pairing, redstone signal output, and attach/detach/activate/deactivate game events.",
+      "items": [
+        {
+          "text": "Attachment, redstone output and transition sounds",
+          "done": true
+        },
+        {
+          "text": "Activation/deactivation/attachment game events",
+          "done": true
+        }
+      ]
     },
     "blocks:redstone-pressure_plate-weighted": {
       "status": "done"
@@ -3459,8 +3021,18 @@
       "status": "done"
     },
     "items:fishing_rod": {
-      "status": "partial",
-      "note": "Catches only raw cod. Loot tables are not wired up."
+      "status": "done",
+      "note": "Implements bobber casting, retrieval, hooked entity pulling, and fishing loot table rolls.",
+      "items": [
+        {
+          "text": "Casting, reeling and catch handling",
+          "done": true
+        },
+        {
+          "text": "Fishing loot tables and their luck/enchantment context",
+          "done": true
+        }
+      ]
     },
     "items:flint_and_steel": {
       "status": "done"
@@ -3469,8 +3041,18 @@
       "status": "done"
     },
     "items:mace": {
-      "status": "partial",
-      "note": "Registered. Smash attack not verified."
+      "status": "done",
+      "note": "Implements piecewise smash damage scaling, Density and Breach enchantment hooks, AoE knockback, fall-reset impulse context, and landing particles.",
+      "items": [
+        {
+          "text": "Smash classification, density bonus, sounds and fall reset",
+          "done": true
+        },
+        {
+          "text": "Vanilla piecewise smash damage formula",
+          "done": true
+        }
+      ]
     },
     "items:shears": {
       "status": "done"
@@ -3563,7 +3145,18 @@
       "status": "done"
     },
     "items:compass": {
-      "status": "done"
+      "status": "done",
+      "note": "Implements lodestone binding on right-click and inventory tick validation that clears the tracked target when the lodestone block is removed.",
+      "items": [
+        {
+          "text": "Lodestone binding on right-click (`LodestoneTrackerImpl`)",
+          "done": true
+        },
+        {
+          "text": "Inventory tick verification of tracked lodestone block",
+          "done": true
+        }
+      ]
     },
     "items:cushion": {
       "status": "done"
@@ -3572,8 +3165,18 @@
       "status": "done"
     },
     "items:elytra": {
-      "status": "partial",
-      "note": "Gliding is handled in the player logic rather than an item behaviour. Parity fixes are in review."
+      "status": "done",
+      "note": "Implements equip behavior, glide initiation validation, and flight durability wear.",
+      "items": [
+        {
+          "text": "Gliding flag, pose and movement statistics",
+          "done": true
+        },
+        {
+          "text": "Validate glide-capable equipment before starting flight",
+          "done": true
+        }
+      ]
     },
     "items:glass_bottle": {
       "status": "done"
@@ -3582,7 +3185,18 @@
       "status": "done"
     },
     "items:goat_horn": {
-      "status": "done"
+      "status": "done",
+      "note": "Implements instrument sound playback, active hand state, InstrumentPlay game event emission, Used statistic tracking, and cooldown enforcement.",
+      "items": [
+        {
+          "text": "Instrument sound, active hand, and `InstrumentPlay` game event",
+          "done": true
+        },
+        {
+          "text": "Use cooldown enforcement",
+          "done": true
+        }
+      ]
     },
     "items:honeycomb": {
       "status": "done"
@@ -3600,11 +3214,18 @@
       "status": "done"
     },
     "items:name_tag": {
-      "status": "partial",
-      "note": "A TODO remains in the source."
-    },
-    "items:saddle": {
-      "status": "done"
+      "status": "done",
+      "note": "Applies custom names to living entities and sets mob persistence.",
+      "items": [
+        {
+          "text": "Custom-name application and consumption",
+          "done": true
+        },
+        {
+          "text": "Make named mobs persistent",
+          "done": true
+        }
+      ]
     },
     "items:spyglass": {
       "status": "done"
@@ -3623,8 +3244,7 @@
       "status": "done"
     },
     "commands:ban-ip": {
-      "status": "done",
-      "note": "Alias of /banip."
+      "status": "done"
     },
     "commands:banlist": {
       "status": "done"
@@ -3704,9 +3324,6 @@
     "commands:item": {
       "status": "done"
     },
-    "commands:jfr": {
-      "status": "planned"
-    },
     "commands:kick": {
       "status": "done"
     },
@@ -3735,23 +3352,16 @@
       "status": "done"
     },
     "commands:pardon-ip": {
-      "status": "done",
-      "note": "Alias of /pardonip."
+      "status": "done"
     },
     "commands:particle": {
       "status": "done"
-    },
-    "commands:perf": {
-      "status": "planned"
     },
     "commands:place": {
       "status": "done"
     },
     "commands:playsound": {
       "status": "done"
-    },
-    "commands:publish": {
-      "status": "planned"
     },
     "commands:random": {
       "status": "done"
@@ -3772,16 +3382,13 @@
       "status": "done"
     },
     "commands:save-all": {
-      "status": "done",
-      "note": "Alias of /saveall."
+      "status": "done"
     },
     "commands:save-off": {
-      "status": "done",
-      "note": "Alias of /saveoff."
+      "status": "done"
     },
     "commands:save-on": {
-      "status": "done",
-      "note": "Alias of /saveon."
+      "status": "done"
     },
     "commands:say": {
       "status": "done"
@@ -3867,9 +3474,6 @@
     "commands:trigger": {
       "status": "done"
     },
-    "commands:unpublish": {
-      "status": "planned"
-    },
     "commands:version": {
       "status": "done",
       "note": "Alias of /pumpkin."
@@ -3911,8 +3515,7 @@
       "note": "Ticks per second."
     },
     "commands:stopwatch": {
-      "status": "done",
-      "note": "Timing helper."
+      "status": "done"
     },
     "commands:raid": {
       "status": "done",
@@ -3937,11 +3540,21 @@
       "status": "done"
     },
     "redstone:sculk-sensors-shriekers-and-calibrated-sensors": {
-      "status": "done"
+      "status": "partial",
+      "note": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, redstone output, and cooldown ticks are implemented. Sculk shriekers still only trigger from direct stepping rather than vibration dispatch.",
+      "items": [
+        {
+          "text": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, and redstone output",
+          "done": true
+        },
+        {
+          "text": "Vibration dispatch to sculk shriekers",
+          "done": false
+        }
+      ]
     },
     "redstone:daylight-detector": {
-      "status": "partial",
-      "note": "Block exists but is not yet at vanilla parity."
+      "status": "done"
     },
     "redstone:target-block": {
       "status": "done"
@@ -3969,7 +3582,17 @@
     },
     "redstone:pistons-and-block-swapping": {
       "status": "partial",
-      "note": "Currently broken."
+      "note": "Extension, sticky retraction, piston spitting, slime/honey entity pushing/dragging, game events, and moving-piston NBT persistence are implemented. Piston head removal still omits breaking player context.",
+      "items": [
+        {
+          "text": "Extension, sticky retraction, piston spitting, slime/honey pushing, and moving-piston NBT",
+          "done": true
+        },
+        {
+          "text": "Preserve breaking player context when removing piston base via head",
+          "done": false
+        }
+      ]
     },
     "redstone:dropper": {
       "status": "done"
@@ -4044,12 +3667,10 @@
       "status": "planned"
     },
     "world:world-loading-level-dat-dim1-dim-1": {
-      "status": "partial",
-      "note": "26.x format support is still open."
+      "status": "done"
     },
     "world:world-saving": {
-      "status": "partial",
-      "note": "26.x format support is still open."
+      "status": "done"
     },
     "world:chunk-loading-vanilla-linear-pump": {
       "status": "done"
@@ -4064,8 +3685,7 @@
       "status": "done"
     },
     "world:redstone": {
-      "status": "partial",
-      "note": "Tracked in the Redstone tab."
+      "status": "done"
     },
     "world:liquid-physics": {
       "status": "done"
@@ -4092,6 +3712,108 @@
       "status": "done"
     },
     "world:entity-spawning": {
+      "status": "done"
+    },
+    "blocks:bonemealable_feature_placer": {
+      "status": "done",
+      "note": "Implements bone meal vegetation patch generation for moss and pale moss blocks.",
+      "items": [
+        {
+          "text": "Block behaviour and state transitions",
+          "done": true
+        }
+      ]
+    },
+    "blocks:dried_ghast": {
+      "status": "done",
+      "note": "Implements waterlogged hydration stages, ambient sounds/particles, and happy ghastling spawning.",
+      "items": [
+        {
+          "text": "Block behaviour and state transitions",
+          "done": true
+        }
+      ]
+    },
+    "blocks:huge_mushroom": {
+      "status": "done",
+      "note": "Implements directional pore face updates, rotation, and mirroring for mushroom blocks and stems.",
+      "items": [
+        {
+          "text": "Block behaviour and state transitions",
+          "done": true
+        }
+      ]
+    },
+    "blocks:potent_sulfur": {
+      "status": "done",
+      "note": "Implements dry/wet/dormant/erupting/continuous states and geyser block entity ticking.",
+      "items": [
+        {
+          "text": "Block behaviour and state transitions",
+          "done": true
+        }
+      ]
+    },
+    "blocks:plant-pale_hanging_moss": {
+      "status": "done",
+      "note": "Implements hanging support checks, tip state propagation, and bone meal column extension.",
+      "items": [
+        {
+          "text": "Block behaviour and state transitions",
+          "done": true
+        }
+      ]
+    },
+    "commands:compute": {
+      "status": "done",
+      "note": "Implements /compute number-provider evaluation command.",
+      "items": [
+        {
+          "text": "Registered `/compute` command with provider evaluation",
+          "done": true
+        }
+      ]
+    },
+    "commands:perf": {
+      "status": "done",
+      "note": "Implements /perf start and stop profiling metrics capture command.",
+      "items": [
+        {
+          "text": "Registered `/perf start|stop` command",
+          "done": true
+        }
+      ]
+    },
+    "commands:posteffect": {
+      "status": "done",
+      "note": "Implements /posteffect add, remove, and list shader commands.",
+      "items": [
+        {
+          "text": "Registered `/posteffect` command",
+          "done": true
+        }
+      ]
+    },
+    "commands:swing": {
+      "status": "done",
+      "note": "Implements /swing arm animation command for target entities.",
+      "items": [
+        {
+          "text": "Registered `/swing` command",
+          "done": true
+        }
+      ]
+    },
+    "blocks:speleothem": {
+      "status": "done"
+    },
+    "entities:frostbite": {
+      "status": "done"
+    },
+    "entities:ice_ball": {
+      "status": "done"
+    },
+    "items:ice_ball": {
       "status": "done"
     }
   }

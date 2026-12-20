@@ -15,6 +15,109 @@ export function fingerprint(file) {
   return createHash("sha256").update(fs.readFileSync(file)).digest("hex");
 }
 
+/**
+ * Strips Rust comments (// and nested /* ... *\/) outside string/raw-string literals
+ * and normalizes whitespace so formatting or doc-comment edits do not invalidate audits.
+ */
+export function normalizeRust(source) {
+  const DELIMS = new Set(["{", "}", "(", ")", "[", "]", ";", ","]);
+  let out = "";
+  let i = 0;
+  const n = source.length;
+  const pushSpace = () => {
+    if (out.length > 0 && !out.endsWith(" ") && !DELIMS.has(out[out.length - 1])) out += " ";
+  };
+  while (i < n) {
+    const ch = source[i];
+    const next = source[i + 1];
+
+    // Line comment
+    if (ch === "/" && next === "/") {
+      i += 2;
+      while (i < n && source[i] !== "\n") i++;
+      pushSpace();
+      continue;
+    }
+
+    // Nested block comment
+    if (ch === "/" && next === "*") {
+      let depth = 1;
+      i += 2;
+      while (i < n && depth > 0) {
+        if (source[i] === "/" && source[i + 1] === "*") {
+          depth++;
+          i += 2;
+        } else if (source[i] === "*" && source[i + 1] === "/") {
+          depth--;
+          i += 2;
+        } else {
+          i++;
+        }
+      }
+      pushSpace();
+      continue;
+    }
+
+    // Raw string literal: r"...", r#"..."#, br#"..."#
+    if ((ch === "r" || (ch === "b" && next === "r")) && (i === 0 || !/[A-Za-z0-9_]/.test(source[i - 1]))) {
+      let j = ch === "b" ? i + 2 : i + 1;
+      let hashes = 0;
+      while (j < n && source[j] === "#") {
+        hashes++;
+        j++;
+      }
+      if (j < n && source[j] === '"') {
+        out += source.slice(i, j + 1);
+        i = j + 1;
+        const closing = '"' + "#".repeat(hashes);
+        const end = source.indexOf(closing, i);
+        if (end === -1) {
+          out += source.slice(i);
+          break;
+        }
+        out += source.slice(i, end + closing.length);
+        i = end + closing.length;
+        continue;
+      }
+    }
+
+    // Regular string literal
+    if (ch === '"') {
+      out += ch;
+      i++;
+      while (i < n) {
+        const c = source[i];
+        out += c;
+        i++;
+        if (c === "\\" && i < n) {
+          out += source[i];
+          i++;
+        } else if (c === '"') {
+          break;
+        }
+      }
+      continue;
+    }
+
+    // Collapse whitespace runs
+    if (/\s/.test(ch)) {
+      while (i < n && /\s/.test(source[i])) i++;
+      pushSpace();
+      continue;
+    }
+
+    if (DELIMS.has(ch) && out.endsWith(" ")) out = out.slice(0, -1);
+    out += ch;
+    i++;
+  }
+  return out.trim();
+}
+
+export function codeFingerprint(file) {
+  const text = fs.readFileSync(file, "utf8");
+  return createHash("sha256").update(normalizeRust(text)).digest("hex");
+}
+
 // Only collect constants inside ids() declarations, never ingredients or attack items.
 // Dynamic tag expansion is deliberately omitted rather than guessed from a tag name.
 export function declaredIds(text, kind) {
@@ -54,16 +157,44 @@ export function assess(entry, audit, checkout, previous, previousCommit) {
     throw new Error(`Invalid audit for ${entry.id}: status, commit, scope, note, files and evidence are required.`);
   }
   for (const file of audit.files) {
-    if (!file.source || !/^[a-f0-9]{64}$/.test(file.sha256) || path.isAbsolute(file.source) || file.source.split("/").includes("..")) throw new Error(`Invalid audit source for ${entry.id}`);
+    if (
+      !file.source ||
+      !/^[a-f0-9]{64}$/.test(file.sha256) ||
+      (file.codeSha256 !== undefined && !/^[a-f0-9]{64}$/.test(file.codeSha256)) ||
+      path.isAbsolute(file.source) ||
+      file.source.split("/").includes("..")
+    ) {
+      throw new Error(`Invalid audit source for ${entry.id}`);
+    }
   }
   for (const evidence of audit.evidence) {
     if (!evidence.label || !audit.files.some((file) => file.source === evidence.source) || !Number.isInteger(evidence.line) || evidence.line < 1) throw new Error(`Invalid audit evidence for ${entry.id}`);
   }
-  const changed = audit.files.filter((file) => !fs.existsSync(path.join(checkout, file.source)) || fingerprint(path.join(checkout, file.source)) !== file.sha256);
-  if (changed.length) {
-    result.note = "The reviewed source has changed. The previous assessment needs a new review.";
-    result.review = { commit: audit.commit, scope: audit.scope, current: false };
+  const missing = [];
+  const changed = [];
+  for (const file of audit.files) {
+    const fullPath = path.join(checkout, file.source);
+    if (!fs.existsSync(fullPath)) {
+      missing.push(file.source);
+      continue;
+    }
+    const rawMatch = fingerprint(fullPath) === file.sha256;
+    const codeMatch = file.codeSha256 ? codeFingerprint(fullPath) === file.codeSha256 : false;
+    if (!rawMatch && !codeMatch) changed.push(file.source);
+  }
+  if (missing.length) {
+    result.note = "The reviewed source file is no longer present. The previous assessment needs a new review.";
+    result.review = { commit: audit.commit, scope: audit.scope, current: false, changedFiles: [...missing, ...changed] };
     return result;
+  }
+  if (changed.length) {
+    return {
+      ...result,
+      status: audit.status,
+      note: audit.note,
+      ...(audit.items?.length && { items: audit.items }),
+      review: { commit: audit.commit, scope: audit.scope, current: false, changedFiles: changed },
+    };
   }
   return { ...result, status: audit.status, note: audit.note, ...(audit.items?.length && { items: audit.items }), review: { commit: audit.commit, scope: audit.scope, current: true }, evidence: audit.evidence };
 }

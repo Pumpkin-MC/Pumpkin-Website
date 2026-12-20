@@ -13,6 +13,13 @@ export interface Issue {
   pr?: boolean;
 }
 
+export interface Review {
+  commit: string;
+  scope: string;
+  current: boolean;
+  changedFiles?: string[];
+}
+
 export interface Entry {
   id: string;
   name: string;
@@ -24,6 +31,7 @@ export interface Entry {
   source?: string;
   issues?: Issue[];
   ids?: string[];
+  review?: Review;
   cat: string;
   catLabel: string;
 }

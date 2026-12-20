@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { GITHUB_ORG_URL, GITHUB_URL } from "../../links";
 import { ChevronDownIcon, ExternalIcon } from "../../components/icons";
-import { useI18n } from "../../i18n";
+import { languageTag, useI18n } from "../../i18n";
 import { rich } from "../../i18n/rich";
 import { withBase } from "../../lib/url";
 import {
@@ -202,6 +202,7 @@ function Row({ entry, open, onToggle }: RowProps) {
   const items = entry.items ?? [];
   const issues = entry.issues ?? [];
   const ids = entry.ids ?? [];
+  const review = entry.review;
   const source = entry.source?.split("/").slice(-2).join("/");
   return (
     <div id={`row-${entry.cat}-${entry.id}`} className="scroll-mt-32">
@@ -231,7 +232,7 @@ function Row({ entry, open, onToggle }: RowProps) {
               ))}
             </ul>
           )}
-          {(source || issues.length > 0 || ids.length > 0) && (
+          {(source || issues.length > 0 || ids.length > 0 || review) && (
             <dl className="grid gap-x-8 gap-y-1.5 text-[0.85rem] sm:grid-cols-[auto_minmax(0,1fr)] sm:gap-y-2.5">
               {source && (
                 <>
@@ -267,6 +268,39 @@ function Row({ entry, open, onToggle }: RowProps) {
                   </dd>
                 </>
               )}
+              {review && (
+                <>
+                  <dt className={term}>{t.tracker.review}</dt>
+                  <dd className="flex flex-wrap items-center gap-x-2 gap-y-1 text-muted">
+                    <span
+                      className={`inline-flex border px-1.5 text-[0.6rem] font-extrabold tracking-[0.08em] uppercase ${
+                        review.current ? "border-success text-success" : "border-warning text-warning"
+                      }`}
+                    >
+                      {review.current ? t.tracker.reviewState.current : t.tracker.reviewState.stale}
+                    </span>
+                    <a
+                      href={`${GITHUB_URL}/commit/${review.commit}`}
+                      target="_blank"
+                      rel="noopener"
+                      className={`${inlineLink} inline-flex items-center gap-1 font-mono text-[0.8rem]`}
+                    >
+                      {review.commit.slice(0, 7)}
+                      <ExternalIcon className="size-3 opacity-70" />
+                    </a>
+                    {review.changedFiles && review.changedFiles.length > 0 && (
+                      <span className="inline-flex flex-wrap items-center gap-1 text-[0.8rem]">
+                        <span>{t.tracker.changedSinceReview}</span>
+                        {review.changedFiles.map((file) => (
+                          <code key={file} className="border border-white/15 bg-ink px-1.5 py-0.5 font-mono text-[0.75rem] text-fg">
+                            {file.split("/").slice(-2).join("/")}
+                          </code>
+                        ))}
+                      </span>
+                    )}
+                  </dd>
+                </>
+              )}
             </dl>
           )}
         </div>
@@ -285,7 +319,7 @@ const ENTRIES = new Map(trackerData.all.entries.map((entry) => [entryKey(entry),
 
 /** Vanilla parity tracker page: browse, filter and search the tracked entries. */
 export default function Tracker() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const data = useMemo(() => getTrackerData(t), [t]);
   const views: Category[] = [data.all, ...data.categories];
   const [category, setCategory] = useState("all");
@@ -328,28 +362,38 @@ export default function Tracker() {
   }, [category, open]);
 
   const visible = useMemo(() => {
-    const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
+    const locale = languageTag(lang);
+    const tokens = query.split(/\s+/).filter(Boolean).map((token) => ({
+      localized: token.toLocaleLowerCase(locale),
+      original: token.toLowerCase(),
+    }));
     return current.entries.filter((entry) => {
       if (filter !== "all" && entry.status !== filter) return false;
       if (!tokens.length) return true;
       const original = ENTRIES.get(entryKey(entry));
-      const haystack = [
-        entry.name,
+      const sourceText = [
         original?.name ?? "",
         entry.group ?? "",
-        entry.groupLabel ?? "",
-        entry.note ?? "",
         original?.note ?? "",
-        ...(entry.items ?? []).map((item) => item.text),
         ...(original?.items ?? []).map((item) => item.text),
         ...(entry.issues ?? []).map((issue) => `#${issue.number} ${issue.title ?? ""}`),
         ...(entry.ids ?? []),
-      ]
-        .join(" ")
-        .toLowerCase();
-      return tokens.every((token) => haystack.includes(token));
+      ].join(" ");
+      const text = [
+        entry.name,
+        entry.groupLabel ?? "",
+        entry.note ?? "",
+        ...(entry.items ?? []).map((item) => item.text),
+        sourceText,
+      ].join(" ");
+      const localizedHaystack = text.toLocaleLowerCase(locale);
+      // English source terms also use their own casing, even in mixed-language queries.
+      const originalHaystack = sourceText.toLowerCase();
+      return tokens.every((token) =>
+        localizedHaystack.includes(token.localized) || originalHaystack.includes(token.original),
+      );
     });
-  }, [current, filter, query]);
+  }, [current, filter, query, lang]);
 
   const anyVisibleOpen = visible.some((entry) => open.has(entryKey(entry)));
 
