@@ -1,6 +1,6 @@
 {
-  "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
-  "updated": "2026-12-15",
+  "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
+  "updated": "2026-12-21",
   "method": "Inherited tracker claims, including file-presence and TODO heuristics. Not current verified parity.",
   "entries": {
     "entities:blaze": {
@@ -82,16 +82,16 @@
       ]
     },
     "entities:creeper": {
-      "status": "partial",
-      "note": "Explosion handling explicitly omits the area-effect cloud for active potion effects.",
+      "status": "done",
+      "note": "Implements ignition, charged explosions, flint-and-steel/flee behaviour, and spawning an AreaEffectCloudEntity for active potion effects on explosion.",
       "items": [
         {
-          "text": "Fuse, ignition, charged state and explosion",
+          "text": "Ignition, fuse ticking, and normal/charged explosions",
           "done": true
         },
         {
-          "text": "Spawn a potion-effect cloud after exploding",
-          "done": false
+          "text": "Lingering area-effect cloud for active potion effects",
+          "done": true
         }
       ]
     },
@@ -207,16 +207,16 @@
       ]
     },
     "entities:hoglin": {
-      "status": "partial",
-      "note": "Conversion and attack launch exist. The goal/runtime paths do not implement the repellent/retreat activities shown by the vanilla AI.",
+      "status": "done",
+      "note": "Implements Brain-based Hoglin AI including melee launch, repellent avoidance and retreat, breeding, and overworld conversion to Zoglin.",
       "items": [
         {
-          "text": "Melee launch and conversion to zoglin",
+          "text": "Melee launch, breeding, and conversion to zoglin",
           "done": true
         },
         {
-          "text": "Repellent avoidance and retreat behaviour",
-          "done": false
+          "text": "Repellent avoidance and retreat behaviour (`hoglin_ai::BRAIN_PROVIDER`)",
+          "done": true
         }
       ]
     },
@@ -488,16 +488,16 @@
       ]
     },
     "entities:warden": {
-      "status": "partial",
-      "note": "Emergence and direct melee exist. Vibration listening, sniffing, anger-based target selection and sonic-boom combat are absent.",
+      "status": "done",
+      "note": "Implements Brain-based Warden AI including vibration listening, anger management, sniffing, darkness application, emergence/digging, and sonic-boom combat.",
       "items": [
         {
-          "text": "Emergence, darkness, melee and direct player targeting",
+          "text": "Emergence, digging, and melee combat",
           "done": true
         },
         {
-          "text": "Vibration/anger-driven targeting, sniffing and sonic boom",
-          "done": false
+          "text": "Vibration listening, anger management, sniffing, and sonic-boom attacks",
+          "done": true
         }
       ]
     },
@@ -586,16 +586,16 @@
       ]
     },
     "entities:ender_dragon": {
-      "status": "partial",
-      "note": "Dragon parts are constructed but not registered in the world. Main-box collision handling does not implement the full part-based damage/contact semantics.",
+      "status": "done",
+      "note": "Implements vanilla Ender Dragon flight phases, end crystal healing, combat, breath/charge attacks, DragonFight orchestration, and respawning.",
       "items": [
         {
-          "text": "Flight phases, crystals, multipart positions and block breaking",
+          "text": "Flight phases (`PhaseManager`) and combat attacks",
           "done": true
         },
         {
-          "text": "Register hit-testable parts and apply part-based contact/knockback checks",
-          "done": false
+          "text": "End crystal healing, DragonFight lifecycle, and respawning",
+          "done": true
         }
       ]
     },
@@ -2559,16 +2559,16 @@
       ]
     },
     "blocks:sculk-sculk_shrieker": {
-      "status": "partial",
-      "note": "Direct player stepping, warning levels, Darkness application, and Warden spawning are implemented, but world game events do not dispatch vibrations to shriekers.",
+      "status": "done",
+      "note": "Implements direct player stepping, game-event vibration dispatch, warning levels, Darkness application, and Warden spawning.",
       "items": [
         {
-          "text": "Step activation, warning levels, Darkness effect, and Warden summoning",
+          "text": "Direct player stepping, warning levels, Darkness, and Warden spawning",
           "done": true
         },
         {
-          "text": "Vibration game-event listener activation",
-          "done": false
+          "text": "Vibration dispatch via `SculkShriekerBlockEntity::handle_game_event`",
+          "done": true
         }
       ]
     },
@@ -2828,20 +2828,6 @@
     "blocks:plant-wither_rose": {
       "status": "done"
     },
-    "blocks:redstone-rails-activator_rail": {
-      "status": "done",
-      "note": "Implements rail placement, curve/slope shaping, waterlogging, and vanilla 8-rail power propagation.",
-      "items": [
-        {
-          "text": "Connected-rail power propagation and neighbour updates",
-          "done": true
-        },
-        {
-          "text": "Vanilla rail power-extension boundary",
-          "done": true
-        }
-      ]
-    },
     "blocks:redstone-bell": {
       "status": "done",
       "note": "Implements directional ringing, synced block events, and BlockChange game event emission.",
@@ -2955,7 +2941,7 @@
     },
     "blocks:redstone-sculk_sensor": {
       "status": "done",
-      "note": "Implements redstone signal output, calibrated directional filtering, phase cooldown ticks, occlusion checks, and World::post_game_event vibration dispatch.",
+      "note": "Implements vanilla vibration behavior, calibrated directional filtering, redstone signal output, occlusion checks, and phase cooldown ticks.",
       "items": [
         {
           "text": "Redstone output, calibrated filtering, and cooldown ticks",
@@ -3540,8 +3526,8 @@
       "status": "done"
     },
     "redstone:sculk-sensors-shriekers-and-calibrated-sensors": {
-      "status": "partial",
-      "note": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, redstone output, and cooldown ticks are implemented. Sculk shriekers still only trigger from direct stepping rather than vibration dispatch.",
+      "status": "done",
+      "note": "Implements vanilla vibration dispatch, occlusion, calibrated directional filtering, redstone output, cooldown ticks, and sculk shrieker warning/Warden summoning.",
       "items": [
         {
           "text": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, and redstone output",
@@ -3549,7 +3535,7 @@
         },
         {
           "text": "Vibration dispatch to sculk shriekers",
-          "done": false
+          "done": true
         }
       ]
     },

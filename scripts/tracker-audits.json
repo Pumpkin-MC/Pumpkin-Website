@@ -122,7 +122,7 @@
     },
     "entities:skeleton": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements difficulty-dependent bow attack intervals, equipment reassessment on weapon change, and vanilla skeleton combat/spawning.",
       "items": [
@@ -148,8 +148,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-          "sha256": "abbf06dfc77de1276b2d65124163822e89c5c150bd1143f1ccb25b360bc34b9d",
-          "codeSha256": "ad6aade3702d1ee3d87884e0c99cc7b3504f1da5cd418fce4f521028599df9e9"
+          "sha256": "0f24b3c0d875cd893c33efdba2d5784565681f157557c7c6c6da542ed9916ff8",
+          "codeSha256": "df5576ba87fb4220b1366c315ae13669739e77d3db13775afbe24f001af6df0f"
         }
       ],
       "evidence": [
@@ -378,7 +378,7 @@
     },
     "entities:guardian": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements guardian beam attack goal, spike/thorns damage, aquatic navigation/swimming control, and target selection.",
       "items": [
@@ -399,8 +399,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -419,7 +419,7 @@
     },
     "entities:elder_guardian": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements guardian beam combat, aquatic swimming, and periodic Mining Fatigue curse application to nearby players.",
       "items": [
@@ -440,8 +440,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -495,32 +495,32 @@
       }
     },
     "entities:warden": {
-      "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "status": "done",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Emergence and direct melee exist. Vibration listening, sniffing, anger-based target selection and sonic-boom combat are absent.",
+      "note": "Implements Brain-based Warden AI including vibration listening, anger management, sniffing, darkness application, emergence/digging, and sonic-boom combat.",
       "items": [
         {
-          "text": "Emergence, darkness, melee and direct player targeting",
+          "text": "Emergence, digging, and melee combat",
           "done": true
         },
         {
-          "text": "Vibration/anger-driven targeting, sniffing and sonic boom",
-          "done": false
+          "text": "Vibration listening, anger management, sniffing, and sonic-boom attacks",
+          "done": true
         }
       ],
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/warden.rs",
-          "sha256": "31149d5e48321bae99ad6110e262c4aba31969c279e2cd8d832a49b11d8bb2ed",
-          "codeSha256": "3144df380670e53660c759ad37bc2cf2c2fae0e08067b1a7acc3fb0984d947db"
+          "sha256": "8d7d7f3b590ae851c36782ebf3eb211e3b51088578b4c7302ea136e42b527234",
+          "codeSha256": "9387976c7593135d13995eb1ab362ca9f5dd68a7b9f6195fef1704ce56eee222"
         }
       ],
       "evidence": [
         {
-          "label": "Reviewed behaviour and runtime hooks",
+          "label": "WardenEntity anger management and sonic_boom integration",
           "source": "crates/pumpkin-core/src/entity/mob/warden.rs",
-          "line": 39
+          "line": 124
         }
       ],
       "vanilla": {
@@ -578,7 +578,7 @@
     },
     "entities:enderman": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements stare provocation, teleportation, water/rain damage, sunlight avoidance, and block carrying with death drops.",
       "items": [
@@ -594,8 +594,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/enderman.rs",
-          "sha256": "f74b919a979551708feb1819b746d3a5c7b50234ea62167d429c4fa75b8d14d2",
-          "codeSha256": "9dfebd0ae50100db91370cd40f6852ef2a8fb83fbf57fc8d3aefc47decfd9970"
+          "sha256": "42926ed1144310be51e43114f6eb0ecaa3a3c67b2da2472e5fc17dea9ede4958",
+          "codeSha256": "6e6a48af28bada3939c23011dd999412217ca8e45bbd4d4be71555ef5413555b"
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/goal/active_target.rs",
@@ -854,7 +854,7 @@
     },
     "entities:bogged": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements shearing for mushrooms via Shearable, difficulty-scaled bow attacks, and poison-tipped arrow payloads via get_arrow.",
       "items": [
@@ -879,8 +879,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-          "sha256": "abbf06dfc77de1276b2d65124163822e89c5c150bd1143f1ccb25b360bc34b9d",
-          "codeSha256": "ad6aade3702d1ee3d87884e0c99cc7b3504f1da5cd418fce4f521028599df9e9"
+          "sha256": "0f24b3c0d875cd893c33efdba2d5784565681f157557c7c6c6da542ed9916ff8",
+          "codeSha256": "df5576ba87fb4220b1366c315ae13669739e77d3db13775afbe24f001af6df0f"
         }
       ],
       "evidence": [
@@ -904,7 +904,7 @@
     },
     "entities:stray": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements inherited skeleton bow combat and overrides get_arrow to apply Slowness to fired arrows.",
       "items": [
@@ -925,8 +925,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-          "sha256": "abbf06dfc77de1276b2d65124163822e89c5c150bd1143f1ccb25b360bc34b9d",
-          "codeSha256": "ad6aade3702d1ee3d87884e0c99cc7b3504f1da5cd418fce4f521028599df9e9"
+          "sha256": "0f24b3c0d875cd893c33efdba2d5784565681f157557c7c6c6da542ed9916ff8",
+          "codeSha256": "df5576ba87fb4220b1366c315ae13669739e77d3db13775afbe24f001af6df0f"
         }
       ],
       "evidence": [
@@ -950,7 +950,7 @@
     },
     "entities:parched": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements inherited skeleton bow combat and overrides get_arrow to apply Weakness to fired arrows.",
       "items": [
@@ -971,8 +971,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-          "sha256": "abbf06dfc77de1276b2d65124163822e89c5c150bd1143f1ccb25b360bc34b9d",
-          "codeSha256": "ad6aade3702d1ee3d87884e0c99cc7b3504f1da5cd418fce4f521028599df9e9"
+          "sha256": "0f24b3c0d875cd893c33efdba2d5784565681f157557c7c6c6da542ed9916ff8",
+          "codeSha256": "df5576ba87fb4220b1366c315ae13669739e77d3db13775afbe24f001af6df0f"
         }
       ],
       "evidence": [
@@ -1078,7 +1078,7 @@
     },
     "entities:ravager": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements raid combat, strong knockback, shield-block stunning, roar state/knockback, and immobile attack/stun/roar gating.",
       "items": [
@@ -1094,8 +1094,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/ravager.rs",
-          "sha256": "aa05ae4dff173f655ce89cfedc76e787c2bb52a20f247248f574dc35afbb71c1",
-          "codeSha256": "75b638d0bae708043003a2cda8219cf61df2674ea5fb94be049d8e0d55cbfb34"
+          "sha256": "be65f2c08b428d6972c1a1063f3a82f4cf1c9570b4cfac757e42c4db513bf6ea",
+          "codeSha256": "a2c243c423bc44e4311358a4cfe73aa60bd5b23ef98d172da0c4a22121eee32d"
         }
       ],
       "evidence": [
@@ -1114,7 +1114,7 @@
     },
     "entities:evoker": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements fang/vex/wololo spells, raid movement, revenge targeting, and player/creaking avoidance.",
       "items": [
@@ -1130,8 +1130,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/evoker.rs",
-          "sha256": "972140c9bf92db71ddeee7a307605e97f2853a6c4722962abc429ef34ccb3cf5",
-          "codeSha256": "b864fcca19c3a19a1e24b6c31d665f7d5df9e510cb1da69f7de77f776dd9aa08"
+          "sha256": "95114cb63dd34c5700a322fc759ab206932265eea88991d5dd2d3a198973fe18",
+          "codeSha256": "37ae17d6c126208384545e8131e0b0ef25309208c10573dc0fd896b254031bd4"
         }
       ],
       "evidence": [
@@ -1150,7 +1150,7 @@
     },
     "entities:witch": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements splash potion combat, self-healing potion drinking, raid participation, and injured-raider healing target selection.",
       "items": [
@@ -1166,8 +1166,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/witch.rs",
-          "sha256": "a5cfc41ee32bcc945928d2377d09b2bf7e94bbd139b8a9878fd2bf6d8f8d8f25",
-          "codeSha256": "ae9f2cf2cc57ca55415e1698b2e58c4091a096dee24a77d7dc1d846ae6558af6"
+          "sha256": "aa6b2169c4f94e2cf2a2e750f51cbd9111bbef195f17d7405ce0ccc192d2fc2e",
+          "codeSha256": "6bd08041c44359b8b60f6e02a58c325a03b89b33ede67d8d3d51e6b00125ea67"
         }
       ],
       "evidence": [
@@ -1186,7 +1186,7 @@
     },
     "entities:illusioner": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements fixed-interval bow combat, Mirror and Blindness spell goals, spell tick persistence, and raid/patrol integration.",
       "items": [
@@ -1202,8 +1202,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/illusioner.rs",
-          "sha256": "0397bc2b2d0d44e652ece998777a807403f52c01be60955b16a7976171e1277d",
-          "codeSha256": "a677a0d4a96efad379324988d4b49a34c0b88129f925cdc6ababf7de416338e0"
+          "sha256": "b4af243698d8b2c2dc2bc52edc5fe9fab0b66ac868fe6347ce96775177a03080",
+          "codeSha256": "e0079724bed4ee91ee2db19fafdedd7fa54f67a1e6d33ba3377c133a569c01c5"
         }
       ],
       "evidence": [
@@ -1494,7 +1494,7 @@
     },
     "entities:fox": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements stalking, crouching, pouncing, breeding/trust, defending trusted players, shelter seeking, daytime sleeping, powder-snow checks, and berry foraging.",
       "items": [
@@ -1515,8 +1515,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/passive/fox/goals.rs",
-          "sha256": "94d03f1ef475b9597902d40e07860291e077420814f8dabab00496fa4c13b547",
-          "codeSha256": "8fce1c802a75fed54ffe7b70e449e324823bc1f1e16c61c8066fdc81d41c81dc"
+          "sha256": "740d3f240e8cc5645d2e84335277826962532656ce8c8db74c6018a470ef925f",
+          "codeSha256": "3f2c8771986afd8779edd3bf1d0b58d5f3dd054f3e13100e94798a36279d44a7"
         }
       ],
       "evidence": [
@@ -1689,7 +1689,7 @@
     },
     "entities:turtle": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements home-beach egg laying, amphibious navigation and move control, seagrass breeding, and lightning bowl drops.",
       "items": [
@@ -1705,8 +1705,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/turtle.rs",
-          "sha256": "5fad610144f73d53a8ace2be66b0c2cce51b220e4f233cc86a62146b9455a770",
-          "codeSha256": "2b68b089b6f4af4b0200038ec6370dedb4f4ee4b2abd0c136a9940fe85ad9493"
+          "sha256": "e4f195ef10c664e898d692e38497e9f5ad0d4a1ab6c74878fa26e6facb7f8b06",
+          "codeSha256": "730f0474d652200fc1b6bfc0ffc29bef6743d08cc8efb4d142f31d511f2215e7"
         }
       ],
       "evidence": [
@@ -1797,7 +1797,7 @@
     },
     "entities:dolphin": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements water navigation, air-supply breathing goal, treasure leading, swimming-with-player Dolphin's Grace, and item play.",
       "items": [
@@ -1818,8 +1818,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -1843,7 +1843,7 @@
     },
     "entities:nautilus": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements Brain-based underwater AI, smooth swimming controls, temptation, dashing, riding, and passenger effects.",
       "items": [
@@ -1864,8 +1864,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         },
         {
           "source": "crates/pumpkin-core/src/entity/passive/nautilus/ai.rs",
@@ -1919,7 +1919,7 @@
     },
     "entities:camel_husk": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Entity factory construction path only; registry and spawn-rule support are separate.",
       "note": "Shares the camel implementation with husk variant handling and riding.",
       "files": [
@@ -1930,8 +1930,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/type.rs",
-          "sha256": "51cd3e01dd899b21843819a4a67145f5cd9404c4273d5c91de9487e8952f5dfd",
-          "codeSha256": "a4363b3f91a8cf73c7b7c1c0ed0ff517de0ff2536e5c08fb5a5faa3669e762ad"
+          "sha256": "a9751db734efab4250ba2d55308469350e221c664a5343e4d0b5cdf4ba54b444",
+          "codeSha256": "0a4ba2ade04b41542dc00b417a1fca8d5ef9b98eb82f7bd9634becaf7ef98aab"
         }
       ],
       "evidence": [
@@ -1949,7 +1949,7 @@
     },
     "entities:zombie_nautilus": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
       "note": "Implements Brain-based autonomous underwater movement and combat AI, temptation, dashing, riding, variants, daylight burning, and NBT persistence.",
       "files": [
@@ -1960,8 +1960,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/type.rs",
-          "sha256": "51cd3e01dd899b21843819a4a67145f5cd9404c4273d5c91de9487e8952f5dfd",
-          "codeSha256": "a4363b3f91a8cf73c7b7c1c0ed0ff517de0ff2536e5c08fb5a5faa3669e762ad"
+          "sha256": "a9751db734efab4250ba2d55308469350e221c664a5343e4d0b5cdf4ba54b444",
+          "codeSha256": "0a4ba2ade04b41542dc00b417a1fca8d5ef9b98eb82f7bd9634becaf7ef98aab"
         }
       ],
       "evidence": [
@@ -1984,7 +1984,7 @@
     },
     "entities:mannequin": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
       "note": "Implements player profile, skin layers, main hand, immovable state, poses, custom/default descriptions, implicit components, and NBT persistence.",
       "files": [
@@ -1995,8 +1995,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/type.rs",
-          "sha256": "51cd3e01dd899b21843819a4a67145f5cd9404c4273d5c91de9487e8952f5dfd",
-          "codeSha256": "a4363b3f91a8cf73c7b7c1c0ed0ff517de0ff2536e5c08fb5a5faa3669e762ad"
+          "sha256": "a9751db734efab4250ba2d55308469350e221c664a5343e4d0b5cdf4ba54b444",
+          "codeSha256": "0a4ba2ade04b41542dc00b417a1fca8d5ef9b98eb82f7bd9634becaf7ef98aab"
         }
       ],
       "evidence": [
@@ -2024,19 +2024,19 @@
     },
     "entities:dragon_fireball": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
       "note": "Implements dragon fireball flight, deflection, impact splash particles, and dragon breath AreaEffectCloud spawning.",
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/projectile/dragon_fireball.rs",
-          "sha256": "b8a351aa95b8e1bfc2fa612f10050353dff812281e2c70fce8464801a1e5b553",
-          "codeSha256": "85693aa07720b43b36b24e6ee940c9689e4b9b01174557f15686b3f63d97eba9"
+          "sha256": "c7657f69f819382f89ae89f84632902e3b5617e36c022d1ad439998dfcecd534",
+          "codeSha256": "cbcbe676c205dd88a300a804de178be8b3d0af707333233d888de147d937d11e"
         },
         {
           "source": "crates/pumpkin-core/src/entity/type.rs",
-          "sha256": "51cd3e01dd899b21843819a4a67145f5cd9404c4273d5c91de9487e8952f5dfd",
-          "codeSha256": "a4363b3f91a8cf73c7b7c1c0ed0ff517de0ff2536e5c08fb5a5faa3669e762ad"
+          "sha256": "a9751db734efab4250ba2d55308469350e221c664a5343e4d0b5cdf4ba54b444",
+          "codeSha256": "0a4ba2ade04b41542dc00b417a1fca8d5ef9b98eb82f7bd9634becaf7ef98aab"
         }
       ],
       "evidence": [
@@ -2064,19 +2064,19 @@
     },
     "entities:ominous_item_spawner": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
       "note": "Implements countdown timer, tracked item sync, downward projectile and item spawning, NBT persistence, and explosion/fluid immunity.",
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/ominous_item_spawner.rs",
-          "sha256": "8de77f1dde34e88efa07a304446ef729d007a5b73cf12287fdf159dc1f9bdbc8",
-          "codeSha256": "c039ea01c72b06dff49c21835f13d0e81b8dd712e8464338b0e4b5632e3056e9"
+          "sha256": "f7f721c5f3eaa51c3f333d335e7fffccb5acb4125f2a4295e9247b727dbf8018",
+          "codeSha256": "ce009f77b24c5e65fc6f89922fdec0a01cd9354cc684bfa1cc9d663c2a14f873"
         },
         {
           "source": "crates/pumpkin-core/src/entity/type.rs",
-          "sha256": "51cd3e01dd899b21843819a4a67145f5cd9404c4273d5c91de9487e8952f5dfd",
-          "codeSha256": "a4363b3f91a8cf73c7b7c1c0ed0ff517de0ff2536e5c08fb5a5faa3669e762ad"
+          "sha256": "a9751db734efab4250ba2d55308469350e221c664a5343e4d0b5cdf4ba54b444",
+          "codeSha256": "0a4ba2ade04b41542dc00b417a1fca8d5ef9b98eb82f7bd9634becaf7ef98aab"
         }
       ],
       "evidence": [
@@ -2104,7 +2104,7 @@
     },
     "blocks:redstone-daylight_detector": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Source review of the listed behaviours and merged fixes; no in-game parity test.",
       "note": "Implements sky-light signal calculation, inverted mode toggling, and scheduled updates.",
       "items": [
@@ -2134,8 +2134,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/world/mod.rs",
-          "sha256": "f4bffe7ae13f96c57b8ed0624205601e397b865a2096c423a7a12ca3ffff87ee",
-          "codeSha256": "faf7a03f0793e5ddbde6b4fa5d749c8194d488721deaac2810f41c685fc2b014"
+          "sha256": "3608c3529189f5ab802a1badf76fded5ac72832de0071cb31162dd1cd4dc6064",
+          "codeSha256": "8690b13122a70c89584456a2c2f10d34550db39aefbd5defa8a1f33972e0cf81"
         }
       ],
       "evidence": [
@@ -2194,7 +2194,7 @@
     },
     "items:mace": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements piecewise smash damage scaling, Density and Breach enchantment hooks, AoE knockback, fall-reset impulse context, and landing particles.",
       "items": [
@@ -2215,13 +2215,13 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/player.rs",
-          "sha256": "d9d584dd0e80ea2e5de84a329d5bb9cea2b590d7d784920d114953d3acb969e5",
-          "codeSha256": "675dd644a365036f813db51145115b50b611be98be91d20756c294d093a3275b"
+          "sha256": "a9b4699b561a74bab39d11a023440de5c8845774f4a07c5eb5608608a41498b8",
+          "codeSha256": "ce5861103e5ea9f98df5ab5d6d8c5f956ce36c8d457f5e551c396dde05abc872"
         },
         {
           "source": "crates/pumpkin-core/src/entity/combat.rs",
-          "sha256": "72a32618e2c3ab31599d12420752421f60630cc029270b675ec5e465d1c3829f",
-          "codeSha256": "c202651974310912b41ffe4b7ba9763fe6cc9778e73c3d3937f9cc03594def7e"
+          "sha256": "2d016b348bb23236af25ddd9471ddac75f12b14e8c29a2cbb0c50f51d8c0a9df",
+          "codeSha256": "d38af12c79e656ca3f0ee8f6bb0d90f18350789c918c78c6695ff38138f39d82"
         }
       ],
       "evidence": [
@@ -2250,7 +2250,7 @@
     },
     "entities:item": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Source review of the listed behaviours and merged fixes; no in-game parity test.",
       "note": "Implements item stack merging, pickup delay, age despawning, and fluid buoyancy.",
       "items": [
@@ -2270,8 +2270,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/item.rs",
-          "sha256": "5acf75840ac24e43c84eb480ec4982268554565e913c07f93938dc367977e2c6",
-          "codeSha256": "445813e56fe1f1a84b556f4792b8820092820eb990c25be8401e5d98c56fa36d"
+          "sha256": "8aa595ca9a6ef6adcfc97c272d4cd2cc43b060f60efa4917168d25589783f81a",
+          "codeSha256": "f906487aed33622c50e3b576c907fce5451df7c3f99facbb808df29007ba8a2c"
         }
       ],
       "evidence": [
@@ -2294,7 +2294,7 @@
     },
     "blocks:note": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Source review of the listed behaviours and merged fixes; no in-game parity test.",
       "note": "Implements instrument selection from below block, note cycling, redstone trigger, and mob head sound playback.",
       "items": [
@@ -2310,8 +2310,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/note.rs",
-          "sha256": "7990616094b782a5d09bca5c2fbba4d2df88f217d5606c26db1b33afea643076",
-          "codeSha256": "773f78dec840702bdefbef856b3fb70b0521b4d811ff2df0cc285c2ad9997848"
+          "sha256": "fa46e37997eaae2eab71e77dfe5d74030ada994a3b9dbee6bfa8a01d6be475b6",
+          "codeSha256": "6861a267b359e71b23a2bb1b85ca56527f1e3502080f16b13018750fecaa9fee"
         }
       ],
       "evidence": [
@@ -2374,7 +2374,7 @@
     },
     "entities:sniffer": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements sniffer Brain AI, autonomous sniffing/searching/digging cycle with loot table seed drops, explored positions, and breeding.",
       "items": [
@@ -2390,8 +2390,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/sniffer.rs",
-          "sha256": "1af1a50c60c63bd52c511d112416bd6f080bc17b5bf704fcf784ed0afef8edc2",
-          "codeSha256": "8580e09dbb57e4374167c02597fa6ad7da91eb6609467f15dfbc83a160884264"
+          "sha256": "a3a7b3325936587c004ae83b5109ab0dd62c4a20bdf3277c4681cff4f3bc8bcb",
+          "codeSha256": "6f2901a8ad980f3bdda31c55f9369801209590cf5c092d50c6cf0ec49ce5d8cc"
         }
       ],
       "evidence": [
@@ -2410,7 +2410,7 @@
     },
     "entities:armadillo": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements armadillo Brain AI, threat-proximity rolling/unrolling, periodic scute shedding, brushing, and breeding.",
       "items": [
@@ -2426,8 +2426,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/armadillo.rs",
-          "sha256": "0e45022eeaaef4abffb8cb65820cb1c2d6da227d154a23442792f167d182a98c",
-          "codeSha256": "52a85e148fcdb46dc2302d855e1d98c63cd5227c96cd36b4a86be03a847f43fb"
+          "sha256": "b970f04168d6d216045bb719fbfedbe618a266b6e985f8b365859a5909706800",
+          "codeSha256": "1dd30840ad4954d0c6500e6590783b91044fdb43bc161d38d3579f33a5a02369"
         }
       ],
       "evidence": [
@@ -2446,7 +2446,7 @@
     },
     "entities:zoglin": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements Brain-based Zoglin AI attacking all non-creeper/non-zoglin living entities, baby scaling, knockback melee, and hoglin conversion.",
       "items": [
@@ -2462,8 +2462,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/zoglin.rs",
-          "sha256": "8f18dab46d67d4673d4673fe8d48c8296928364961f61fd033f578906fd6d609",
-          "codeSha256": "c174501bbd6babe3cd6e7f823fe98c204ddf75e2e188f1a92a31541f42037411"
+          "sha256": "77df2dca8c75173c2eafa813a5b4cb6e4c3c9d2993bbb8b907b6e92ac34c4114",
+          "codeSha256": "33105e6e5c23d52df118f9ab67a19953f029193d1cc6ab0bb36c19f2aaa8ae50"
         },
         {
           "source": "crates/pumpkin-core/src/entity/ai/goal/active_target.rs",
@@ -2487,7 +2487,7 @@
     },
     "blocks:bed": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements sleeping, occupied-bed checks, stand-up placement, and waking sleeping villagers when a player interacts with an occupied bed.",
       "items": [
@@ -2503,8 +2503,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/bed.rs",
-          "sha256": "5591ad3008bb4188f26c2f4220f9d0540c6af278571c3003d50009a5d5c65d82",
-          "codeSha256": "40a874c134117691c85fe7e607f099c47758038ab3367f99f886f2c4b75a5436"
+          "sha256": "61c02b308270785c6c51d0b174e6efac7954eab3271a36bfc881d0f4c0b12c5e",
+          "codeSha256": "1f274d53ec25e3809b4b7167cbdd716d5860f1f41a76699ed6f016c73b9ca378"
         }
       ],
       "evidence": [
@@ -2841,7 +2841,7 @@
     },
     "blocks:shulker_box": {
       "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Inventory, placement, comparator output, blocked-lid checks, and closing-animation open blocking are implemented. Container open/close game event emissions remain TODO.",
       "items": [
@@ -2862,8 +2862,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/shulker_box.rs",
-          "sha256": "2e39c10914f70ffdf1f0b55445464e009722c64c1d596672166cecdecfb618f8",
-          "codeSha256": "11d48e163d67c954d1231747f7f7fe294763c7384a96baf4d0f4ac5b343fd8e1"
+          "sha256": "ab8d4defe99262e0506d23c87a02013a5fa808eec27f2463a5e9b90b23c7bbe6",
+          "codeSha256": "52de36f16a740e2cc76844b3d7ac6e5477c6a94536ef1987ea2d9d6ab6365d85"
         }
       ],
       "evidence": [
@@ -3077,7 +3077,7 @@
     },
     "blocks:piston-piston": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements extension, sticky retraction, piston spitting, slime/honey entity pushing/dragging, game events, and moving-piston NBT persistence of pushed_block_state.",
       "items": [
@@ -3093,13 +3093,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/piston/piston.rs",
-          "sha256": "a176876130eac9b6e298f06247bda0e8d9b938093c9acc146e4d019d8a8c1992",
-          "codeSha256": "9fce9e15dd1084b1d3b165568c6ab1b4e580680a352f1b88a5b0f7d0580eddf9"
+          "sha256": "d4b70c7c8f143275c7d6fed1adde9d8985777a1118b41055ec789d5724c233fd",
+          "codeSha256": "a45e59f3b0f54dea9c234e91606f3d87e6d9da0b177a49555b2f889101f8f008"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/piston.rs",
-          "sha256": "a621fe7b70aa432a06512015812381b381e0d69dfefd49e8e8a33005e5322a7d",
-          "codeSha256": "4937f0f5ed6ece42856e2e2b875ade32b36c8c3c10d3dfe41c38270ff2a7c2ab"
+          "sha256": "64239569bafebd9ea9046044879277ea80967770c68836dd296f20f82e5dc438",
+          "codeSha256": "104939372cf6e2749edfa20e00dee36ff611cec978389ec8847121e7e747af83"
         }
       ],
       "evidence": [
@@ -3296,45 +3296,9 @@
         "sha256": "f14d54387767cfab9f2fd8f7c8a7c0a78aa0be99b8dd980dfde870f2db5c5cc1"
       }
     },
-    "blocks:redstone-rails-activator_rail": {
-      "status": "done",
-      "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
-      "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Implements rail placement, curve/slope shaping, waterlogging, and vanilla 8-rail power propagation.",
-      "items": [
-        {
-          "text": "Connected-rail power propagation and neighbour updates",
-          "done": true
-        },
-        {
-          "text": "Vanilla rail power-extension boundary",
-          "done": true
-        }
-      ],
-      "files": [
-        {
-          "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/activator_rail.rs",
-          "sha256": "87ca97ee06c7517157376290cd79a6cedc0922cfb5fc22432cc9c6a644650390",
-          "codeSha256": "a36326c801db9e2acb77425c41d0c4cc849df1bd959a095f93a25f58b102f73d"
-        }
-      ],
-      "evidence": [
-        {
-          "label": "Reviewed behaviour and runtime hooks",
-          "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/activator_rail.rs",
-          "line": 41
-        }
-      ],
-      "vanilla": {
-        "tool": "Lantern",
-        "version": "26.3-pre-1",
-        "className": "PoweredRailBlock",
-        "sha256": "dc93756e0dd35073599eeac1b1079589550901b3e6d516e02aa90dd917bb13eb"
-      }
-    },
     "blocks:redstone-rails-powered_rail": {
       "status": "done",
-      "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements rail placement, curve/slope shaping, waterlogging, and vanilla 8-rail power propagation.",
       "items": [
@@ -3350,8 +3314,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/rails/powered_rail.rs",
-          "sha256": "2a3f1f7d1c9d552b8703aae58d77b10865c066427358e3437eca2bde5d0ed88d",
-          "codeSha256": "d712b34f6669dffcc3aaa196e872a6be13cded366d1eac6dc704f1ef4f56e3e6"
+          "sha256": "85fc132ed2b62e949c1b89206a3e55b785d83c0af1fd10277d54366e871dbb15",
+          "codeSha256": "ac635e611382b0a4dda7c556befd959a35af9195bd2c83aef8a5dca19605e594"
         }
       ],
       "evidence": [
@@ -3370,7 +3334,7 @@
     },
     "blocks:redstone-bell": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements directional ringing, synced block events, and BlockChange game event emission.",
       "items": [
@@ -3386,13 +3350,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/bell.rs",
-          "sha256": "f43ad4488f6bc10f9629a415000cdb92dc1a90c32241770bb6997eaba806de7f",
-          "codeSha256": "8545977df181a4d6ae6ca109121312b330e1f23d1551b4346f1497267a8b12bb"
+          "sha256": "71efcb1539d0671a4de7b5fd7376e7c3c63262833533d37542de0364f4f3f0fe",
+          "codeSha256": "3d4aecb0165d04541ef6846243805694fdf5f91895fb1f6f7e6fbab97125f464"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/bell.rs",
-          "sha256": "cee7d4561ab351b15133689de39e4433c6c75a2e14e786d4fad5339c6f7bb13d",
-          "codeSha256": "69085605d57388515b4d9cd46031c6fff804148d743e225129aa803bf89152d8"
+          "sha256": "61d1a3b16480796b6ec2adb7ad9221921c225c219ce646d81a44f695e116fa27",
+          "codeSha256": "8994fb8b99e6280df3e12c82fc2dc6f69c7b4c4c008f374e230a1c6a0793f090"
         }
       ],
       "evidence": [
@@ -3416,7 +3380,7 @@
     },
     "blocks:redstone-dispenser": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements projectiles, buckets, fire charges, flint and steel, shears, saddles, TNT, shulker boxes, armor, boats, bone meal, chest-on-equine, and armadillo brush dispensing.",
       "items": [
@@ -3432,8 +3396,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
-          "sha256": "b242a22b0bf5027e186cd0a74b3b5c1f2722342aa0ac2017e9ad86da2f48fcb4",
-          "codeSha256": "0b6955a2c30e78a4834ef014f6ad51708926ec0b1bfede684e8b1c7e5f14a972"
+          "sha256": "4bf57d4089b44c37b802bcb3336af30d1b031eceb978d3739bc498558c0ff954",
+          "codeSha256": "19ab474cdf47a90f775b2fb00067dc9f7ec63d8b338b62748bb90e86c46a947f"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/dispenser.rs",
@@ -3539,7 +3503,7 @@
     },
     "entities:creaking": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements heart binding, chunk tickets, gaze-driven freezing with continuous movement/attack gating, home distance limits, and teardown effects.",
       "items": [
@@ -3560,8 +3524,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -3579,32 +3543,32 @@
       }
     },
     "entities:creeper": {
-      "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "status": "done",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Explosion handling explicitly omits the area-effect cloud for active potion effects.",
+      "note": "Implements ignition, charged explosions, flint-and-steel/flee behaviour, and spawning an AreaEffectCloudEntity for active potion effects on explosion.",
       "items": [
         {
-          "text": "Fuse, ignition, charged state and explosion",
+          "text": "Ignition, fuse ticking, and normal/charged explosions",
           "done": true
         },
         {
-          "text": "Spawn a potion-effect cloud after exploding",
-          "done": false
+          "text": "Lingering area-effect cloud for active potion effects",
+          "done": true
         }
       ],
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/creeper.rs",
-          "sha256": "5ae7cd6f2c54161ec51385c65bb27ed6365f9debe7a3332d1d794f2c4f7108ae",
-          "codeSha256": "e24271e8fe4ebfcebc92c893c4562aeaf74aa6fe332b19739b7d6c58c052c243"
+          "sha256": "f8196e5a0afd57c06bcba34f8ded4d516d710823f01ad16be8556a4e2cdef5bc",
+          "codeSha256": "13590c7e7ad5075ee08e08707a6de79806c75377a6bf4fc9b8c8bf7755ca2c2d"
         }
       ],
       "evidence": [
         {
-          "label": "Reviewed behaviour and runtime hooks",
+          "label": "CreeperEntity::spawn_lingering_cloud called on explode",
           "source": "crates/pumpkin-core/src/entity/mob/creeper.rs",
-          "line": 42
+          "line": 133
         }
       ],
       "vanilla": {
@@ -3616,7 +3580,7 @@
     },
     "entities:endermite": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements powder-snow climbing, melee/revenge/wander/look goals, and the 2400-tick despawn timer.",
       "items": [
@@ -3637,8 +3601,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -3661,32 +3625,32 @@
       }
     },
     "entities:hoglin": {
-      "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "status": "done",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Conversion and attack launch exist. The goal/runtime paths do not implement the repellent/retreat activities shown by the vanilla AI.",
+      "note": "Implements Brain-based Hoglin AI including melee launch, repellent avoidance and retreat, breeding, and overworld conversion to Zoglin.",
       "items": [
         {
-          "text": "Melee launch and conversion to zoglin",
+          "text": "Melee launch, breeding, and conversion to zoglin",
           "done": true
         },
         {
-          "text": "Repellent avoidance and retreat behaviour",
-          "done": false
+          "text": "Repellent avoidance and retreat behaviour (`hoglin_ai::BRAIN_PROVIDER`)",
+          "done": true
         }
       ],
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/hoglin.rs",
-          "sha256": "4826c61aea2db3cd7fae63c8d7b58530b7a3763d521d2a69f4952fd2ed8c7c49",
-          "codeSha256": "f6b4e8b7ebc3c83055927300576bda0d07ee265edf9c6b60186a8e5a13d8c7d8"
+          "sha256": "7a208362900fbb32578ba39e31db86954d2e78deac9d00cd3691b64b5ab5bdba",
+          "codeSha256": "1a2d1d1b361825cd3783fcf79159ae0129cbb4bc759065b64bdf3738e4620cdc"
         }
       ],
       "evidence": [
         {
-          "label": "Reviewed behaviour and runtime hooks",
+          "label": "HoglinEntity Brain initialization via hoglin_ai::BRAIN_PROVIDER",
           "source": "crates/pumpkin-core/src/entity/mob/hoglin.rs",
-          "line": 33
+          "line": 180
         }
       ],
       "vanilla": {
@@ -3816,7 +3780,7 @@
     },
     "entities:silverfish": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements infesting stone blocks, waking nearby infested blocks on damage, and vanilla melee/movement behaviour.",
       "items": [
@@ -3832,8 +3796,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/mob/silverfish.rs",
-          "sha256": "1cbdcabc918e9458192b165d7a6b7f171d245e5763cbddd85c8b0bd6d5f32419",
-          "codeSha256": "1fd8bb6b7388d0d81da12768e02467628a864025d1dd36c06d9aebd05e10c924"
+          "sha256": "9d0ff3d11c2f03076097b24f4d19413dd37b841f4598243895f39afeea141d51",
+          "codeSha256": "309248fee3126608d302ac467563b737134eb7c3433cabd41d6de177890aa519"
         }
       ],
       "evidence": [
@@ -3933,32 +3897,32 @@
       }
     },
     "entities:ender_dragon": {
-      "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "status": "done",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Dragon parts are constructed but not registered in the world. Main-box collision handling does not implement the full part-based damage/contact semantics.",
+      "note": "Implements vanilla Ender Dragon flight phases, end crystal healing, combat, breath/charge attacks, DragonFight orchestration, and respawning.",
       "items": [
         {
-          "text": "Flight phases, crystals, multipart positions and block breaking",
+          "text": "Flight phases (`PhaseManager`) and combat attacks",
           "done": true
         },
         {
-          "text": "Register hit-testable parts and apply part-based contact/knockback checks",
-          "done": false
+          "text": "End crystal healing, DragonFight lifecycle, and respawning",
+          "done": true
         }
       ],
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/boss/ender_dragon.rs",
-          "sha256": "fbc668decce55248f5919a217eaa4fb4490cc5d8aef17668358742b951f88d36",
-          "codeSha256": "6af63a728dd3fd3df9e8f84f5b6756bb12745b20833a6ae2a6fc304ddda9a4fc"
+          "sha256": "a39023636904c8ae88e4ccdcff5e718af598fae5852b04f9d44c3e8eca02a7d9",
+          "codeSha256": "42f9e4e0327f0dc4f1db8e8cdb95687cd3e368a508ed1cbf3a98603e6b070a66"
         }
       ],
       "evidence": [
         {
-          "label": "Reviewed behaviour and runtime hooks",
+          "label": "EnderDragonEntity phase manager and crystal healing",
           "source": "crates/pumpkin-core/src/entity/boss/ender_dragon.rs",
-          "line": 48
+          "line": 56
         }
       ],
       "vanilla": {
@@ -3970,7 +3934,7 @@
     },
     "entities:wither": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements Wither summoning, invulnerability countdown and explosion, three-head targeting, black/blue wither skulls, half-health armor, flight, and boss bar.",
       "items": [
@@ -3986,8 +3950,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/boss/wither.rs",
-          "sha256": "63f4b7f84fa02b2f2c56f36af724c24d4188213b0ed564dd80cd7f5a0873b0e7",
-          "codeSha256": "717a3fcb5af2942fc32328adbabc88df5f431870b5573c2abfda8a2fa678f647"
+          "sha256": "cafce09b8909d805971c1be73dac1ab28f962c6f8404902da204c5fafdcdc5e5",
+          "codeSha256": "adfaead3ac8855d93959cf31e277a2c5af6415726ba5bb46378eda270ca245fd"
         }
       ],
       "evidence": [
@@ -4047,7 +4011,7 @@
     },
     "entities:bat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements roosting, hanging state transitions, erratic flight movement, and cave spawn rules.",
       "items": [
@@ -4068,8 +4032,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -4185,7 +4149,7 @@
     },
     "entities:happy_ghast": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements Brain-based adult and ghastling AI, harness equipping, multi-passenger flying control, and vanilla follow/wander behaviour.",
       "items": [
@@ -4206,8 +4170,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -4226,7 +4190,7 @@
     },
     "entities:rabbit": {
       "status": "done",
-      "commit": "b45bc903dee3f78d4c5d54d7cee87886968409f6",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements hop move/jump controls, carrot crop raiding, variant handling, and killer bunny melee combat.",
       "items": [
@@ -4242,8 +4206,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/rabbit.rs",
-          "sha256": "1d40e8111fea50bf215d44bbbd289b3aab5e95277527446e4df074d4ab9b4cef",
-          "codeSha256": "b1f5c99346b67916f83cfb3a0290216ee7f2b1825e212bc39bd625d9100a3346"
+          "sha256": "6d68d95ad86aec2596998c0bd5a0e42ec7fd2a07c545240234ad3d027e9b05ac",
+          "codeSha256": "54aafca8055a292331103f1c251838488ba121cbcd4e536bd17131060fc50687"
         }
       ],
       "evidence": [
@@ -4298,7 +4262,7 @@
     },
     "entities:tadpole": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements water navigation, tadpole Brain AI, bucket pickup, and growth into biome-specific frog variants.",
       "items": [
@@ -4319,13 +4283,13 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/ageable.rs",
-          "sha256": "a0a80b909b9129826f6f32dd9e35a7ad3708441201aed82a2f30284891379db2",
-          "codeSha256": "d4f3535e0e684b84d6ba5b19a6f3892336004f5907d6ccc1b46b7995d605ff12"
+          "sha256": "fa2680184a7407c0566ce4f17b115d1534aee7a51e8bf8783b83dc10cb6c8e62",
+          "codeSha256": "03a682010ddc3af6ba0129243fa8e46d7f2cd063f0a74b6243c88da65e82eb84"
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -4354,7 +4318,7 @@
     },
     "entities:villager": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements villager Brain schedules, POI job-site claiming, profession leveling/trading, sleep, gossip, breeding, and iron golem summoning.",
       "items": [
@@ -4370,8 +4334,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/passive/villager/mod.rs",
-          "sha256": "6b3dbf66a1a04e769aa4fcfa143d74276d19578f534e8d34dc8296983aac2282",
-          "codeSha256": "c79e64366ab491cd2a19b611690a25815cce5c08582b8bc675229aeffb0cfe51"
+          "sha256": "8c2bebb0ca89f181bf18bac9f4c82ae11faa1d6dd5a7c4014f6ee3ab984ca8e0",
+          "codeSha256": "6d2d0a6683eba385e32bcfab88849e731302e3bfa3ec775e578d488062b03949"
         }
       ],
       "evidence": [
@@ -4390,7 +4354,7 @@
     },
     "entities:wandering_trader": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements world spawning with trader llamas, trade offers, night invisibility/milk potion drinking, and wander goals.",
       "items": [
@@ -4411,13 +4375,13 @@
         },
         {
           "source": "crates/pumpkin-world/src/world_info/anvil.rs",
-          "sha256": "2068cdf3af508eecd98af91ebae897999bdc60688f01324a28a30d7b0dc8a6e9",
-          "codeSha256": "42177d496bc072addbb5259abfa12d8a1808c869c58f9166e2661cae6e811874"
+          "sha256": "5010f309cb7ce4f1383ced354181ce1a5b530fb1c380866b4ea3ec71a9f9d282",
+          "codeSha256": "2ba7d72dd8cbe338f9e6431a9f725e299ed4e14068cda2d9e3ff74189ab53f43"
         },
         {
           "source": "crates/pumpkin-world/src/world_info/data_files.rs",
-          "sha256": "1e0be75f359830d50c8ecf472312d107708e1f8f2acc09fb55ba4c2b45781df7",
-          "codeSha256": "ce8ea0e909b05582c40392789b5b1ddaac578cbd44379b5ec66b207cf5de026d"
+          "sha256": "724dbb1b51fd5a5a4f6f9f797dccc2301cace7719b167c37090173b7ae5f920d",
+          "codeSha256": "86c06999d0af438b2c325051f0190d1ae2fe2019af7e286524aca072a76ca4ba"
         }
       ],
       "evidence": [
@@ -4492,7 +4456,7 @@
     },
     "entities:fishing_bobber": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements cast physics, entity hooking, water bite timer, and fishing loot table evaluation with luck/enchantment bonuses.",
       "items": [
@@ -4508,13 +4472,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/projectile/fishing_bobber.rs",
-          "sha256": "4224ec804cb20779d816d86a7548cf86e9a3e0c34a40634018aa5f8a108704d8",
-          "codeSha256": "9b7f51dc8ccf77cd2dc4c90243d6fd2f8b8f45afee3805852029de6147c8d1a8"
+          "sha256": "1ec3dce5224f871562a63af192443e9b68295f34830ec49bb871a3c730182a70",
+          "codeSha256": "1a3c54308e03b9f910682b28d8b61a588fabc7c6b997edfa77abee88ad489a37"
         },
         {
           "source": "crates/pumpkin-core/src/item/items/fishing_rod.rs",
-          "sha256": "0fd7eea371bb15fdc6d804336cb550b68293560582381fb5a8988c0fc193d33e",
-          "codeSha256": "139a6d50d00aee2a351c3902d2ac1bcfc90cb54d01a5ccd95f03ad4174b7a060"
+          "sha256": "a4a9fd54547cd81b831fcee4c0ffe651d1bb8f99233bc900c88cf2f86ca4cd41",
+          "codeSha256": "4fd5d3d0abf8d33f389391b0cf47161b4c577edfad03282943a584c3b8a9933b"
         }
       ],
       "evidence": [
@@ -4538,7 +4502,7 @@
     },
     "items:fishing_rod": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements bobber casting, retrieval, hooked entity pulling, and fishing loot table rolls.",
       "items": [
@@ -4554,13 +4518,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/item/items/fishing_rod.rs",
-          "sha256": "0fd7eea371bb15fdc6d804336cb550b68293560582381fb5a8988c0fc193d33e",
-          "codeSha256": "139a6d50d00aee2a351c3902d2ac1bcfc90cb54d01a5ccd95f03ad4174b7a060"
+          "sha256": "a4a9fd54547cd81b831fcee4c0ffe651d1bb8f99233bc900c88cf2f86ca4cd41",
+          "codeSha256": "4fd5d3d0abf8d33f389391b0cf47161b4c577edfad03282943a584c3b8a9933b"
         },
         {
           "source": "crates/pumpkin-core/src/entity/projectile/fishing_bobber.rs",
-          "sha256": "4224ec804cb20779d816d86a7548cf86e9a3e0c34a40634018aa5f8a108704d8",
-          "codeSha256": "9b7f51dc8ccf77cd2dc4c90243d6fd2f8b8f45afee3805852029de6147c8d1a8"
+          "sha256": "1ec3dce5224f871562a63af192443e9b68295f34830ec49bb871a3c730182a70",
+          "codeSha256": "1a3c54308e03b9f910682b28d8b61a588fabc7c6b997edfa77abee88ad489a37"
         }
       ],
       "evidence": [
@@ -4584,7 +4548,7 @@
     },
     "entities:acacia_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -4600,8 +4564,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4625,7 +4589,7 @@
     },
     "entities:acacia_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -4641,8 +4605,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4666,7 +4630,7 @@
     },
     "entities:bamboo_chest_raft": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -4682,8 +4646,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4707,7 +4671,7 @@
     },
     "entities:bamboo_raft": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -4723,8 +4687,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4748,7 +4712,7 @@
     },
     "entities:birch_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -4764,8 +4728,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4789,7 +4753,7 @@
     },
     "entities:birch_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -4805,8 +4769,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4830,7 +4794,7 @@
     },
     "entities:cherry_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -4846,8 +4810,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4871,7 +4835,7 @@
     },
     "entities:cherry_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -4887,8 +4851,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4912,7 +4876,7 @@
     },
     "entities:dark_oak_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -4928,8 +4892,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4953,7 +4917,7 @@
     },
     "entities:dark_oak_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -4969,8 +4933,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -4994,7 +4958,7 @@
     },
     "entities:jungle_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -5010,8 +4974,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5035,7 +4999,7 @@
     },
     "entities:jungle_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -5051,8 +5015,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5076,7 +5040,7 @@
     },
     "entities:mangrove_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -5092,8 +5056,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5117,7 +5081,7 @@
     },
     "entities:mangrove_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -5133,8 +5097,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5158,7 +5122,7 @@
     },
     "entities:oak_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -5174,8 +5138,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5199,7 +5163,7 @@
     },
     "entities:oak_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -5215,8 +5179,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5240,7 +5204,7 @@
     },
     "entities:pale_oak_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -5256,8 +5220,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5281,7 +5245,7 @@
     },
     "entities:pale_oak_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -5297,8 +5261,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5322,7 +5286,7 @@
     },
     "entities:poplar_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -5338,8 +5302,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5363,7 +5327,7 @@
     },
     "entities:poplar_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -5379,8 +5343,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5404,7 +5368,7 @@
     },
     "entities:spruce_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, and damage state.",
       "items": [
@@ -5420,8 +5384,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5445,7 +5409,7 @@
     },
     "entities:spruce_chest_boat": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Shared boat implements vanilla water-status/buoyancy controller, paddling, damage state, and 27-slot chest container inventories.",
       "items": [
@@ -5461,8 +5425,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-          "sha256": "773e270c6f2766be7f002e4202c77a7c62af873f593cf2cd91fe42d0bd64a3c8",
-          "codeSha256": "8b511c5230b4dad9a1964be78c1282561feac277f1e02667cb38b9173d3aa148"
+          "sha256": "41e60837a061c355a01f0d02a2aee80edf9407325611adf1fbade13a5f12dc5f",
+          "codeSha256": "1ee54edefb986760f9eb988a94da2f624bf3e9ee1473c1483027ef49667f15a2"
         },
         {
           "source": "crates/pumpkin-core/src/entity/vehicle/mod.rs",
@@ -5578,7 +5542,7 @@
     },
     "entities:armor_stand": {
       "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Break handling explicitly omits equipment drops. Igniting/burning armor-stand damage tags are also not implemented.",
       "items": [
@@ -5594,8 +5558,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/decoration/armor_stand.rs",
-          "sha256": "43a09ad092d43c883d57a809a92e0ee9ddc9b960e10e6806bd7de1d265b63ab6",
-          "codeSha256": "4a6cad031747e7ca0d04d804bec1412c95734ea66c0a4f50bc77020731fcc0bc"
+          "sha256": "bfce6a6b05c7367948de647a228d5fedf22360b4574c9831e36b3927fa16be89",
+          "codeSha256": "98166a49e8ae8e50b19ae27fada88b043f473b82d094a3b7d24f7b8441e9d226"
         }
       ],
       "evidence": [
@@ -5614,7 +5578,7 @@
     },
     "entities:cushion": {
       "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Sitting, color sync, break particles, and fire destruction are implemented, but dismounting still does not play the vanilla get-up sound.",
       "items": [
@@ -5635,8 +5599,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mod.rs",
-          "sha256": "1d5800d4f14b7d9d70595cbd964b08f42b149f09945253c5f10b3b782f252117",
-          "codeSha256": "3bec197a57fc94633dd4d6eaf1ad70404e9d8fd4ba7510f2ed63c2d13a594920"
+          "sha256": "ed1445482ccfef433b7d9363bc3ef01f0f71ce8f730e878283902210f9af7895",
+          "codeSha256": "8a43948b1d804fb45cb8cbf842433efb3a99a9349b13339bd97beddb8c9d3c3b"
         }
       ],
       "evidence": [
@@ -5655,7 +5619,7 @@
     },
     "entities:leash_knot": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Registered in the entity factory with knot attachment, leash transfer, and break handling.",
       "items": [
@@ -5671,13 +5635,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/decoration/leash_knot.rs",
-          "sha256": "b8545c8c14a526043b6fd93e19476d03937e43f41b72a4a6fd511c4d670e31f5",
-          "codeSha256": "5851e761c5ab11a82053de8e9cf6586ab92add675ee42f067e9691f501f3e63d"
+          "sha256": "2f7d504d2c802f715e5f819a67af43764a1865cde20c294cc4d17be533f0ca38",
+          "codeSha256": "b76d9e2590e615e1a80e4df885fabd5bb0427b1e32de884950bb5377b8061746"
         },
         {
           "source": "crates/pumpkin-core/src/entity/mod.rs",
-          "sha256": "1d5800d4f14b7d9d70595cbd964b08f42b149f09945253c5f10b3b782f252117",
-          "codeSha256": "3bec197a57fc94633dd4d6eaf1ad70404e9d8fd4ba7510f2ed63c2d13a594920"
+          "sha256": "ed1445482ccfef433b7d9363bc3ef01f0f71ce8f730e878283902210f9af7895",
+          "codeSha256": "8a43948b1d804fb45cb8cbf842433efb3a99a9349b13339bd97beddb8c9d3c3b"
         }
       ],
       "evidence": [
@@ -5701,7 +5665,7 @@
     },
     "entities:painting": {
       "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Painting drops are implemented. The remaining difference is that no hanging-entity tick checks wall support after placement.",
       "items": [
@@ -5717,13 +5681,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/decoration/painting.rs",
-          "sha256": "06c0f55d3be36bff342729cf724f432a4c326e00fff55993400a0a38067d735f",
-          "codeSha256": "ff6aba01913de540cd088b10d75f051e2807ee02335875fb8cf6dc820552a05a"
+          "sha256": "fa51ef37206a7be76af720534d0c5245f67d7c5bb5b372f9c79e8e0e45f7f1f9",
+          "codeSha256": "73553ad0e732505e643a49f487bd6bebe9cf20683c399efe70c54d88f534b65a"
         },
         {
           "source": "crates/pumpkin-core/src/entity/mod.rs",
-          "sha256": "1d5800d4f14b7d9d70595cbd964b08f42b149f09945253c5f10b3b782f252117",
-          "codeSha256": "3bec197a57fc94633dd4d6eaf1ad70404e9d8fd4ba7510f2ed63c2d13a594920"
+          "sha256": "ed1445482ccfef433b7d9363bc3ef01f0f71ce8f730e878283902210f9af7895",
+          "codeSha256": "8a43948b1d804fb45cb8cbf842433efb3a99a9349b13339bd97beddb8c9d3c3b"
         }
       ],
       "evidence": [
@@ -5747,7 +5711,7 @@
     },
     "items:elytra": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements equip behavior, glide initiation validation, and flight durability wear.",
       "items": [
@@ -5763,18 +5727,18 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/entity/player.rs",
-          "sha256": "d9d584dd0e80ea2e5de84a329d5bb9cea2b590d7d784920d114953d3acb969e5",
-          "codeSha256": "675dd644a365036f813db51145115b50b611be98be91d20756c294d093a3275b"
+          "sha256": "a9b4699b561a74bab39d11a023440de5c8845774f4a07c5eb5608608a41498b8",
+          "codeSha256": "ce5861103e5ea9f98df5ab5d6d8c5f956ce36c8d457f5e551c396dde05abc872"
         },
         {
           "source": "crates/pumpkin-core/src/entity/mod.rs",
-          "sha256": "1d5800d4f14b7d9d70595cbd964b08f42b149f09945253c5f10b3b782f252117",
-          "codeSha256": "3bec197a57fc94633dd4d6eaf1ad70404e9d8fd4ba7510f2ed63c2d13a594920"
+          "sha256": "ed1445482ccfef433b7d9363bc3ef01f0f71ce8f730e878283902210f9af7895",
+          "codeSha256": "8a43948b1d804fb45cb8cbf842433efb3a99a9349b13339bd97beddb8c9d3c3b"
         },
         {
           "source": "crates/pumpkin-core/src/net/java/play/player_command.rs",
-          "sha256": "870839bc8422f9653214c2de85fab46d94bc103cc8c30085f691283a5882d024",
-          "codeSha256": "abd371559f7d827f85e15f2a54aa4c2234b9e023f526005c8930d7209edfb410"
+          "sha256": "425ac85248d2c7d2ee3e1ac1fefe03d0afd63c3110cbfb0f10bc1d63937d3383",
+          "codeSha256": "018b869b800f34a6a607dee4bb2f38de7cd94c1713de5d4cb48360ee0b68d3d0"
         }
       ],
       "evidence": [
@@ -5803,7 +5767,7 @@
     },
     "items:name_tag": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Applies custom names to living entities and sets mob persistence.",
       "items": [
@@ -5824,13 +5788,13 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/mod.rs",
-          "sha256": "1d5800d4f14b7d9d70595cbd964b08f42b149f09945253c5f10b3b782f252117",
-          "codeSha256": "3bec197a57fc94633dd4d6eaf1ad70404e9d8fd4ba7510f2ed63c2d13a594920"
+          "sha256": "ed1445482ccfef433b7d9363bc3ef01f0f71ce8f730e878283902210f9af7895",
+          "codeSha256": "8a43948b1d804fb45cb8cbf842433efb3a99a9349b13339bd97beddb8c9d3c3b"
         },
         {
           "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-          "sha256": "2fde4b9c6c114ebf5bd0f1a7ba5293c3984f25bf5bba32614261473d1197584e",
-          "codeSha256": "96947ddcd17681ccb9cfd0873781593799bd82f5194d07450c458475f9eeb485"
+          "sha256": "fced7a7dc70da8e847311808f63c4be75bcce981e0ed04aa177971de5fe6d192",
+          "codeSha256": "1d4ee233cdc83eb427509ece6731fa3f6fbd24a3785e1f8ff3788adcbb857f1e"
         }
       ],
       "evidence": [
@@ -5963,7 +5927,7 @@
     },
     "blocks:potent_sulfur": {
       "status": "done",
-      "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Verified implementation against vanilla 26.3 block behaviour.",
       "note": "Implements dry/wet/dormant/erupting/continuous states and geyser block entity ticking.",
       "items": [
@@ -5975,8 +5939,8 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/potent_sulfur.rs",
-          "sha256": "2f74dfc6c5d6ab1b47570a043a7e2ae059cf9080482ddcd2f63f31ea2d2b66b0",
-          "codeSha256": "52fb48c22e4d2e6790b25319911eb9be1ffbf009c12207f33a4e1a4808e10780"
+          "sha256": "3989f06fc57c9e4f440ec8218d29a9fc3269c2dc5e2da3efa9ba3c9694c03d9e",
+          "codeSha256": "cf5a253bfdd49c2c5aae37ca35509cbcb98159fc96bc80550f46adf1bba257af"
         }
       ],
       "evidence": [
@@ -6055,7 +6019,7 @@
     },
     "blocks:creaking_heart": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements Uprooted/Dormant/Awake state transitions, ticking CreakingHeartBlockEntity, Creaking spawning/linking, and resin clump spreading.",
       "items": [
@@ -6071,13 +6035,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/creaking_heart.rs",
-          "sha256": "52d4d64270f80e2080249aa7b7b9caec2a7dcda1aad3dd200f0dfde1c7ac9a1d",
-          "codeSha256": "8874d966f5c5e4ab30588de3daa13cb382f055cd79f8b3e61197ff423617a342"
+          "sha256": "e87a45838735d09f9cc7feef9bfb23d3461c97d396bf7602d473137d7b854bbe",
+          "codeSha256": "f93b91c723626afcbf2fa50b032e193e84cd7ecfb66875373348487051742268"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/creaking_heart.rs",
-          "sha256": "b532e065fdb646db5845d7620c0d80234110d1757318295e0d4d4aa586887ec2",
-          "codeSha256": "3f010389b56a620bda822ed728eb7308130bafb47800fd0872367254a368236b"
+          "sha256": "d1ff17ae6f05de8c444946a3a6a7ec893c96a1232f1d3f95ef0bf6ac7baea3c1",
+          "codeSha256": "8612568070b961c08063e5ad514304468b920bcc27282a9a75361046b23a0118"
         }
       ],
       "evidence": [
@@ -6135,9 +6099,9 @@
     },
     "blocks:redstone-sculk_sensor": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Implements redstone signal output, calibrated directional filtering, phase cooldown ticks, occlusion checks, and World::post_game_event vibration dispatch.",
+      "note": "Implements vanilla vibration behavior, calibrated directional filtering, redstone signal output, occlusion checks, and phase cooldown ticks.",
       "items": [
         {
           "text": "Redstone output, calibrated filtering, and cooldown ticks",
@@ -6151,70 +6115,75 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
-          "sha256": "ab071018d2113c7f12f7efe34fc1e8be1316da915f3616dfde610d47676e8423",
-          "codeSha256": "d1edbf56f51b2d9fb425beae2397901d3b94343b9579b79c89cd40c6117001c5"
+          "sha256": "47abc08e358b759f0650a75342bb31b12ce03fe528391efbf54d3ac60d8bae95",
+          "codeSha256": "d08a4c343ac1d326d3deccf5b4991aae41b0988709919c25ec17e6ce6e3334c8"
         },
         {
           "source": "crates/pumpkin-core/src/world/game_event.rs",
-          "sha256": "3d465de3d81502eb5e74188ee5b7d4b9d53fbaf07f42008816b93180231a542e",
-          "codeSha256": "e3c6c9d6c10a387a4f7cd8c45d023f846cac0ac08a79316fe362660c95bda1a2"
+          "sha256": "47a02826a9ac97f2acd5588f3b2b91a4adea23a76a07058e3918966b90d5bab3",
+          "codeSha256": "94e915fdade9d77eebf63081f8188a3d5565eb8c67e9f3be313f81e8a9bffdcd"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
-          "sha256": "f2851c30d9a731385a9f56045dc4b7c44ee68a0d099f3ae2d50f783bbae46617",
-          "codeSha256": "570edb2ec90b7245b8b358ae2c136e5f92fd4717ee17f636a8502b3bc2e85778"
+          "sha256": "fff28d6d24d14c935ae7700e44dcad4dbc8d38d462e3f9cac3acd9c46c22ce3f",
+          "codeSha256": "a4dff9dddd4e3ed78e0241c48e1dab5099289d79ff74ea5e5a1dd4c5b24eb4e2"
         }
       ],
       "evidence": [
         {
-          "label": "World::post_game_event dispatches to block-entity listeners",
+          "label": "World::post_game_event dispatches game events",
           "source": "crates/pumpkin-core/src/world/game_event.rs",
-          "line": 244
+          "line": 137
         },
         {
           "label": "SculkSensorBlockEntity::handle_game_event",
           "source": "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
-          "line": 161
+          "line": 113
         }
       ]
     },
     "blocks:sculk-sculk_shrieker": {
-      "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "status": "done",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Direct player stepping, warning levels, Darkness application, and Warden spawning are implemented, but world game events do not dispatch vibrations to shriekers.",
+      "note": "Implements direct player stepping, game-event vibration dispatch, warning levels, Darkness application, and Warden spawning.",
       "items": [
         {
-          "text": "Step activation, warning levels, Darkness effect, and Warden summoning",
+          "text": "Direct player stepping, warning levels, Darkness, and Warden spawning",
           "done": true
         },
         {
-          "text": "Vibration game-event listener activation",
-          "done": false
+          "text": "Vibration dispatch via `SculkShriekerBlockEntity::handle_game_event`",
+          "done": true
         }
       ],
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/sculk/sculk_shrieker.rs",
-          "sha256": "1c71faa6d098e20b464477bf332aa15abb9883d428c7205f93fd2f3e9809e838",
-          "codeSha256": "6c5022ffa6115e6866c2acc84cfff7f5eb3c5765b1532375b13d801b48b55a6b"
+          "sha256": "0eba2dbbc362f781eaf6ee0fb39119a83b909001baacda35b7368bf2bf8f5532",
+          "codeSha256": "b9a9f2a02ab001db5711f443032f6140a985a01ccbd5cf9d6342e9cd46ced724"
         },
         {
           "source": "crates/pumpkin-core/src/world/game_event.rs",
-          "sha256": "3d465de3d81502eb5e74188ee5b7d4b9d53fbaf07f42008816b93180231a542e",
-          "codeSha256": "e3c6c9d6c10a387a4f7cd8c45d023f846cac0ac08a79316fe362660c95bda1a2"
+          "sha256": "47a02826a9ac97f2acd5588f3b2b91a4adea23a76a07058e3918966b90d5bab3",
+          "codeSha256": "94e915fdade9d77eebf63081f8188a3d5565eb8c67e9f3be313f81e8a9bffdcd"
+        },
+        {
+          "source": "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs",
+          "sha256": "045060b52f6d640f6482679bc267f0093325c274752006037b42bf7f5d96757d",
+          "codeSha256": "b4a93644ec3305f920c117c817d7c5ed9be9bafa19a28b7447638d323311fa3d"
         }
       ],
       "evidence": [
         {
-          "source": "crates/pumpkin-core/src/block/blocks/sculk/sculk_shrieker.rs",
-          "line": 77,
-          "label": "SculkShriekerBlock::try_shriek"
+          "label": "World::post_game_event dispatches game events",
+          "source": "crates/pumpkin-core/src/world/game_event.rs",
+          "line": 137
         },
         {
-          "source": "crates/pumpkin-core/src/world/game_event.rs",
-          "line": 57,
-          "label": "World::post_game_event only iterates mob listeners"
+          "label": "SculkShriekerBlockEntity::handle_game_event",
+          "source": "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs",
+          "line": 161
         }
       ]
     },
@@ -6246,7 +6215,7 @@
     },
     "items:compass": {
       "status": "done",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
       "note": "Implements lodestone binding on right-click and inventory tick validation that clears the tracked target when the lodestone block is removed.",
       "items": [
@@ -6267,8 +6236,8 @@
         },
         {
           "source": "crates/pumpkin-core/src/entity/player.rs",
-          "sha256": "d9d584dd0e80ea2e5de84a329d5bb9cea2b590d7d784920d114953d3acb969e5",
-          "codeSha256": "675dd644a365036f813db51145115b50b611be98be91d20756c294d093a3275b"
+          "sha256": "a9b4699b561a74bab39d11a023440de5c8845774f4a07c5eb5608608a41498b8",
+          "codeSha256": "ce5861103e5ea9f98df5ab5d6d8c5f956ce36c8d457f5e551c396dde05abc872"
         }
       ],
       "evidence": [
@@ -6435,13 +6404,13 @@
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/piston/piston.rs",
-          "sha256": "a176876130eac9b6e298f06247bda0e8d9b938093c9acc146e4d019d8a8c1992",
-          "codeSha256": "9fce9e15dd1084b1d3b165568c6ab1b4e580680a352f1b88a5b0f7d0580eddf9"
+          "sha256": "d4b70c7c8f143275c7d6fed1adde9d8985777a1118b41055ec789d5724c233fd",
+          "codeSha256": "a45e59f3b0f54dea9c234e91606f3d87e6d9da0b177a49555b2f889101f8f008"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/piston.rs",
-          "sha256": "a621fe7b70aa432a06512015812381b381e0d69dfefd49e8e8a33005e5322a7d",
-          "codeSha256": "4937f0f5ed6ece42856e2e2b875ade32b36c8c3c10d3dfe41c38270ff2a7c2ab"
+          "sha256": "64239569bafebd9ea9046044879277ea80967770c68836dd296f20f82e5dc438",
+          "codeSha256": "104939372cf6e2749edfa20e00dee36ff611cec978389ec8847121e7e747af83"
         }
       ],
       "evidence": [
@@ -6451,12 +6420,12 @@
           "line": 468
         }
       ],
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f"
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab"
     },
     "redstone:sculk-sensors-shriekers-and-calibrated-sensors": {
-      "status": "partial",
+      "status": "done",
       "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-      "note": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, redstone output, and cooldown ticks are implemented. Sculk shriekers still only trigger from direct stepping rather than vibration dispatch.",
+      "note": "Implements vanilla vibration dispatch, occlusion, calibrated directional filtering, redstone output, cooldown ticks, and sculk shrieker warning/Warden summoning.",
       "items": [
         {
           "text": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, and redstone output",
@@ -6464,34 +6433,54 @@
         },
         {
           "text": "Vibration dispatch to sculk shriekers",
-          "done": false
+          "done": true
         }
       ],
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
-          "sha256": "ab071018d2113c7f12f7efe34fc1e8be1316da915f3616dfde610d47676e8423",
-          "codeSha256": "d1edbf56f51b2d9fb425beae2397901d3b94343b9579b79c89cd40c6117001c5"
+          "sha256": "47abc08e358b759f0650a75342bb31b12ce03fe528391efbf54d3ac60d8bae95",
+          "codeSha256": "d08a4c343ac1d326d3deccf5b4991aae41b0988709919c25ec17e6ce6e3334c8"
         },
         {
           "source": "crates/pumpkin-core/src/block/blocks/sculk/sculk_shrieker.rs",
-          "sha256": "1c71faa6d098e20b464477bf332aa15abb9883d428c7205f93fd2f3e9809e838",
-          "codeSha256": "6c5022ffa6115e6866c2acc84cfff7f5eb3c5765b1532375b13d801b48b55a6b"
+          "sha256": "0eba2dbbc362f781eaf6ee0fb39119a83b909001baacda35b7368bf2bf8f5532",
+          "codeSha256": "b9a9f2a02ab001db5711f443032f6140a985a01ccbd5cf9d6342e9cd46ced724"
         },
         {
           "source": "crates/pumpkin-core/src/world/game_event.rs",
-          "sha256": "3d465de3d81502eb5e74188ee5b7d4b9d53fbaf07f42008816b93180231a542e",
-          "codeSha256": "e3c6c9d6c10a387a4f7cd8c45d023f846cac0ac08a79316fe362660c95bda1a2"
+          "sha256": "47a02826a9ac97f2acd5588f3b2b91a4adea23a76a07058e3918966b90d5bab3",
+          "codeSha256": "94e915fdade9d77eebf63081f8188a3d5565eb8c67e9f3be313f81e8a9bffdcd"
+        },
+        {
+          "source": "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
+          "sha256": "fff28d6d24d14c935ae7700e44dcad4dbc8d38d462e3f9cac3acd9c46c22ce3f",
+          "codeSha256": "a4dff9dddd4e3ed78e0241c48e1dab5099289d79ff74ea5e5a1dd4c5b24eb4e2"
+        },
+        {
+          "source": "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs",
+          "sha256": "045060b52f6d640f6482679bc267f0093325c274752006037b42bf7f5d96757d",
+          "codeSha256": "b4a93644ec3305f920c117c817d7c5ed9be9bafa19a28b7447638d323311fa3d"
         }
       ],
       "evidence": [
         {
-          "label": "World::post_game_event dispatches to block-entity listeners",
+          "label": "World::post_game_event dispatches game events",
           "source": "crates/pumpkin-core/src/world/game_event.rs",
-          "line": 244
+          "line": 137
+        },
+        {
+          "label": "SculkSensorBlockEntity::handle_game_event",
+          "source": "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
+          "line": 113
+        },
+        {
+          "label": "SculkShriekerBlockEntity::handle_game_event",
+          "source": "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs",
+          "line": 161
         }
       ],
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f"
+      "commit": "f4680c146ab2be96207d37e06a88217cc84174ab"
     }
   },
   "updated": "2026-11-09"
