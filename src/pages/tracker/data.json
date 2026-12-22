@@ -1,7 +1,7 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
-  "updated": "2026-12-21",
+  "commit": "64853977a84f138caa9086e503741522cf3c0ff2",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "entities",
@@ -1558,20 +1558,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "BeeEntity goals and hive entry logic",
-              "source": "crates/pumpkin-core/src/entity/passive/bee.rs",
-              "line": 265
-            },
-            {
-              "label": "BeehiveBlockEntity occupancy and release tick",
-              "source": "crates/pumpkin-core/src/block/entities/beehive.rs",
-              "line": 137
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/entities/beehive.rs"
+            ]
+          }
         },
         {
           "id": "camel",
@@ -3255,20 +3246,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/projectile/fishing_bobber.rs",
-              "line": 28
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/item/items/fishing_rod.rs",
-              "line": 16
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/projectile/fishing_bobber.rs",
+              "crates/pumpkin-core/src/item/items/fishing_rod.rs"
+            ]
+          }
         },
         {
           "id": "lingering_potion",
@@ -4709,20 +4692,12 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "source": "crates/pumpkin-core/src/block/blocks/beacon.rs",
-              "line": 44,
-              "label": "BeaconBlock::normal_use without placed/broken hooks"
-            },
-            {
-              "source": "crates/pumpkin-core/src/block/entities/beacon.rs",
-              "line": 320,
-              "label": "BeaconBlockEntity::tick"
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/beacon.rs",
+              "crates/pumpkin-core/src/block/entities/beacon.rs"
+            ]
+          }
         },
         {
           "id": "bed",
@@ -4796,25 +4771,12 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "BeehiveBlock behaviour",
-              "source": "crates/pumpkin-core/src/block/blocks/beehive.rs",
-              "line": 172
-            },
-            {
-              "label": "BeehiveBlockEntity::tick and add_occupant",
-              "source": "crates/pumpkin-core/src/block/entities/beehive.rs",
-              "line": 137
-            },
-            {
-              "label": "BeeEntity hive entry",
-              "source": "crates/pumpkin-core/src/entity/passive/bee.rs",
-              "line": 265
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/beehive.rs",
+              "crates/pumpkin-core/src/block/entities/beehive.rs"
+            ]
+          }
         },
         {
           "id": "blast_furnace",
@@ -4926,20 +4888,12 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/campfire.rs",
-              "line": 27
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/entities/campfire.rs",
-              "line": 27
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/campfire.rs",
+              "crates/pumpkin-core/src/block/entities/campfire.rs"
+            ]
+          }
         },
         {
           "id": "candle_cakes",
@@ -5084,15 +5038,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/chests.rs",
-              "line": 39
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/chests.rs"
+            ]
+          }
         },
         {
           "id": "chiseled_bookshelf",
@@ -5129,15 +5079,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "try_add_book increments StatisticCategory::Used",
-              "source": "crates/pumpkin-core/src/block/blocks/chiseled_bookshelf.rs",
-              "line": 143
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/chiseled_bookshelf.rs"
+            ]
+          }
         },
         {
           "id": "cobweb",
@@ -5221,20 +5167,12 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/conduit.rs",
-              "line": 11
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/entities/conduit.rs",
-              "line": 14
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/conduit.rs",
+              "crates/pumpkin-core/src/block/entities/conduit.rs"
+            ]
+          }
         },
         {
           "id": "crafting_table",
@@ -5282,20 +5220,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CreakingHeartBlockEntity::tick and Creaking spawning",
-              "source": "crates/pumpkin-core/src/block/entities/creaking_heart.rs",
-              "line": 194
-            },
-            {
-              "label": "Resin spreading on linked Creaking hit",
-              "source": "crates/pumpkin-core/src/block/entities/creaking_heart.rs",
-              "line": 752
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/creaking_heart.rs",
+              "crates/pumpkin-core/src/block/entities/creaking_heart.rs"
+            ]
+          }
         },
         {
           "id": "decorated_pot",
@@ -5394,25 +5324,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Source review of the listed behaviours and merged fixes; no in-game parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "fn placed",
-              "source": "crates/pumpkin-core/src/block/blocks/dragon_egg.rs",
-              "line": 50
-            },
-            {
-              "label": "fn get_state_for_neighbor_update",
-              "source": "crates/pumpkin-core/src/block/blocks/dragon_egg.rs",
-              "line": 54
-            },
-            {
-              "label": "placed_with_delay",
-              "source": "crates/pumpkin-core/src/block/blocks/falling.rs",
-              "line": 24
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/falling.rs"
+            ]
+          }
         },
         {
           "id": "dried_ghast",
@@ -5546,15 +5462,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "EnderChestBlock angers nearby piglins on open",
-              "source": "crates/pumpkin-core/src/block/blocks/ender_chest.rs",
-              "line": 111
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/ender_chest.rs"
+            ]
+          }
         },
         {
           "id": "falling",
@@ -5621,15 +5533,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/farmland.rs",
-              "line": 25
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/farmland.rs"
+            ]
+          }
         },
         {
           "id": "fence_gates",
@@ -6045,20 +5953,12 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "JukeboxBlock emits GameEvent::BlockChange on insertion",
-              "source": "crates/pumpkin-core/src/block/blocks/jukebox.rs",
-              "line": 165
-            },
-            {
-              "label": "JukeboxBlockEntity playback management",
-              "source": "crates/pumpkin-core/src/block/entities/jukebox.rs",
-              "line": 109
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/jukebox.rs",
+              "crates/pumpkin-core/src/block/entities/jukebox.rs"
+            ]
+          }
         },
         {
           "id": "ladder",
@@ -6419,15 +6319,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Verified implementation against vanilla 26.3 block behaviour.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "impl BlockBehaviour",
-              "source": "crates/pumpkin-core/src/block/blocks/potent_sulfur.rs",
-              "line": 100
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/potent_sulfur.rs"
+            ]
+          }
         },
         {
           "id": "powder_snow",
@@ -6573,20 +6469,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "ShulkerBoxBlock checks is_closed animation state",
-              "source": "crates/pumpkin-core/src/block/blocks/shulker_box.rs",
-              "line": 137
-            },
-            {
-              "label": "ShulkerBoxBlockEntity container game event TODOs",
-              "source": "crates/pumpkin-core/src/block/entities/shulker_box.rs",
-              "line": 193
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/shulker_box.rs",
+              "crates/pumpkin-core/src/block/entities/shulker_box.rs"
+            ]
+          }
         },
         {
           "id": "signs",
@@ -6861,20 +6749,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Redstone-triggered save/load actions",
-              "source": "crates/pumpkin-core/src/block/blocks/structure_block.rs",
-              "line": 80
-            },
-            {
-              "label": "StructureBlockBlockEntity save and placement execution",
-              "source": "crates/pumpkin-core/src/block/entities/structure_block.rs",
-              "line": 283
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/structure_block.rs"
+            ]
+          }
         },
         {
           "id": "structure_void",
@@ -7056,20 +6935,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "VaultBlock rolls configured loot tables",
-              "source": "crates/pumpkin-core/src/block/blocks/vault.rs",
-              "line": 131
-            },
-            {
-              "label": "VaultBlockEntity::from_nbt initializes empty rewarded_players",
-              "source": "crates/pumpkin-core/src/block/entities/vault.rs",
-              "line": 34
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/vault.rs"
+            ]
+          }
         },
         {
           "id": "vine",
@@ -7178,15 +7048,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "EnvironmentAttribute::GameplayIncreasedFireBurnout lookup",
-              "source": "crates/pumpkin-core/src/block/blocks/fire/fire.rs",
-              "line": 121
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/fire/fire.rs"
+            ]
+          }
         },
         {
           "id": "sculk-sculk_catalyst",
@@ -7245,20 +7111,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "World::post_game_event dispatches game events",
-              "source": "crates/pumpkin-core/src/world/game_event.rs",
-              "line": 137
-            },
-            {
-              "label": "SculkShriekerBlockEntity::handle_game_event",
-              "source": "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs",
-              "line": 161
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs"
+            ]
+          }
         },
         {
           "id": "sculk-sculk_vein",
@@ -7345,15 +7202,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/piston/piston_head.rs",
-              "line": 17
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/piston/piston_head.rs"
+            ]
+          }
         },
         {
           "id": "piston-piston",
@@ -7401,15 +7254,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "PistonBlockEntity NBT read/write via MovingBlockData",
-              "source": "crates/pumpkin-core/src/block/entities/piston.rs",
-              "line": 468
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/piston/piston.rs",
+              "crates/pumpkin-core/src/block/entities/piston.rs"
+            ]
+          }
         },
         {
           "id": "plant-crop-gourds-attached_stem",
@@ -8017,15 +7867,11 @@
           "review": {
             "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/plant/crop/gourds/stem.rs",
-              "line": 26
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/plant/crop/gourds/stem.rs"
+            ]
+          }
         },
         {
           "id": "plant-roots",
@@ -8376,20 +8222,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/bell.rs",
-              "line": 22
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/entities/bell.rs",
-              "line": 23
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/redstone/bell.rs",
+              "crates/pumpkin-core/src/block/entities/bell.rs"
+            ]
+          }
         },
         {
           "id": "redstone-buttons",
@@ -8490,25 +8328,13 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Source review of the listed behaviours and merged fixes; no in-game parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "pub fn calculate_signal_strength",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/daylight_detector.rs",
-              "line": 69
-            },
-            {
-              "label": "fn tick(",
-              "source": "crates/pumpkin-core/src/block/entities/daylight_detector.rs",
-              "line": 37
-            },
-            {
-              "label": "fn get_effective_sky_brightness",
-              "source": "crates/pumpkin-core/src/world/mod.rs",
-              "line": 5399
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/redstone/daylight_detector.rs",
+              "crates/pumpkin-core/src/block/entities/daylight_detector.rs",
+              "crates/pumpkin-core/src/world/mod.rs"
+            ]
+          }
         },
         {
           "id": "redstone-rails-detector_rail",
@@ -8576,25 +8402,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "dispense_boat",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
-              "line": 525
-            },
-            {
-              "label": "dispense_bone_meal, dispense_brush, and dispense_chest",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
-              "line": 931
-            },
-            {
-              "label": "DispenserBlockEntity",
-              "source": "crates/pumpkin-core/src/block/entities/dispenser.rs",
-              "line": 1
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs"
+            ]
+          }
         },
         {
           "id": "redstone-dropper",
@@ -8844,20 +8656,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "World::post_game_event dispatches game events",
-              "source": "crates/pumpkin-core/src/world/game_event.rs",
-              "line": 137
-            },
-            {
-              "label": "SculkSensorBlockEntity::handle_game_event",
-              "source": "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
-              "line": 113
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
+              "crates/pumpkin-core/src/block/entities/sculk_sensor.rs"
+            ]
+          }
         },
         {
           "id": "redstone-target_block",
@@ -9144,20 +8948,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/item/items/fishing_rod.rs",
-              "line": 16
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/projectile/fishing_bobber.rs",
-              "line": 28
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/item/items/fishing_rod.rs",
+              "crates/pumpkin-core/src/entity/projectile/fishing_bobber.rs"
+            ]
+          }
         },
         {
           "id": "flint_and_steel",
@@ -9221,25 +9017,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/item/items/mace.rs",
-              "line": 9
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/player.rs",
-              "line": 62
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/combat.rs",
-              "line": 30
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/player.rs"
+            ]
+          }
         },
         {
           "id": "shears",
@@ -10002,20 +9784,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CompassItem lodestone binding",
-              "source": "crates/pumpkin-core/src/item/items/compass.rs",
-              "line": 45
-            },
-            {
-              "label": "Player inventory tick validates LodestoneTrackerImpl",
-              "source": "crates/pumpkin-core/src/entity/player.rs",
-              "line": 6517
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/player.rs"
+            ]
+          }
         },
         {
           "id": "cushion",
@@ -10116,25 +9889,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/player.rs",
-              "line": 62
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mod.rs",
-              "line": 111
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/net/java/play/player_command.rs",
-              "line": 5
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/player.rs"
+            ]
+          }
         },
         {
           "id": "glass_bottle",
@@ -11822,25 +11581,13 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "World::post_game_event dispatches game events",
-              "source": "crates/pumpkin-core/src/world/game_event.rs",
-              "line": 137
-            },
-            {
-              "label": "SculkSensorBlockEntity::handle_game_event",
-              "source": "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
-              "line": 113
-            },
-            {
-              "label": "SculkShriekerBlockEntity::handle_game_event",
-              "source": "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs",
-              "line": 161
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
+              "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
+              "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs"
+            ]
+          }
         },
         {
           "id": "daylight-detector",
@@ -11979,15 +11726,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "PistonBlockEntity NBT read/write via MovingBlockData",
-              "source": "crates/pumpkin-core/src/block/entities/piston.rs",
-              "line": 468
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/piston/piston.rs",
+              "crates/pumpkin-core/src/block/entities/piston.rs"
+            ]
+          }
         },
         {
           "id": "dropper",
