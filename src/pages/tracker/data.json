@@ -4673,31 +4673,43 @@
           "id": "beacon",
           "name": "Beacon",
           "group": "Blocks",
-          "status": "partial",
+          "status": "done",
           "source": "crates/pumpkin-core/src/block/blocks/beacon.rs",
           "ids": [
             "minecraft:beacon"
           ],
-          "note": "Pyramid level validation, periodic effect application, and GUI handling exist in BeaconBlockEntity, but BeaconBlock omits placed/broken block entity lifecycle hooks and beam occlusion checks.",
+          "note": "Incremental beam scan with stained-glass colour mixing, opaque obstruction and the bedrock exception, pyramid levels and effects every 80 ticks, activation sounds, payment menu and NBT persistence are implemented. The block entity is created and removed through the generic block entity lifecycle.",
           "items": [
             {
               "text": "Pyramid base validation, periodic effect application, and GUI screen",
               "done": true
             },
             {
-              "text": "Block placement/removal block entity wiring and sky beam occlusion checks",
-              "done": false
+              "text": "Incremental beam scan with colour mixing and opaque obstruction checks",
+              "done": true
+            },
+            {
+              "text": "Block entity creation and removal through the generic lifecycle",
+              "done": true
             }
           ],
           "review": {
-            "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+            "commit": "64853977a84f138caa9086e503741522cf3c0ff2",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": false,
-            "changedFiles": [
-              "crates/pumpkin-core/src/block/blocks/beacon.rs",
-              "crates/pumpkin-core/src/block/entities/beacon.rs"
-            ]
-          }
+            "current": true
+          },
+          "evidence": [
+            {
+              "source": "crates/pumpkin-core/src/block/entities/beacon.rs",
+              "line": 75,
+              "label": "BeamScan::advance stops at opaque blocks (bedrock excepted)"
+            },
+            {
+              "source": "crates/pumpkin-core/src/block/entities/beacon.rs",
+              "line": 388,
+              "label": "BeaconBlockEntity::tick"
+            }
+          ]
         },
         {
           "id": "bed",

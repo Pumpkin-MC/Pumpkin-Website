@@ -6058,41 +6058,45 @@
       ]
     },
     "blocks:beacon": {
-      "status": "partial",
-      "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
+      "status": "done",
+      "commit": "64853977a84f138caa9086e503741522cf3c0ff2",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Pyramid level validation, periodic effect application, and GUI handling exist in BeaconBlockEntity, but BeaconBlock omits placed/broken block entity lifecycle hooks and beam occlusion checks.",
+      "note": "Incremental beam scan with stained-glass colour mixing, opaque obstruction and the bedrock exception, pyramid levels and effects every 80 ticks, activation sounds, payment menu and NBT persistence are implemented. The block entity is created and removed through the generic block entity lifecycle.",
       "items": [
         {
           "text": "Pyramid base validation, periodic effect application, and GUI screen",
           "done": true
         },
         {
-          "text": "Block placement/removal block entity wiring and sky beam occlusion checks",
-          "done": false
+          "text": "Incremental beam scan with colour mixing and opaque obstruction checks",
+          "done": true
+        },
+        {
+          "text": "Block entity creation and removal through the generic lifecycle",
+          "done": true
         }
       ],
       "files": [
         {
           "source": "crates/pumpkin-core/src/block/blocks/beacon.rs",
-          "sha256": "9b081c6fd19f0df5822ef25877e12067cfac18cb36de1c2fab2e069dbd395db5",
-          "codeSha256": "328403d2ee1cf2f2ca38caa4435209faea8e1a9bc2a025ad791fe079cb325d48"
+          "sha256": "236ee9cce1841bc218cb98ed4b62465a69a61de55d02d31508d88cc20fe7ca86",
+          "codeSha256": "14c4624d8fa7a67302461f2e578612762f92466ca1aa7c8ca3ef637adc4c3bbb"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/beacon.rs",
-          "sha256": "e1be94faa32d84fe6901b10ae8e7a70e3f665f20f09ed8d6761b8aa08e4c5ce9",
-          "codeSha256": "e2fdde983d3e2a5e54c4c8ff4a8ebd468bd8c0ce440fd1fb74abe15a4af01a74"
+          "sha256": "1a830bc344f73287b2cbedfa607d2b6270fe64223585c2bd188040dbeb5a27dc",
+          "codeSha256": "bfe2128e7d4432801ebbc783ad5e379b7c31a681bab1b0f2695bf797de0c1304"
         }
       ],
       "evidence": [
         {
-          "source": "crates/pumpkin-core/src/block/blocks/beacon.rs",
-          "line": 44,
-          "label": "BeaconBlock::normal_use without placed/broken hooks"
+          "source": "crates/pumpkin-core/src/block/entities/beacon.rs",
+          "line": 75,
+          "label": "BeamScan::advance stops at opaque blocks (bedrock excepted)"
         },
         {
           "source": "crates/pumpkin-core/src/block/entities/beacon.rs",
-          "line": 320,
+          "line": 388,
           "label": "BeaconBlockEntity::tick"
         }
       ]
