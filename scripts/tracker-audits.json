@@ -3431,16 +3431,20 @@
     },
     "blocks:redstone-tripwire": {
       "status": "partial",
-      "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
+      "commit": "64853977a84f138caa9086e503741522cf3c0ff2",
       "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-      "note": "Entity detection, hook updates, spectator filtering, and Shear game event emission are implemented. Shears durability deduction and trap-avoiding entity filtering remain TODOs.",
+      "note": "Entity detection, hook updates, spectator filtering, the `isIgnoringBlockTriggers` entity filter, and Shear game event emission are implemented. Shears durability deduction remains a TODO.",
       "items": [
         {
           "text": "Entity detection, hook updates, spectator check, and `GameEvent::Shear`",
           "done": true
         },
         {
-          "text": "Shears item durability and `canAvoidTraps` entity filter",
+          "text": "`isIgnoringBlockTriggers` entity filter (vanilla `canAvoidTraps`)",
+          "done": true
+        },
+        {
+          "text": "Shears item durability when disarming",
           "done": false
         }
       ],
@@ -3453,9 +3457,14 @@
       ],
       "evidence": [
         {
-          "label": "Reviewed behaviour and runtime hooks",
+          "label": "Collision skips spectators and entities ignoring block triggers",
           "source": "crates/pumpkin-core/src/block/blocks/redstone/tripwire.rs",
-          "line": 26
+          "line": 40
+        },
+        {
+          "label": "Shears durability still a TODO",
+          "source": "crates/pumpkin-core/src/block/blocks/redstone/tripwire.rs",
+          "line": 108
         }
       ],
       "vanilla": {
