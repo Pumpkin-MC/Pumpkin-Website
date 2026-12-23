@@ -1,7 +1,7 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "64853977a84f138caa9086e503741522cf3c0ff2",
-  "updated": "2026-12-22",
+  "commit": "782b55bc5813ab2e30797ae3ea71eb0d5b3b8e1c",
+  "updated": "2026-12-23",
   "categories": [
     {
       "id": "entities",
@@ -1604,20 +1604,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Entity factory construction path only; registry and spawn-rule support are separate.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CamelEntity::new_with_type",
-              "source": "crates/pumpkin-core/src/entity/passive/camel.rs",
-              "line": 109
-            },
-            {
-              "label": "EntityType::CAMEL_HUSK",
-              "source": "crates/pumpkin-core/src/entity/type.rs",
-              "line": 162
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "cat",
@@ -2901,15 +2892,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "ZombieNautilusEntity Brain initialization",
-              "source": "crates/pumpkin-core/src/entity/passive/zombie_nautilus.rs",
-              "line": 65
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "mannequin",
@@ -2931,20 +2918,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "MannequinEntity implementation",
-              "source": "crates/pumpkin-core/src/entity/decoration/mannequin.rs",
-              "line": 70
-            },
-            {
-              "label": "Entity factory wiring",
-              "source": "crates/pumpkin-core/src/entity/type.rs",
-              "line": 251
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "villager",
@@ -3084,20 +3062,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "DragonFireballEntity::on_hit spawns dragon breath cloud",
-              "source": "crates/pumpkin-core/src/entity/projectile/dragon_fireball.rs",
-              "line": 105
-            },
-            {
-              "label": "Entity factory wiring",
-              "source": "crates/pumpkin-core/src/entity/type.rs",
-              "line": 301
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "egg",
@@ -3676,20 +3645,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CommandBlockMinecart implementation",
-              "source": "crates/pumpkin-core/src/entity/vehicle/minecart/command_block.rs",
-              "line": 35
-            },
-            {
-              "label": "Activator-rail activation in MinecartEntity",
-              "source": "crates/pumpkin-core/src/entity/vehicle/minecart.rs",
-              "line": 272
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/minecart/command_block.rs"
+            ]
+          }
         },
         {
           "id": "dark_oak_boat",
@@ -4110,20 +4070,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "SpawnerMinecart::tick delegates to tick_spawner",
-              "source": "crates/pumpkin-core/src/entity/vehicle/minecart/spawner.rs",
-              "line": 57
-            },
-            {
-              "label": "SpawnerMinecart wired into MinecartEntity",
-              "source": "crates/pumpkin-core/src/entity/vehicle/minecart.rs",
-              "line": 541
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/minecart/spawner.rs"
+            ]
+          }
         },
         {
           "id": "spruce_boat",
@@ -4261,15 +4212,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Cushion sit sound and break/fire handling",
-              "source": "crates/pumpkin-core/src/entity/decoration/cushion.rs",
-              "line": 260
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mod.rs"
+            ]
+          }
         },
         {
           "id": "end_crystal",
@@ -4356,20 +4303,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/decoration/leash_knot.rs",
-              "line": 21
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mod.rs",
-              "line": 111
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mod.rs"
+            ]
+          }
         },
         {
           "id": "marker",
@@ -4404,20 +4342,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/decoration/painting.rs",
-              "line": 24
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mod.rs",
-              "line": 111
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mod.rs"
+            ]
+          }
         },
         {
           "id": "text_display",
@@ -4574,20 +4503,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "OminousItemSpawnerEntity::spawn_item",
-              "source": "crates/pumpkin-core/src/entity/ominous_item_spawner.rs",
-              "line": 108
-            },
-            {
-              "label": "Entity factory wiring",
-              "source": "crates/pumpkin-core/src/entity/type.rs",
-              "line": 322
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/type.rs"
+            ]
+          }
         },
         {
           "id": "tnt",
@@ -4741,15 +4661,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Wake sleeping villager on occupied bed interaction",
-              "source": "crates/pumpkin-core/src/block/blocks/bed.rs",
-              "line": 283
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/bed.rs"
+            ]
+          }
         },
         {
           "id": "beehive",
@@ -6272,20 +6188,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Source review of the listed behaviours and merged fixes; no in-game parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "fn use_with_item",
-              "source": "crates/pumpkin-core/src/block/blocks/note.rs",
-              "line": 109
-            },
-            {
-              "label": "fn get_state_with_instrument",
-              "source": "crates/pumpkin-core/src/block/blocks/note.rs",
-              "line": 46
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/note.rs"
+            ]
+          }
         },
         {
           "id": "nylium",
@@ -7088,7 +6995,7 @@
           "id": "sculk-sculk_shrieker",
           "name": "Sculk Shrieker",
           "group": "Fire & Sculk",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/block/blocks/sculk/sculk_shrieker.rs",
           "issues": [
             {
@@ -7097,22 +7004,13 @@
               "state": "closed"
             }
           ],
-          "note": "Implements direct player stepping, game-event vibration dispatch, warning levels, Darkness application, and Warden spawning.",
-          "items": [
-            {
-              "text": "Direct player stepping, warning levels, Darkness, and Warden spawning",
-              "done": true
-            },
-            {
-              "text": "Vibration dispatch via `SculkShriekerBlockEntity::handle_game_event`",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source file is no longer present. The previous assessment needs a new review.",
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/world/game_event.rs",
               "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs"
             ]
           }
@@ -8640,24 +8538,15 @@
           "id": "redstone-sculk_sensor",
           "name": "Sculk Sensor",
           "group": "Redstone",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
-          "note": "Implements vanilla vibration behavior, calibrated directional filtering, redstone signal output, occlusion checks, and phase cooldown ticks.",
-          "items": [
-            {
-              "text": "Redstone output, calibrated filtering, and cooldown ticks",
-              "done": true
-            },
-            {
-              "text": "Vibration dispatch from `World::post_game_event` with occlusion",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source file is no longer present. The previous assessment needs a new review.",
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/world/game_event.rs",
               "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
               "crates/pumpkin-core/src/block/entities/sculk_sensor.rs"
             ]
@@ -9891,7 +9780,8 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/entity/player.rs"
+              "crates/pumpkin-core/src/entity/player.rs",
+              "crates/pumpkin-core/src/entity/mod.rs"
             ]
           }
         },
@@ -10067,7 +9957,8 @@
           "status": "done",
           "source": "crates/pumpkin-core/src/item/items/map.rs",
           "ids": [
-            "minecraft:map"
+            "minecraft:map",
+            "minecraft:filled_map"
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
           "review": {
@@ -10099,25 +9990,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/item/items/name_tag.rs",
-              "line": 13
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mod.rs",
-              "line": 111
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-              "line": 120
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mod.rs"
+            ]
+          }
         },
         {
           "id": "spyglass",
@@ -11565,24 +11442,15 @@
           "id": "sculk-sensors-shriekers-and-calibrated-sensors",
           "name": "Sculk sensors, shriekers and calibrated sensors",
           "group": "Power & Sensors",
-          "status": "done",
+          "status": "partial",
           "source": "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
-          "note": "Implements vanilla vibration dispatch, occlusion, calibrated directional filtering, redstone output, cooldown ticks, and sculk shrieker warning/Warden summoning.",
-          "items": [
-            {
-              "text": "Sculk sensor and calibrated sensor vibration dispatch, occlusion, and redstone output",
-              "done": true
-            },
-            {
-              "text": "Vibration dispatch to sculk shriekers",
-              "done": true
-            }
-          ],
+          "note": "The reviewed source file is no longer present. The previous assessment needs a new review.",
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/world/game_event.rs",
               "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
               "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
               "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs"
@@ -12184,8 +12052,8 @@
           "name": "World time",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-core/src/world/time.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
@@ -12236,8 +12104,8 @@
           "name": "Scoreboard",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-core/src/world/scoreboard.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
@@ -12249,8 +12117,8 @@
           "name": "Bossbar",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-core/src/world/bossbar.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
@@ -12262,8 +12130,8 @@
           "name": "Entity spawning",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-core/src/world/natural_spawner.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
