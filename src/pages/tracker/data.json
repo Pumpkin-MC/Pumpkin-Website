@@ -1,7 +1,7 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "782b55bc5813ab2e30797ae3ea71eb0d5b3b8e1c",
-  "updated": "2026-12-23",
+  "commit": "2abfd3266a6f3f47ec55e1a51ec09024f5e3c10a",
+  "updated": "2026-12-24",
   "categories": [
     {
       "id": "entities",
@@ -175,15 +175,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Creaking heart binding and can_move gating",
-              "source": "crates/pumpkin-core/src/entity/mob/creaking.rs",
-              "line": 108
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "creeper",
@@ -205,15 +201,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CreeperEntity::spawn_lingering_cloud called on explode",
-              "source": "crates/pumpkin-core/src/entity/mob/creeper.rs",
-              "line": 133
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/creeper.rs"
+            ]
+          }
         },
         {
           "id": "drowned",
@@ -282,15 +274,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Elder guardian Mining Fatigue curse step",
-              "source": "crates/pumpkin-core/src/entity/mob/elder_guardian.rs",
-              "line": 21
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "enderman",
@@ -354,20 +342,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/endermite.rs",
-              "line": 23
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-              "line": 120
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "evoker",
@@ -465,15 +444,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "GuardianAttackGoal setup",
-              "source": "crates/pumpkin-core/src/entity/mob/guardian.rs",
-              "line": 156
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "hoglin",
@@ -719,15 +694,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "PiglinBruteEntity Brain and zombification",
-              "source": "crates/pumpkin-core/src/entity/mob/piglin_brute.rs",
-              "line": 72
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/piglin_brute.rs"
+            ]
+          }
         },
         {
           "id": "pillager",
@@ -1488,20 +1459,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Amphibious navigation in AxolotlEntity::new",
-              "source": "crates/pumpkin-core/src/entity/passive/axolotl.rs",
-              "line": 213
-            },
-            {
-              "label": "PLAY_DEAD_TICKS triggered on damage",
-              "source": "crates/pumpkin-core/src/entity/passive/axolotl.rs",
-              "line": 529
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/axolotl.rs"
+            ]
+          }
         },
         {
           "id": "bat",
@@ -1523,20 +1485,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/bat.rs",
-              "line": 32
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-              "line": 120
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "bee",
@@ -1782,20 +1735,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/dolphin.rs",
-              "line": 35
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-              "line": 120
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "donkey",
@@ -1984,15 +1928,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "HappyGhastEntity adult/baby setup",
-              "source": "crates/pumpkin-core/src/entity/passive/happy_ghast/mod.rs",
-              "line": 338
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/happy_ghast/mod.rs",
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "horse",
@@ -2178,15 +2119,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Abstract nautilus Brain and swimming setup",
-              "source": "crates/pumpkin-core/src/entity/passive/nautilus/mod.rs",
-              "line": 79
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "ocelot",
@@ -2538,15 +2475,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "SnifferEntity Brain and digging lifecycle",
-              "source": "crates/pumpkin-core/src/entity/passive/sniffer.rs",
-              "line": 90
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/sniffer.rs"
+            ]
+          }
         },
         {
           "id": "snow_golem",
@@ -2633,15 +2566,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "StriderEntity suffocating state and lava seeking",
-              "source": "crates/pumpkin-core/src/entity/passive/strider.rs",
-              "line": 235
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/strider.rs"
+            ]
+          }
         },
         {
           "id": "tadpole",
@@ -2663,25 +2592,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/tadpole.rs",
-              "line": 32
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ageable.rs",
-              "line": 17
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/mod.rs",
-              "line": 120
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
+            ]
+          }
         },
         {
           "id": "trader_llama",
@@ -2986,25 +2901,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/wandering_trader.rs",
-              "line": 53
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-world/src/world_info/anvil.rs",
-              "line": 40
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-world/src/world_info/data_files.rs",
-              "line": 37
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-world/src/world_info/anvil.rs",
+              "crates/pumpkin-world/src/world_info/data_files.rs"
+            ]
+          }
         },
         {
           "id": "arrow",
@@ -4214,6 +4116,7 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/decoration/cushion.rs",
               "crates/pumpkin-core/src/entity/mod.rs"
             ]
           }
@@ -9992,7 +9895,8 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/entity/mod.rs"
+              "crates/pumpkin-core/src/entity/mod.rs",
+              "crates/pumpkin-core/src/entity/mob/mod.rs"
             ]
           }
         },
