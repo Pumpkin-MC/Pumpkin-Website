@@ -1,7 +1,7 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "42d29bf371804b0165c5bae27a08619187546846",
-  "updated": "2026-12-26",
+  "commit": "7e06dabc26eec3233cf2480e1c54fbecb8078135",
+  "updated": "2026-12-27",
   "categories": [
     {
       "id": "entities",
@@ -6747,7 +6747,8 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/block/blocks/vault.rs"
+              "crates/pumpkin-core/src/block/blocks/vault.rs",
+              "crates/pumpkin-core/src/block/entities/vault.rs"
             ]
           }
         },
