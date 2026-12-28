@@ -1,7 +1,7 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "7e06dabc26eec3233cf2480e1c54fbecb8078135",
-  "updated": "2026-12-27",
+  "commit": "3b66305cba108afc7b260db602798038ad6d7612",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "entities",
@@ -177,6 +177,7 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/creaking.rs",
               "crates/pumpkin-core/src/entity/mob/mod.rs"
             ]
           }
@@ -997,15 +998,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Reviewed implementation and runtime wiring against Pumpkin master source. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "SulfurCubeEntity implementation",
-              "source": "crates/pumpkin-core/src/entity/mob/sulfur_cube.rs",
-              "line": 1
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/sulfur_cube.rs"
+            ]
+          }
         },
         {
           "id": "vex",
@@ -1154,20 +1151,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/wither.rs",
-              "line": 13
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/equipment.rs",
-              "line": 485
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/equipment.rs"
+            ]
+          }
         },
         {
           "id": "zoglin",
@@ -1331,15 +1319,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "EnderDragonEntity phase manager and crystal healing",
-              "source": "crates/pumpkin-core/src/entity/boss/ender_dragon.rs",
-              "line": 56
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/boss/ender_dragon.rs"
+            ]
+          }
         },
         {
           "id": "wither",
@@ -1682,15 +1666,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CopperGolemEntity constructor, weathering, and chest transport",
-              "source": "crates/pumpkin-core/src/entity/passive/copper_golem.rs",
-              "line": 107
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/copper_golem.rs"
+            ]
+          }
         },
         {
           "id": "cow",
@@ -1791,15 +1771,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "SeekShelterGoal, SleepGoal, and FoxEatBerriesGoal",
-              "source": "crates/pumpkin-core/src/entity/passive/fox/goals.rs",
-              "line": 784
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/fox/mod.rs"
+            ]
+          }
         },
         {
           "id": "frog",
@@ -2737,25 +2713,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/wolf.rs",
-              "line": 51
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/sit_when_ordered_to.rs",
-              "line": 12
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/behavior/neutral.rs",
-              "line": 12
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/wolf.rs"
+            ]
+          }
         },
         {
           "id": "zombie_horse",
@@ -3294,15 +3256,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "acacia_chest_boat",
@@ -3324,15 +3282,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "bamboo_chest_raft",
@@ -3354,15 +3308,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "bamboo_raft",
@@ -3384,15 +3334,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "birch_boat",
@@ -3414,15 +3360,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "birch_chest_boat",
@@ -3444,15 +3386,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "cherry_boat",
@@ -3474,15 +3412,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "cherry_chest_boat",
@@ -3504,15 +3438,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "chest_minecart",
@@ -3573,15 +3503,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "dark_oak_chest_boat",
@@ -3603,15 +3529,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "furnace_minecart",
@@ -3659,15 +3581,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "jungle_chest_boat",
@@ -3689,15 +3607,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "mangrove_boat",
@@ -3719,15 +3633,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "mangrove_chest_boat",
@@ -3749,15 +3659,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "minecart",
@@ -3792,15 +3698,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "oak_chest_boat",
@@ -3822,15 +3724,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "pale_oak_boat",
@@ -3852,15 +3750,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "pale_oak_chest_boat",
@@ -3882,15 +3776,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "poplar_boat",
@@ -3912,15 +3802,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "poplar_chest_boat",
@@ -3942,15 +3828,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "spawner_minecart",
@@ -3998,15 +3880,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "spruce_chest_boat",
@@ -4028,15 +3906,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Boat water status and buoyancy controller",
-              "source": "crates/pumpkin-core/src/entity/vehicle/boat.rs",
-              "line": 177
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/vehicle/boat.rs"
+            ]
+          }
         },
         {
           "id": "tnt_minecart",
@@ -4208,6 +4082,7 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/decoration/leash_knot.rs",
               "crates/pumpkin-core/src/entity/mod.rs"
             ]
           }
@@ -4353,25 +4228,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Source review of the listed behaviours and merged fixes; no in-game parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "fn process_age_and_merge",
-              "source": "crates/pumpkin-core/src/entity/item.rs",
-              "line": 504
-            },
-            {
-              "label": "fn on_destroyed",
-              "source": "crates/pumpkin-core/src/entity/item.rs",
-              "line": 359
-            },
-            {
-              "label": "fn damage_resistant_items",
-              "source": "crates/pumpkin-core/src/entity/item.rs",
-              "line": 917
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/item.rs"
+            ]
+          }
         },
         {
           "id": "lightning_bolt",
@@ -6915,6 +6776,7 @@
             "current": false,
             "changedFiles": [
               "crates/pumpkin-core/src/world/game_event.rs",
+              "crates/pumpkin-core/src/block/blocks/sculk/sculk_shrieker.rs",
               "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs"
             ]
           }
@@ -8507,15 +8369,11 @@
           "review": {
             "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/redstone/tripwire.rs",
-              "line": 26
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/redstone/tripwire.rs"
+            ]
+          }
         },
         {
           "id": "redstone-tripwire_hook",
@@ -9751,15 +9609,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "GoatHornItem cooldown check and start_cooldown",
-              "source": "crates/pumpkin-core/src/item/items/goat_horn.rs",
-              "line": 63
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/item/items/goat_horn.rs"
+            ]
+          }
         },
         {
           "id": "honeycomb",
@@ -11357,6 +11211,7 @@
             "changedFiles": [
               "crates/pumpkin-core/src/world/game_event.rs",
               "crates/pumpkin-core/src/block/blocks/redstone/sculk_sensor.rs",
+              "crates/pumpkin-core/src/block/blocks/sculk/sculk_shrieker.rs",
               "crates/pumpkin-core/src/block/entities/sculk_sensor.rs",
               "crates/pumpkin-core/src/block/entities/sculk_shrieker.rs"
             ]
