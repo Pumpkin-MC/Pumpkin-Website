@@ -1,6 +1,6 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "3b66305cba108afc7b260db602798038ad6d7612",
+  "commit": "cfe644483a030140832c6e6812d5942319f71b3d",
   "updated": "2026-12-28",
   "categories": [
     {
@@ -308,20 +308,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/enderman.rs",
-              "line": 53
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/active_target.rs",
-              "line": 35
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/enderman.rs"
+            ]
+          }
         },
         {
           "id": "endermite",
@@ -721,20 +712,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/pillager.rs",
-              "line": 42
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/ranged_crossbow_attack.rs",
-              "line": 44
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/pillager.rs"
+            ]
+          }
         },
         {
           "id": "ravager",
@@ -756,15 +738,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Ravager roar and shield-block stun handling",
-              "source": "crates/pumpkin-core/src/entity/mob/ravager.rs",
-              "line": 137
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/ravager.rs"
+            ]
+          }
         },
         {
           "id": "shulker",
@@ -1567,15 +1545,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/cat.rs",
-              "line": 38
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/cat.rs"
+            ]
+          }
         },
         {
           "id": "chicken",
@@ -1869,20 +1843,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Goat milking returns MILK_BUCKET",
-              "source": "crates/pumpkin-core/src/entity/passive/goat/mod.rs",
-              "line": 409
-            },
-            {
-              "label": "Goat Ram and LongJump Brain activities",
-              "source": "crates/pumpkin-core/src/entity/passive/goat/ai.rs",
-              "line": 100
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/goat/mod.rs"
+            ]
+          }
         },
         {
           "id": "happy_ghast",
@@ -2821,15 +2786,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/passive/villager/mod.rs",
-              "line": 58
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/villager/mod.rs"
+            ]
+          }
         },
         {
           "id": "wandering_trader",
@@ -2865,6 +2826,7 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/passive/wandering_trader.rs",
               "crates/pumpkin-world/src/world_info/anvil.rs",
               "crates/pumpkin-world/src/world_info/data_files.rs"
             ]
@@ -4122,6 +4084,7 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
+              "crates/pumpkin-core/src/entity/decoration/painting.rs",
               "crates/pumpkin-core/src/entity/mod.rs"
             ]
           }
@@ -4958,15 +4921,11 @@
           "review": {
             "commit": "900ebf77f457011647189448085bc64c7d7c27c6",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/dirt_path.rs",
-              "line": 16
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/dirt_path.rs"
+            ]
+          }
         },
         {
           "id": "doors",
@@ -7372,15 +7331,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/block/blocks/plant/lily_pad.rs",
-              "line": 15
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/block/blocks/plant/lily_pad.rs"
+            ]
+          }
         },
         {
           "id": "plant-mangrove_propagule",
@@ -8670,7 +8625,8 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/entity/player.rs"
+              "crates/pumpkin-core/src/entity/player.rs",
+              "crates/pumpkin-core/src/entity/combat.rs"
             ]
           }
         },
