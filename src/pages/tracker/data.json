@@ -1,7 +1,7 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "b2e8a2134fb63752a0934a12db7e35839d38e3b6",
-  "updated": "2026-12-30",
+  "commit": "bb23c5da35634a17e3a1f23cdb7418c997a94dc3",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "entities",
@@ -240,20 +240,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombie/drowned.rs",
-              "line": 15
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombie/mod.rs",
-              "line": 37
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/zombie/mod.rs"
+            ]
+          }
         },
         {
           "id": "elder_guardian",
@@ -310,7 +301,8 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/entity/mob/enderman.rs"
+              "crates/pumpkin-core/src/entity/mob/enderman.rs",
+              "crates/pumpkin-core/src/entity/ai/goal/active_target.rs"
             ]
           }
         },
@@ -492,20 +484,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombie/husk.rs",
-              "line": 15
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombie/mod.rs",
-              "line": 37
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/zombie/mod.rs"
+            ]
+          }
         },
         {
           "id": "illusioner",
@@ -889,30 +872,11 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Navigator::wall_climber and LeapAtTargetGoal in spider setup",
-              "source": "crates/pumpkin-core/src/entity/mob/spider.rs",
-              "line": 102
-            },
-            {
-              "label": "Spider target goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/active_target.rs",
-              "line": 35
-            },
-            {
-              "label": "Spider attack goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/spider_attack.rs",
-              "line": 14
-            },
-            {
-              "label": "LeapAtTargetGoal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/leap_at_target.rs",
-              "line": 1
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/active_target.rs"
+            ]
+          }
         },
         {
           "id": "stray",
@@ -1155,15 +1119,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "ZoglinEntity Brain attack target filter",
-              "source": "crates/pumpkin-core/src/entity/mob/zoglin.rs",
-              "line": 70
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/active_target.rs"
+            ]
+          }
         },
         {
           "id": "zombie",
@@ -1192,20 +1152,12 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombie/zombie.rs",
-              "line": 14
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombie/mod.rs",
-              "line": 37
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/zombie/zombie.rs",
+              "crates/pumpkin-core/src/entity/mob/zombie/mod.rs"
+            ]
+          }
         },
         {
           "id": "zombie_villager",
@@ -1227,20 +1179,12 @@
           "review": {
             "commit": "4cea3e655d6c7bde9e08c5dc34f538c24a4d762f",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombie/zombie_villager.rs",
-              "line": 30
-            },
-            {
-              "label": "Reviewed behaviour and runtime hooks",
-              "source": "crates/pumpkin-core/src/entity/mob/zombie/mod.rs",
-              "line": 37
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/zombie/zombie_villager.rs",
+              "crates/pumpkin-core/src/entity/mob/zombie/mod.rs"
+            ]
+          }
         },
         {
           "id": "zombified_piglin",
