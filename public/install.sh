@@ -111,10 +111,12 @@ case "$OS" in
 esac
 
 if [ "$TAG" = "latest" ]; then
-  DOWNLOAD_URL="https://github.com/${REPO}/releases/latest/download/${BINARY_NAME}"
+  BASE_URL="https://github.com/${REPO}/releases/latest/download"
 else
-  DOWNLOAD_URL="https://github.com/${REPO}/releases/download/${TAG}/${BINARY_NAME}"
+  BASE_URL="https://github.com/${REPO}/releases/download/${TAG}"
 fi
+DOWNLOAD_URL="${BASE_URL}/${BINARY_NAME}"
+CHECKSUMS_URL="${BASE_URL}/checksums.sha256"
 
 # ── Download ──────────────────────────────────────────────────────────────────
 
@@ -130,6 +132,35 @@ if [ -t 1 ]; then
 else
   curl -sSfL -o "$DEST" "$DOWNLOAD_URL" || \
     error "Download failed. Check your internet connection or visit https://github.com/${REPO}/releases"
+fi
+
+# ── Verify checksum ───────────────────────────────────────────────────────────
+
+sha256_of() {
+  if command -v sha256sum >/dev/null 2>&1; then
+    sha256sum "$1" | cut -d' ' -f1
+  elif command -v shasum >/dev/null 2>&1; then
+    shasum -a 256 "$1" | cut -d' ' -f1
+  elif command -v openssl >/dev/null 2>&1; then
+    openssl dgst -sha256 "$1" | sed 's/^.*= //'
+  else
+    return 1
+  fi
+}
+
+if ACTUAL=$(sha256_of "$DEST"); then
+  CHECKSUMS=$(curl -sSfL "$CHECKSUMS_URL") || { rm -f "$DEST"; error "Could not download checksums from ${CHECKSUMS_URL}"; }
+  EXPECTED=$(printf '%s\n' "$CHECKSUMS" | while read -r hash name; do
+    if [ "${name#\*}" = "$BINARY_NAME" ]; then echo "$hash"; break; fi
+  done)
+  [ -n "$EXPECTED" ] || { rm -f "$DEST"; error "No checksum found for ${BINARY_NAME}"; }
+  if [ "$ACTUAL" != "$EXPECTED" ]; then
+    rm -f "$DEST"
+    error "SHA-256 mismatch for ${BINARY_NAME} (expected ${EXPECTED}, got ${ACTUAL}). Download removed."
+  fi
+  info "SHA-256 verified"
+else
+  info "No sha256sum/shasum/openssl found; skipping checksum verification"
 fi
 
 chmod +x "$DEST"
