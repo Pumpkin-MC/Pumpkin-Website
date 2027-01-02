@@ -1,7 +1,7 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "1a9dc6e129db1b50616478135275dccb1970555d",
-  "updated": "2027-01-01",
+  "commit": "6ce0920044e3555649ce978f7a54c128ada437ab",
+  "updated": "2027-01-02",
   "categories": [
     {
       "id": "entities",
@@ -71,20 +71,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Bogged poison-tipped arrow override",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/bogged.rs",
-              "line": 138
-            },
-            {
-              "label": "Difficulty-dependent bow attack goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 146
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs"
+            ]
+          }
         },
         {
           "id": "breeze",
@@ -140,20 +131,11 @@
           "review": {
             "commit": "0674049bbc6c2b31e84779c9cda31a0f485b8db4",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "CaveSpiderEntity wires shared spider AI and wall climbing",
-              "source": "crates/pumpkin-core/src/entity/mob/cave_spider.rs",
-              "line": 35
-            },
-            {
-              "label": "Shared wall-climber and LeapAtTargetGoal setup",
-              "source": "crates/pumpkin-core/src/entity/mob/spider.rs",
-              "line": 102
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/spider.rs"
+            ]
+          }
         },
         {
           "id": "creaking",
@@ -567,20 +549,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Parched weakness-tipped arrow override",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/parched.rs",
-              "line": 69
-            },
-            {
-              "label": "Difficulty-dependent bow attack goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 146
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs"
+            ]
+          }
         },
         {
           "id": "phantom",
@@ -811,15 +784,12 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Difficulty-dependent bow attack interval reassessment",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 146
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/mob/skeleton/skeleton.rs",
+              "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs"
+            ]
+          }
         },
         {
           "id": "slime",
@@ -874,7 +844,10 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/entity/ai/goal/active_target.rs"
+              "crates/pumpkin-core/src/entity/mob/spider.rs",
+              "crates/pumpkin-core/src/entity/ai/goal/active_target.rs",
+              "crates/pumpkin-core/src/entity/ai/goal/spider_attack.rs",
+              "crates/pumpkin-core/src/entity/ai/goal/leap_at_target.rs"
             ]
           }
         },
@@ -898,20 +871,11 @@
           "review": {
             "commit": "f4680c146ab2be96207d37e06a88217cc84174ab",
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
-            "current": true
-          },
-          "evidence": [
-            {
-              "label": "Stray slowness-tipped arrow override",
-              "source": "crates/pumpkin-core/src/entity/mob/skeleton/stray.rs",
-              "line": 69
-            },
-            {
-              "label": "Difficulty-dependent bow attack goal",
-              "source": "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs",
-              "line": 146
-            }
-          ]
+            "current": false,
+            "changedFiles": [
+              "crates/pumpkin-core/src/entity/ai/goal/bow_attack.rs"
+            ]
+          }
         },
         {
           "id": "sulfur_cube",
@@ -6325,7 +6289,8 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/block/blocks/structure_block.rs"
+              "crates/pumpkin-core/src/block/blocks/structure_block.rs",
+              "crates/pumpkin-core/src/block/entities/structure_block.rs"
             ]
           }
         },
@@ -7967,7 +7932,8 @@
             "scope": "Compared the tracked behaviour claims and runtime wiring with vanilla source through Lantern. Source review; no live-client parity test.",
             "current": false,
             "changedFiles": [
-              "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs"
+              "crates/pumpkin-core/src/block/blocks/redstone/dispenser.rs",
+              "crates/pumpkin-core/src/block/entities/dispenser.rs"
             ]
           }
         },
